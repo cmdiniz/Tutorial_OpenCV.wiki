@@ -16,9 +16,9 @@
 ```
 import cv2  # Importa o OpenCV
 
-image = cv2.imread('imagem_1.png')  # Lê o arquivo
-cv2.imshow('image', image)  # Exibe a imagem
+imagem_1 = cv2.imread('imagem_1.png')  # Lê o arquivo
+cv2.imshow('imagem', imagem_1)  # Exibe a imagem
 cv2.waitKey(0)  # Evita que a imagem feche automaticamente
-cv2.imwrite('imagem_2.png', image)  # Escreve no arquivo
+cv2.imwrite('imagem_2.png', imagem_1)  # Escreve no arquivo
 ```
 
