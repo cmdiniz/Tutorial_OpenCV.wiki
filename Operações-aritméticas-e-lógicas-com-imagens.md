@@ -1,23 +1,23 @@
 # Operações aritméticas e lógicas com imagens
 
 ### Adição
-`cv2.add(imagem_1, 'imagem_2)`
+`cv2.add(imagem_1, imagem_2)`
 ### Subtração
-`cv2.subtract(imagem_1, 'imagem_2)`
+`cv2.subtract(imagem_1, imagem_2)`
 ### Multiplicação
-`cv2.multiply(imagem_1, 'imagem_2)`
+`cv2.multiply(imagem_1, imagem_2)`
 ### Divisão
-`cv2.divide(imagem_1, 'imagem_2)`
+`cv2.divide(imagem_1, imagem_2)`
 ### Complemento
-`cv2.invert(imagem_1, 'imagem_2)`
+`cv2.invert(imagem_1)`
 ### AND
-`cv2.bitwise_and(imagem_1, 'imagem_2)`
+`cv2.bitwise_and(imagem_1, imagem_2)`
 ### OR (União)
-`cv2.bitwise_or(imagem_1, 'imagem_2)`
+`cv2.bitwise_or(imagem_1, imagem_2)`
 ### XOR
-`cv2.bitwise_xor(imagem_1, 'imagem_2)`
+`cv2.bitwise_xor(imagem_1, imagem_2)`
 ### NOT
-`cv2.bitwise_not(imagem_1, 'imagem_2)`
+`cv2.bitwise_not(imagem_1)`
 
 ### Código exemplo
 ```
