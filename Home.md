@@ -6,3 +6,4 @@
 - [Transformações de intensidade](https://github.com/MatheusKProt/Tutorial_OpenCV/wiki/Transforma%C3%A7%C3%B5es-de-intensidade)<br>
 - [Histogramas](https://github.com/MatheusKProt/Tutorial_OpenCV/wiki/Histogramas)<br>
 - [Filtragem espacial](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-espacial)<br>
+- [Imagens coloridas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Imagens-coloridas)<br>
