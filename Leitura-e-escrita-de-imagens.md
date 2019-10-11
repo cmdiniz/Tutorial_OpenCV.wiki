@@ -22,4 +22,4 @@ cv2.waitKey(0)  # Evita que a imagem feche automaticamente
 cv2.imwrite('imagem_2.png', imagem_1)  # Escreve no arquivo
 ```
 ### Resultado
-![](https://imgur.com/QdJ7Tdt)
+![](https://imgur.com/a/lq5Cflx)
