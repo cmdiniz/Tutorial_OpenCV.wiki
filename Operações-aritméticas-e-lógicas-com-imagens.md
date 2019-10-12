@@ -19,6 +19,9 @@
 ### NOT
 `cv2.bitwise_not(imagem_1)`
 
+### Imagens Usadas
+![](https://i.imgur.com/PyYIX3z.png)
+![](https://i.imgur.com/MmIKZLN.png)
 ### Código exemplo
 ```
 import cv2  # Importa o OpenCV
@@ -62,3 +65,35 @@ imagem_1_not = cv2.bitwise_not(imagem_1)
 cv2.imshow('imagem 1 not', imagem_1_not)  # Exibe a imagem
 cv2.waitKey(0)  # Evita que a imagem feche automaticamente
 ```
+Adição:
+
+![](https://i.imgur.com/IYYmtWf.png)
+
+Subtração:
+
+![](https://i.imgur.com/egnW388.png)
+
+Multiplicação
+
+![](https://i.imgur.com/1X2dgq5.png)
+
+Divisão
+
+![](https://i.imgur.com/K5NG6LK.png)
+
+AND
+
+![](https://i.imgur.com/UX9F6rR.png)
+
+OR
+
+![](https://i.imgur.com/czYzcX2.png)
+
+XOR
+
+![](https://i.imgur.com/N0Xil7a.png)
+
+NOT
+
+![](https://i.imgur.com/RwWVBV2.png)
+
