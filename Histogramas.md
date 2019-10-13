@@ -30,3 +30,25 @@ Neste exemplo iremos usar a seguinte imagem colorida como exemplo.
 ![Imgur](https://i.imgur.com/QffDAwD.png)
 
 ### Equalização de histograma
+
+Nos dias de hoje, provavelmente todas as imagens digitais passa por uma equalização. A equalização permite melhorar os atributos de qualidade da imagem, um exemplo concreto do uso de equalização de histogramas é nos sistemas de câmeras para tornar as fotos melhores. Neste exemplo utilizaremos a seguinte imagem.
+
+![Imgur](https://i.imgur.com/BFJN6vZ.png)
+
+O código para equalizar está imagem é simples e intuitivo.
+
+    # Autor: Victor  
+	import cv2  
+  
+	img = cv2.imread('/home/victor/Documentos/standard_test_images/lena_gray_512.tif')  
+	img_to_yuv = cv2.cvtColor(img, cv2.COLOR_BGR2YUV)  
+	img_to_yuv[:, :, 0] = cv2.equalizeHist(img_to_yuv[:, :, 0])  
+	hist_equalization_result = cv2.cvtColor(img_to_yuv, cv2.COLOR_YUV2BGR)  
+  
+	cv2.imwrite('/home/victor/Documentos/standard_test_images/result2.jpg', hist_equalization_result)
+
+## Resultado
+
+É extremamente perceptível o aumento na qualidade da imagem após o uso da equalização, onde a imagem da esquerda é a imagem original e a imagem da direita é a mesma após a equalização.
+
+![Imgur](https://i.imgur.com/rn2QZRo.jpg)
