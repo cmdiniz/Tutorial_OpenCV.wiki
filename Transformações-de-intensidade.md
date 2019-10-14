@@ -6,6 +6,7 @@ Nesta seção será abordado as três principais transformações de intensidade
 
  - **Limiarização:** Esta função é conhecida por fazer uma binarização de imagem, ou seja, é responsável por mapear uma imagem em dois níveis (Preto e Branco). Para um melhor esclarecimento vamos analisar o exemplo a seguir. Vamos utilizar a seguinte imagem.
 ![Imgur](https://i.imgur.com/VUrgbBu.png)
+
 Para aplicar a limiarização, basta utilizar o seguinte código:
 
 	    # Autor: Victor  
@@ -23,6 +24,7 @@ Para aplicar a limiarização, basta utilizar o seguinte código:
 
  -  **Transformação Logarítmica:** Esta transformação tem como principal objetivo comprimir a faixa de valores de pixel mais claros e expandindo a faixa de valores de pixel mais escuros. Vamos analisar um exemplo com a seguinte imagem. 
  ![Imgur](https://i.imgur.com/edLRfBn.png)
+
 	 Para aplicarmos o logaritmo em uma imagem utilizamos a seguinte equação:
 
 	> s = c*log (1 + r)
