@@ -1,8 +1,8 @@
-# Filtragem Espacial
+# Transformação de Intensidade
 
-### Filtragem Espacial
+### Transformação de Intensidade
 
-Nesta seção será abordado os três principais filtros espaciais, sendo eles a Limiarização, a Transformação Logarítmica e a Transformação Exponencial.
+Nesta seção será abordado as três principais transformações de intensidade, sendo eles a Limiarização, a Transformação Logarítmica e a Transformação Exponencial.
 
  - **Limiarização:** Esta função é conhecida por fazer uma binarização de imagem, ou seja, é responsável por mapear uma imagem em dois níveis (Preto e Branco). Para um melhor esclarecimento vamos analisar o exemplo a seguir. Vamos utilizar a seguinte imagem.
 ![Imgur](https://i.imgur.com/VUrgbBu.png)
