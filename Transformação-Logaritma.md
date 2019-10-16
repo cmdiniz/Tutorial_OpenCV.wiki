@@ -1,6 +1,7 @@
 Transformação Logaritma
 
-```import cv2
+```python3
+import cv2
 import numpy as np
 
 imag_1 = cv2.imread('imag.png', 0)
