@@ -20,7 +20,7 @@
 `cv2.bitwise_not(imagem_1)`
 
 ### Código exemplo
-```
+```python3
 import cv2  # Importa o OpenCV
 
 imagem_1 = cv2.imread('img.png')  # Lê a imagem 1
