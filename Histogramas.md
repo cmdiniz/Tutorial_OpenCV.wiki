@@ -24,7 +24,7 @@ plt.show()
 
 Como resultado obtém-se o seguinte histograma resultante, assim é possível analisar a distribuição de cores RGB (Red, Green, Blue) da imagem.
 
-[Imgur](https://i.imgur.com/uCScwV8.png)
+![Imgur](https://i.imgur.com/uCScwV8.png)
 
 ![](https://i.imgur.com/QffDAwD.png)
 
