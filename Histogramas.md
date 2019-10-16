@@ -2,7 +2,7 @@
 Os histogramas são ferramentas de extrema importância, pois a partir de um gráfico conseguimos adquirir muitas informações sobre determinada imagem, como por exemplo o nível de contraste, intensidade e etc.
 Neste exemplo iremos usar a seguinte imagem colorida como exemplo.
 
-![](https://i.imgur.com/w0xRel2.png)
+![Imgur](https://i.imgur.com/uCScwV8.png)
  
 O utilização do histograma irá demonstrar a distribuição de pixeis no gráficos. Sabendo-se que está distribuição é dada pelas cores da imagem RGB. 
 
@@ -24,7 +24,7 @@ plt.show()
 
 Como resultado obtém-se o seguinte histograma resultante, assim é possível analisar a distribuição de cores RGB (Red, Green, Blue) da imagem.
 
-![](https://i.imgur.com/w0xRel2.png)
+[Imgur](https://i.imgur.com/uCScwV8.png)
 
 ![](https://i.imgur.com/QffDAwD.png)
 
