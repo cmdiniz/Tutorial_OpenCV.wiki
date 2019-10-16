@@ -13,7 +13,7 @@
 `cv2.waitKey(0)`
 
 ### Código exemplo
-```
+```python3
 import cv2  # Importa o OpenCV
 
 imagem_1 = cv2.imread('imagem_1.png')  # Lê o arquivo
