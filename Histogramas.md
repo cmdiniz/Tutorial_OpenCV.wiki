@@ -1,5 +1,5 @@
 # Histogramas
-Os histogramas é uma ferramenta muito importante, pois a partir de um gráfico conseguimos adquirir muitas informações sobre determinada imagem, como por exemplo o nível de contraste, intensidade e etc.
+Os histogramas são ferramentas de extrema importância, pois a partir de um gráfico conseguimos adquirir muitas informações sobre determinada imagem, como por exemplo o nível de contraste, intensidade e etc.
 Neste exemplo iremos usar a seguinte imagem colorida como exemplo.
 
 ![](https://i.imgur.com/w0xRel2.png)
