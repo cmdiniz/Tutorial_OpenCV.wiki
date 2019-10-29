@@ -6,5 +6,7 @@
 - [Transformações de intensidade](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transforma%C3%A7%C3%B5es-de-intensidade)<br>
 - [Histogramas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Histogramas)<br>
 - [Filtragem espacial](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-espacial)<br>
+- [Transformada de Fourier e filtragem no domínio da frequência
+](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia)<br>
 - [Imagens coloridas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Imagens-coloridas)<br>
 - [Operações morfológicas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-morfológicas)<br>
