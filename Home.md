@@ -7,3 +7,4 @@
 - [Histogramas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Histogramas)<br>
 - [Filtragem espacial](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-espacial)<br>
 - [Imagens coloridas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Imagens-coloridas)<br>
+- [Operações morfológicas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-morfológicas)<br>
