@@ -10,3 +10,5 @@
 ](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-domínio-da-frequência)<br>
 - [Imagens coloridas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Imagens-coloridas)<br>
 - [Operações morfológicas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-morfológicas)<br>
+- [Segmentação](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Segmentação)<br>
+
