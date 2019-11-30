@@ -15,10 +15,13 @@
 ### Destruir janela(s) 
 Esses métodos servem para fechar janelas e desalocar qualquer uso de memória associado.
 #### destroyWindow()
-Esse método destrói apenas uma janela. Como argumento passamos o nome da janela que queremos destruir. 
+Esse método destrói apenas uma janela. Como argumento passamos o nome da janela que queremos destruir.
+ 
 `cv2.destroyWindow(window_name)` 
 #### destroyAllWindows()
-Esse método destrói todas as janelas abertar e não é necessário passar nenhum argumento.
+Esse método destrói todas as janelas abertas e não é necessário passar nenhum argumento.
+
+`cv2.destroyAllWindows()`
 
 Para um programa simples, você realmente não precisa chamar essas funções porque todos os recursos e janelas do aplicativo são fechados automaticamente pelo sistema operacional na saída.
 
