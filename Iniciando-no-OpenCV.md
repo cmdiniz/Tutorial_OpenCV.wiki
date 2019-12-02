@@ -1,0 +1,69 @@
+Nessa seção você aprenderá como dar os primeiros passos utilizando a biblioteca OpenCV, fazendo uso dos comandos básicos disponíveis para o tratamento de imagens.
+
+# O Básico
+
+Ao iniciar um programa Python, a primeira coisa que você deverá fazer para utilizar a biblioteca OpenCV é importa-lá. Sua importação é obrigatória para utilizar suas funções. Para isso, no cabeçalho do seu arquivo Python você deverá inserir a seguinte linha de código:
+```python
+import cv2
+``` 
+Abaixo serão demostradas funções básicas para manipulação das imagens, bem como um código ao final demonstrando todas elas.
+
+### Leitura
+A leitura de uma imagem utilizando o OpenCV é feita da seguinte forma: 
+```python
+imagem = cv2.imread('nome da imagem')
+```
+### Escrita
+A escrita de uma imagem utilizando o OpenCV é feita da seguinte forma: 
+```python
+cv2.imwrite('nome da imagem', imagem)
+```
+
+### Visualização
+A visualização de uma imagem utilizando o OpenCV é feita da seguinte forma: 
+```python
+cv2.imshow('nome que aparece na janela', imagem)
+```
+
+### Fechamento ao executar
+Para evitar o fechamento de uma imagem ao executar o código, utiliza-se o seguinte código: 
+```python
+cv2.waitKey(0)
+```
+
+### Destruir janela(s)
+Esses métodos servem para fechar janelas e desalocar qualquer uso de memória associado a elas.
+
+#### destroyWindow()
+Esse método destrói apenas uma janela. Como argumento passamos o nome da janela que queremos destruir.
+```
+cv2.destroyWindow(window_name)
+```
+
+#### destroyAllWindows()
+Esse método destrói todas as janelas abertas e não é necessário passar nenhum argumento.
+```python
+cv2.destroyAllWindows()
+```
+
+Para um programa simples, não é necessário o uso destas funções visto que todos os recursos e janelas do aplicativo são fechados automaticamente pelo sistema operacional na saída.
+
+### Código exemplo
+```python3
+import cv2
+
+imagem_1 = cv2.imread('cameraman.tif') 
+cv2.imshow('imagem', imagem_1) 
+cv2.waitKey(0)
+cv2.imwrite('imagem_2.png', imagem_1) 
+cv2.destroyAllWindows()
+```
+
+Neste código, é importada em seu cabeçalho a biblioteca para uso de suas funções. Na sequência, a variável de nome `imagem_1` é utilizada para armazenar os dados que foram abertos do arquivo `cameraman.tif`. Esses dados foram armazenados na variável quando utilizamos a função `cv2.imread` para ler seus dados. A partir daí é feita a exibição da imagem em uma janela utilizando a função `cv.imgshow` e é definida a propriedade que fará com que a janela permaneça estática na tela. Para finalizar, é escrita em uma nova imagem os dados e, ao clicar em fechar nas funções disponíveis, todas as janelas são finalizadas e seus processos destruídos. 
+
+### Resultado
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Iniciando%20no%20OpenCV/example.gif)
+
+***
+[Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Como-Instalar%3F) | 
+[Próxima](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas)
