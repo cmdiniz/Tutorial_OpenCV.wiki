@@ -7,7 +7,9 @@
 - [Iniciando no OpenCV](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV)
   - [Leitura](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV#leitura)
   - [Escrita](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV#escrita)
-  - [Visualização](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV#visualização-da-imagem)
+  - [Visualização](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV#visualização)
+  - [Fechamento ao executar](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV#fechamento-ao-executar)
+  - [Destruir janela(s)](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV#destruir-janelas)
 
 - [Operações Aritméticas e Lógicas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-Aritm%C3%A9ticas-e-L%C3%B3gicas)
   - [Adição](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#adição)
