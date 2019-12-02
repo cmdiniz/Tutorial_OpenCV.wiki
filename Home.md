@@ -1,14 +1,37 @@
 # Tutorial sobre OpenCV com Python
 
-- [Instalação do Python e do OpenCV](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Instala%C3%A7%C3%A3o-do-Python-e-do-OpenCV)<br>
-- [Leitura e escrita de imagens](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Leitura-e-escrita-de-imagens)<br>
-- [Operações aritméticas e lógicas com imagens](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-aritm%C3%A9ticas-e-l%C3%B3gicas-com-imagens)<br>
-- [Transformações de intensidade](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transforma%C3%A7%C3%B5es-de-intensidade)<br>
-- [Histogramas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Histogramas)<br>
-- [Filtragem espacial](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-espacial)<br>
+- [Como Instalar](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Como-Instalar%3F)
+  - [Python 3](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Como-Instalar%3F#python-3)
+  - [OpenCV, Matplotlib e NumPy](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Como-Instalar%3F#opencv-matplotlib-e-numpy)
+
+- [Iniciando no OpenCV](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV)
+  - [Leitura](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV#leitura)
+  - [Escrita](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV#escrita)
+  - [Visualização](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV#visualização-da-imagem)
+
+- [Operações Aritméticas e Lógicas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-Aritm%C3%A9ticas-e-L%C3%B3gicas)
+  - [Adição](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#adição)
+  - [Subtração](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#subtração)
+  - [Multiplicação](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#multiplicação)
+  - [Divisão](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#divisão)
+  - [Adição ponderada](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#adição-ponderada)
+  - [AND](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#and)
+  - [OR](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#or-união)
+  - [XOR](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#xor)
+  - [NOT](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#not)
+
+- [Transformações de intensidade](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transforma%C3%A7%C3%B5es-de-intensidade)
+
+- [Histogramas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Histogramas)
+
+- [Filtragem espacial](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-espacial)
+
 - [Transformada de Fourier e filtragem no domínio da frequência
-](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-domínio-da-frequência)<br>
-- [Imagens coloridas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Imagens-coloridas)<br>
-- [Operações morfológicas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-morfológicas)<br>
-- [Segmentação](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Segmentação)<br>
+](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-domínio-da-frequência)
+
+- [Imagens coloridas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Imagens-coloridas)
+
+- [Operações morfológicas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-morfológicas)
+
+- [Segmentação](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Segmentação)
 
