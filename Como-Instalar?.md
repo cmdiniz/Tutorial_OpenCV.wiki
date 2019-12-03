@@ -16,8 +16,7 @@ Em alguns sistemas operacionais, como o Windows, o interpretador da linguagem n�
 <details><summary><strong>Linux (terminal)</strong></summary>
 
 - Antes de mais nada, tenha certeza que o seu sistema operacional está atualizado. Para isso, execute como administrador o seguinte comando no terminal: `sudo apt update`.
-- Assim que o sistema atualizar, execute o seguinte comando para fazer a instalação do Python: `sudo apt install python3.8`. Se tudo correr como planejado, o terminal não apresentará nenhum erro. Para verificar se a instalação teve êxito, execute o seguinte comando: `python3.8 --version`. Se tudo correu bem, o terminal deve exibir a versão instalada da linguagem de programação. 
-- Como mostrado na figura abaixo.<br>
+- Assim que o sistema atualizar, execute o seguinte comando para fazer a instalação do Python: `sudo apt install python3.8`. Se tudo correr como planejado, o terminal não apresentará nenhum erro. Para verificar se a instalação teve êxito, execute o seguinte comando: `python3.8 --version`. Se tudo correu bem, o terminal deve exibir a versão instalada da linguagem de programação como mostra a figura abaixo.<br>
 ![](https://i.imgur.com/Nl9oQwb.png)
 
 </details>
@@ -25,7 +24,7 @@ Em alguns sistemas operacionais, como o Windows, o interpretador da linguagem n�
 <details><summary><strong>MacOS</strong></summary>
 
 - Assim como o Windows, o macOS possui um instalador gráfico. Ele pode ser baixado [aqui](www.python.org/downloads), escolhendo a opção referente ao macOS.
-- Assim que o download for efetuado, você deverá executar o arquivo de instalação, que contém a extensão .dmg. A instalação será feita de maneira semelhante ao Windows, sem a necessidade de marcar a opção "Add Python 3.7 to PATH", visto que o sistema faz isso de forma automática. 
+- Ao finalizar o download do arquivo, você deverá executar o arquivo de instalação que contém a extensão .dmg. A instalação será feita de maneira semelhante ao Windows, sem a necessidade de marcar a opção "Add Python 3.7 to PATH", visto que o sistema faz isso de forma automática. 
 
 _Note que, se você estiver rodando a última versão do sistema, o macOS 10.15 (Catalina), você não necessita fazer o download do Python visto que ele já vem instalado por padrão._
 
