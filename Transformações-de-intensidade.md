@@ -2,25 +2,13 @@ Nessa seção você verá como funcionam as três principais transformações de
 
 ## Limiarização
 
-Esta função é conhecida por fazer a binarização de imagem, ou seja, ela é responsável por mapear uma imagem em dois níveis de cores (preto e branco). A seguir é apresentado um exemplo para melhor visualização. Vamos utilizar a seguinte imagem:
-
-![](https://i.imgur.com/VUrgbBu.png)
-
-A limiarização nesta imagem é aplicada utilizado o seguinte código:
+Esta função é conhecida por fazer a binarização de imagem, ou seja, ela é responsável por mapear uma imagem em dois níveis de cores (preto e branco). 
 
 ```python3
-import cv2  
-
-img = cv2.imread('mandril_color.tif', 0)  
-limiar, imgLimiar = cv2.threshold(img, 128, 255, cv2.THRESH_TOZERO_INV)  
-cv2.imshow('Limiar', imgLimiar)  
-cv2.waitKey(0)  
-cv2.destroyAllWindows()
+_, imagem_2 = cv2.threshold(imagem_1, 128, 255, cv2.THRESH_TOZERO_INV)
 ```
 
-Como resultado, podemos perceber uma binarização da imagem colorida mostrada no exemplo acima. 
-
-![](https://i.imgur.com/T01xAxk.png)
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/threshold.gif)
 
 ## Transformação Logarítmica 
 
