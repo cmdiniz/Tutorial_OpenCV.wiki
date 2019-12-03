@@ -13,6 +13,8 @@ A leitura de uma imagem utilizando o OpenCV é feita da seguinte forma:
 ```python
 imagem = cv2.imread('nome da imagem')
 ```
+Se a imagem estiver em um diretório diferente do diretório do arquivo .py, você deverá passar junto com o nome da imagem o path com a localização da imagem.
+
 ### Escrita
 A escrita de uma imagem utilizando o OpenCV é feita da seguinte forma: 
 ```python
