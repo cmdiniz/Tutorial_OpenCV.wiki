@@ -1,11 +1,12 @@
-# Transformação de Intensidade
-Nesta seção será abordado as três principais transformações de intensidade, sendo eles a Limiarização, a Transformação Logarítmica e a Transformação Exponencial.
+Nessa seção você verá como funcionam as três principais transformações de intensidade, sendo elas a limiarização, a transformação logarítmica e a transformação exponencial.
 
 ## Limiarização
-Esta função é conhecida por fazer uma binarização de imagem, ou seja, é responsável por mapear uma imagem em dois níveis (Preto e Branco). Para um melhor esclarecimento vamos analisar o exemplo a seguir. Vamos utilizar a seguinte imagem.
+
+Esta função é conhecida por fazer a binarização de imagem, ou seja, ela é responsável por mapear uma imagem em dois níveis de cores (preto e branco). A seguir é apresentado um exemplo para melhor visualização. Vamos utilizar a seguinte imagem:
+
 ![](https://i.imgur.com/VUrgbBu.png)
 
-Para aplicar a limiarização, basta utilizar o seguinte código:
+A limiarização nesta imagem é aplicada utilizado o seguinte código:
 
 ```python3
 import cv2  
@@ -17,19 +18,21 @@ cv2.waitKey(0)
 cv2.destroyAllWindows()
 ```
 
-Como resultado podemos perceber uma binarização da imagem colorida mostrada no exemplo acima. 
+Como resultado, podemos perceber uma binarização da imagem colorida mostrada no exemplo acima. 
+
 ![](https://i.imgur.com/T01xAxk.png)
 
 ## Transformação Logarítmica 
-Esta transformação tem como principal objetivo comprimir a faixa de valores de pixel mais claros e expandindo a faixa de valores de pixel mais escuros. Vamos analisar um exemplo com a seguinte imagem. 
+
+A transformação logarítmica tem como principal objetivo comprimir a faixa de valores de pixeis mais claros e expandir a faixa de valores de pixeis mais escuros. A seguir é apresentado um exemplo para melhor visualização. Vamos utilizar a seguinte imagem:
+
 ![](https://i.imgur.com/edLRfBn.png)
 
 Para aplicarmos o logaritmo em uma imagem utilizamos a seguinte equação:
 
 > s = c*log (1 + r)
 	
-Transcrevendo este conceita para o código em Python:
-	
+Transcrevendo para a linguagem, tal equação é aplicada utilizado o seguinte código:
 
 ```python3
 import cv2  
@@ -42,11 +45,14 @@ cv2.imshow('log_image',img_log )
 cv2.imshow('original_img',img)  
 cv2.waitKey(0)
 ```
-Após rodar o código, obteve-se o seguinte resultado, onde na esquerda é a imagem original e na esquerda a imagem logarítmica:
+
+Após a execução do código, obteve-se o resultado exibido a direita na imagem a seguir:
+
 ![](https://i.imgur.com/y9GhxnO.png)
 
 ## Transformação Exponencial
-Esta transformação tem como principal objetivo expandir a faixa de valores de pixel mais claros e comprimir a faixa de valores de pixel mais escuros. Sendo assim, é possível normalizarmos as cores de uma determinada imagem. Utilizando o seguinte código:
+
+A transformação exponencial tem como principal objetivo expandir a faixa de valores de pixel mais claros e comprimir a faixa de valores de pixel mais escuros. Sendo assim, é possível normalizarmos as cores de uma determinada imagem. Utilizando o seguinte código:
  
 ```python3
 import cv2
