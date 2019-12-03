@@ -1,4 +1,6 @@
-### Filtragem Gaussiana (blur) 
+Nessa seção você aprenderá como utilizar filtragem espacial juntamente a biblioteca OpenCV.
+
+## Filtragem Gaussiana (blur) 
 
 ```python3
 imagem_2 = cv2.GaussianBlur(imagem_1, (5, 5), cv2.BORDER_DEFAULT)
