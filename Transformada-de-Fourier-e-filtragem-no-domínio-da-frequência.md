@@ -15,6 +15,68 @@ imagem_2 = 20 * np.log(cv2.magnitude(dft_shift[:, :, 0], dft_shift[:, :, 1]))
 ## Filtragem no domínio da frequência
 Para demonstrar um exemplo de filtragem no domínio da frequência, observaremos um exemplo em que é implementada um filtro de passa baixa ideal. Um filtro de passa baixa ideal tem como objetivo deixar passar as baixas frequências de um sinal, sendo que estas frequências estão dentro de um círculo com 30cm de diâmetro, e "corta fora" todas as frequências fora deste círculo. 
 
+``` 
+import cv2
+import numpy as np
+import matplotlib.pyplot as plt
+
+RADIUS = 30
+
+"""
+Cria mascara de circuferencia com raio = 30
+"""
+
+
+def get_mask(img, fshift):
+    rows, cols = img.shape
+    crow, ccol = rows / 2, cols / 2
+
+    n = len(fshift)
+    y, x = np.ogrid[-crow:n - crow, -ccol:n - ccol]
+    mask = x * x + y * y <= RADIUS * RADIUS
+    return mask
+
+
+def inverse_transform(masked_img):
+    f_ishift = np.fft.ifftshift(masked_img)
+    filtered_img = np.fft.ifft2(f_ishift)
+    filtered_img = np.abs(filtered_img)
+    return filtered_img
+
+
+def show_results(filtered_img, magnitude_spectrum):
+    plt.subplot(121), plt.imshow(filtered_img, cmap='gray')
+    plt.title('Imagem de Entrada'), plt.xticks([]), plt.yticks([])
+    plt.subplot(122), plt.imshow(magnitude_spectrum, cmap='gray')
+    plt.title('Espectro de Magnitude'), plt.xticks([]), plt.yticks([])
+    plt.show()
+
+
+def start(filename):
+    img = cv2.imread(filename, 0)
+
+    # CONVERTE PARA DOMINIO DA FREQUENCIA
+    f = np.fft.fft2(img)
+    fshift = np.fft.fftshift(f)
+
+    # PROCESSAMENTO NO DOMINIO DA FREQUENCIA
+    mask = get_mask(img, fshift)
+    masked_img = fshift * mask
+
+    # RETORNA AO DOMINIO ESPACIAL
+    filtered_img = inverse_transform(masked_img)
+    magnitude_spectrum = 100 * np.log(1 + np.abs(masked_img))
+
+    show_results(filtered_img, magnitude_spectrum)
+
+
+filename = "/home/victor/Documentos/standard_test_images/lena_gray_256.tif"
+start(filename)
+``` 
+A partir do código demonstrado, obtivemos a seguinte saída onde resultou-se na comparação da imagem de entrada com o espectro de magnitude da mesma. 
+
+***INSERIR A IMAGEM RESULTANTE AQUI***
+
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-espacial) | 
 [Próxima](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Imagens-coloridas)
