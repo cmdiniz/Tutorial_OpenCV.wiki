@@ -1,6 +1,6 @@
 Nessa seção você aprenderá como utilizar histogramas juntamente a biblioteca OpenCV.
 
-#Histogramas
+# Histogramas
 
 Os histogramas são ferramentas de extrema importância na análise de uma determinada imagem, visto que a partir do gráfico conseguimos adquirir muitas informações, como o nível de contraste, intensidade e etc.
  
