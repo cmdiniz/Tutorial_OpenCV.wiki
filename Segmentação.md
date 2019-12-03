@@ -8,7 +8,7 @@ A detecção de bordas foi desenvolvida pelo professor John F. Canny da Universi
  - **Os pontos de borda devem estar bem localizados:** A distância entre um ponto marcado como uma borda pelo detector e o centro da borda verdadeira deve ser mínima.
  - **Resposta de um único ponto de borda:**  O detector deve retomar apenas um ponto para cada ponto de borda verdadeiro.
  
-A detecção de bordas de uma imagem utilizando o OpenCV é feita da seguinte forma:
+A detecção de bordas de uma imagem utilizando o algoritmo de Canny junto com o OpenCV é feita da seguinte forma:
 
 ```python3
 imagem_2 = cv2.Canny(imagem_1, 100, 200)
@@ -18,7 +18,22 @@ imagem_2 = cv2.Canny(imagem_1, 100, 200)
 
 ## Watershed
 
+O Watershed é uma técnica de segmentação de imagens que utiliza gradientes descendentes para identificar regiões de fronteira e de convergência do gradiente. Desenvolvido por Beucher & Mathmatique, em 1991. o método tem como inspiração a geografia, onde a imagem a ser segmentada é tratada como um relevo, onde o valor de intensidade no nível de cinza é a altura de tal relevo. A parte mais baixa do relevo é tratada como uma bacia hidrográfica e, assim, particionando a imagem em duas regiões distintas, conclui o processo de segmentação.
 
+As principais vantagens do método, em relação a linearização por exemplo, são:
+
+ - Obtenção de imagens segmentadas em mais de duas regiões, algo que não é possível com a limearização, já que ela divide apenas em uma imagem superior e outra inferior.
+ - O controle do modo como as regiões são formadas, segmentando a imagem.
+
+A desvantagem da técnica é que normalmente precisa-se conhecer os pontos onde será considerado como as bacias hidrográficas. Se feito um posicionamento aleatório, a segmentação pode se tornar muito fragmentada, o que não é interessante.
+
+A detecção de bordas de uma imagem utilizando o algoritmo de Watershed junto com o OpenCV é feita da seguinte forma:
+
+```python3
+Inserir algoritmo do Watershed 
+```
+
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Segmenta%C3%A7%C3%A3o/watershed.gif)
 
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-morfol%C3%B3gicas)
