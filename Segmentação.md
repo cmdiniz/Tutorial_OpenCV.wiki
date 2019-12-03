@@ -1,5 +1,3 @@
-
-# Segmentação
 Nesta seção será demostrado a técnica para a detecção de bordas de uma imagem utilizando os conceitos vistos em aulas.
 
 ## Detecção de Bordas
@@ -11,17 +9,12 @@ A detecção de bordas foi desenvolvida pelo professor John F. Canny da Universi
  
  Para corroborar a ideia apresentada, será demonstrado o algoritmo de Canny, juntamento com o resultado adquirido através da execução do mesmo.
 
-    #Autor: Victor
-    import cv2
-    from matplotlib import pyplot as plt 
-    img= cv2.imread('/home/victor/Documentos/standard_test_images/lena_gray_256.tif') 
-    edges= cv2.Canny(img,100,200)
-    plt.subplot(121),plt.imshow(img,cmap = 'gray')
-    plt.title('Original Image'), plt.xticks([]),plt.yticks([])
-    plt.subplot(122),plt.imshow(edges,cmap = 'gray')
-    plt.title('Edge Image'), plt.xticks([]),plt.yticks([])
-    plt.show()
-Após a execução do algoritmo de Canny, iremos obter o contorno da imagem passada como parâmetro de entrada na função cv2.imread().
 
+```python3
+imagem_2 = cv2.Canny(imagem_1, 100, 200)
+```
 
-**COLOCAR O RESULTADO AQUI**
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Segmenta%C3%A7%C3%A3o/canny.gif)
+
+***
+[Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-morfol%C3%B3gicas)
