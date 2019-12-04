@@ -34,10 +34,10 @@ Então, o que acontece é que todos os pixels próximos ao limite serão descart
 import cv2
 import numpy as np
 
-# Reading the input image
+# lendo a imagem
 img = cv2.imread('image.png', 0) 
 
-# Taking a matrix of size 5 as the kernel
+# Ocupando uma matriz de tamanho 5 para o kernel
 kernel = np.ones((5,5), np.uint8)
 
 img_erosion = cv2.erode(img, kernel, iterations=1)
@@ -47,7 +47,8 @@ cv2.imshow('Erosion', img_erosion)
 
 cv2.waitKey(0)
 ```
-----> Gif
+#### Resultado
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/3966fc45b5d7cdf9e1c50a8a6f42db63ef1435c7/operacoes_morfologicas/erosion.gif)
 
 ### Dilatation()
 
@@ -68,7 +69,8 @@ cv2.imshow('Dilation', img_dilation)
 cv2.waitKey(0)
 ```
 
---> GIF
+#### Resultado
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/3966fc45b5d7cdf9e1c50a8a6f42db63ef1435c7/operacoes_morfologicas/dilation.gif)
 
 ## Opening() e closing()
 
@@ -115,14 +117,14 @@ cv2.imshow('Opening', img_opening)
 
 cv2.waitKey(0)
 ```
-
---> GIF
+#### Resultado
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/3966fc45b5d7cdf9e1c50a8a6f42db63ef1435c7/operacoes_morfologicas/opening.gif)
 
 ### Closing
 
 O closing é inverso do opening, dilatação seguida pela erosão. É útil para fechar pequenos furos dentro dos objetos em primeiro plano ou pequenos pontos pretos no objeto. Aqui usamos a função da seguinte forma:
 
-`cv2.morphologyEx(img, cv2.MORPH_CLOSE, kernel)``
+`cv2.morphologyEx(img, cv2.MORPH_CLOSE, kernel)`
 
 #### Exemplo
 
@@ -139,8 +141,60 @@ cv2.imshow('Opening', img_closing)
 
 cv2.waitKey(0)
 ```
+#### Resultado
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/3966fc45b5d7cdf9e1c50a8a6f42db63ef1435c7/operacoes_morfologicas/closing.gif)
 
---> GIF
+## Hit-Miss
+
+A transformação Acertar ou Perder é útil para encontrar padrões em imagens binárias. Em particular, encontra os pixels cuja vizinhança corresponde à forma de um primeiro elemento estruturador B1, enquanto não corresponde à forma de um segundo elemento estruturante B2 ao mesmo tempo. Matematicamente, a operação aplicada a uma imagem A pode ser expressa da seguinte maneira:
+
+**A⊛B = (A⊖B1) ∩ (Ac⊖B2)**
+
+Portanto, a operação de hit ou miss compreende três etapas:
+
+**1** - _Aplica erode() a imagem A com o elemento estruturador B1._
+
+**2** - _Aplica erode() no complemento da imagem A (Ac) com o elemento estruturador B2._
+
+**3** - _AND dos resultados das etapas 1 e 2._
+
+#### Exemplo
+```python
+import cv2 as cv
+import numpy as np
+input_image = np.array((
+    [0, 0, 0, 0, 0, 0, 0, 0],
+    [0, 255, 255, 255, 0, 0, 0, 255],
+    [0, 255, 255, 255, 0, 0, 0, 0],
+    [0, 255, 255, 255, 0, 255, 0, 0],
+    [0, 0, 255, 0, 0, 0, 0, 0],
+    [0, 0, 255, 0, 0, 255, 255, 0],
+    [0,255, 0, 255, 0, 0, 255, 0],
+    [0, 255, 255, 255, 0, 0, 0, 0]), dtype="uint8")
+kernel = np.array((
+        [0, 1, 0],
+        [1, -1, 1],
+        [0, 1, 0]), dtype="int")
+output_image = cv.morphologyEx(input_image, cv.MORPH_HITMISS, kernel)
+rate = 50
+kernel = (kernel + 1) * 127
+kernel = np.uint8(kernel)
+kernel = cv.resize(kernel, None, fx = rate, fy = rate, interpolation = cv.INTER_NEAREST)
+cv.imshow("kernel", kernel)
+cv.moveWindow("kernel", 0, 0)
+input_image = cv.resize(input_image, None, fx = rate, fy = rate, interpolation = cv.INTER_NEAREST)
+cv.imshow("Original", input_image)
+cv.moveWindow("Original", 0, 200)
+output_image = cv.resize(output_image, None , fx = rate, fy = rate, interpolation = cv.INTER_NEAREST)
+cv.imshow("Hit or Miss", output_image)
+cv.moveWindow("Hit or Miss", 500, 200)
+cv.waitKey(0)
+cv.destroyAllWindows()
+```
+#### Resultado
+<img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/3966fc45b5d7cdf9e1c50a8a6f42db63ef1435c7/operacoes_morfologicas/hit.png" height="400" width="700"/>
+
+
 Referências:
 https://docs.opencv.org/4.1.2/db/df6/tutorial_erosion_dilatation.html
 https://docs.opencv.org/4.1.2/d3/dbe/tutorial_opening_closing_hats.html
