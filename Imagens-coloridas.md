@@ -33,6 +33,8 @@ O código acima mesclará canais individuais em uma única imagem colorida e exi
 
 # R
 ![](https://i.imgur.com/7Ahnwqt.png)
+
+## Funções:
 __________________________________________
 ### Função cvtColor
 
