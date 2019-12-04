@@ -33,6 +33,27 @@ O código acima mesclará canais individuais em uma única imagem colorida e exi
 
 # R
 ![](https://i.imgur.com/7Ahnwqt.png)
+__________________________________________
+### cvtColor
+
+Função Utilizada para converter de BGR para RGB Importaremos a biblioteca PILL e leremos a Imagem.
+
+![](https://i.imgur.com/RdXdTRA.png)
+
+Vários espaços de cores como RGB, BGR, HSV podem ser mutuamente convertidos usando a função OpenCV cvtColor().
+A função cv2.COLOR_BGR2RGB converte BGR em RGB, quando convertido em RGB, a imagem será salva na pasta selecionada.
+
+![](https://i.imgur.com/12sq1ny.png)
+
+# Imagem Convertida.
+
+![](https://i.imgur.com/S79sFQP.png)
+
+
+
+
+
+
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia) | 
 [Próxima](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-morfol%C3%B3gicas)
