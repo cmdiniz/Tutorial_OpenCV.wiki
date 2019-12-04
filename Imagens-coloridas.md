@@ -3,10 +3,36 @@ A utilização da cor no processamento de Imagem é motivado por dois fatores pr
 
 ## Métodos de Crescimento de Regiões:
 
-### Merging 
+### Merging e Splint
 
+Primeiro importar as Bibliotecas, e leremos uma imagem usando cv2.imread.
 
+![](https://i.imgur.com/aTKRVKd.png)
 
+Agora, como é uma imagem colorida, ela consiste em três canais, a saber, RGB (vermelho, verde e azul), mas no caso do OpenCV, será BGR, pois o OpenCV usa esse formato de cor.
+Agora podemos dividir esta imagem em canais individuais usando o comando cv2.imsplit.
+
+![](https://i.imgur.com/WWzV4DX.png)
+
+O código acima divide a imagem colorida em canais individuais e exibe cada imagem de canal.
+Observe que usamos b, g, r em vez de r, b, g ao salvar os canais individuais do comando split, pois o OpenCV usa esse formato de cor.
+Agora também podemos mesclar canais de cores individuais para formar uma imagem colorida.
+
+![](https://i.imgur.com/BauKXZs.png)
+
+O código acima mesclará canais individuais em uma única imagem colorida e exibirá a imagem.
+
+# Imagem Original
+![](https://i.imgur.com/boLwrFA.png)
+
+# B
+![](https://i.imgur.com/ptwKPoa.png)
+
+# G
+![](https://i.imgur.com/KStKmLQ.png)
+
+# R
+![](https://i.imgur.com/7Ahnwqt.png)
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia) | 
 [Próxima](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-morfol%C3%B3gicas)
