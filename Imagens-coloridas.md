@@ -34,7 +34,7 @@ O código acima mesclará canais individuais em uma única imagem colorida e exi
 # R
 ![](https://i.imgur.com/7Ahnwqt.png)
 __________________________________________
-### cvtColor
+### Função cvtColor
 
 Função Utilizada para converter de BGR para RGB Importaremos a biblioteca PILL e leremos a Imagem.
 
@@ -45,13 +45,15 @@ A função cv2.COLOR_BGR2RGB converte BGR em RGB, quando convertido em RGB, a im
 
 ![](https://i.imgur.com/12sq1ny.png)
 
-# Imagem Convertida.
+# Imagem em RGB.
 
 ![](https://i.imgur.com/S79sFQP.png)
 
 
+_________________________________________________________________________
 
-
+### Função imshow e imwrite
+A função imwrite()é usada para gravar uma imagem na memória no disco e a função imshow() e usada para exibir uma imagem na memória.
 
 
 ***
