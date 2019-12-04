@@ -25,13 +25,13 @@ O código acima mesclará canais individuais em uma única imagem colorida e exi
 # Imagem Original
 ![](https://i.imgur.com/boLwrFA.png)
 
-# B
+## B
 ![](https://i.imgur.com/ptwKPoa.png)
 
-# G
+## G
 ![](https://i.imgur.com/KStKmLQ.png)
 
-# R
+## R
 ![](https://i.imgur.com/7Ahnwqt.png)
 
 ## Funções:
@@ -47,7 +47,7 @@ A função cv2.COLOR_BGR2RGB converte BGR em RGB, quando convertido em RGB, a im
 
 ![](https://i.imgur.com/12sq1ny.png)
 
-# Imagem em RGB.
+## Imagem em RGB.
 
 ![](https://i.imgur.com/S79sFQP.png)
 
@@ -57,6 +57,36 @@ _________________________________________________________________________
 ### Função imshow e imwrite
 A função imwrite()é usada para gravar uma imagem na memória no disco e a função imshow() e usada para exibir uma imagem na memória.
 
+Carrega uma imagem usando 'imread' especificando o caminho para a imagem 
+
+![](https://i.imgur.com/v8ejkqE.png)
+
+Nosso arquivo 'teste.png' agora está carregado e armazenado em uma variável.
+Para exibir nossa variável, usamos 'imshow' 
+O primeiro parâmetro será título mostrado na janela da imagem, o segundo parâmetro é a variável da imagem. 
+
+![](https://i.imgur.com/E3qqJ4e.png)
+
+A função 'waitKey' nos permite aguardar um pressionamento de tecla  quando uma janela de imagem é aberta ao deixá-la em branco, ela apenas espera que qualquer tecla seja pressionada antes de continuar. 
+Colocando números (exceto 0), podemos especificar um atraso para quanto tempo você mantém a janela aberta (o tempo está em milissegundos aqui.
+
+A função destroyAllWindows fecha todas as janelas abertas 
+
+![](https://i.imgur.com/eveaQSC.png)
+
+Imprimi cada dimensão da imagem
+
+![](https://i.imgur.com/N0jGNCw.png)
+
+Salva a Imagem
+
+![](https://i.imgur.com/jLqklc2.png)
+
+# Resultado
+
+![](https://i.imgur.com/Sev9u1q.png)
+
+![](https://i.imgur.com/IT3GmmA.png)
 
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia) | 
