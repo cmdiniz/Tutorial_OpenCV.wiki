@@ -1,14 +1,14 @@
 # Tutorial sobre OpenCV com Python
 
-- [Como Instalar](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Como-Instalar%3F)
-  - [Python 3](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Como-Instalar%3F#python-3)
-  - [OpenCV, Matplotlib e NumPy](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Como-Instalar%3F#opencv-matplotlib-e-numpy)
+1. [Como Instalar](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Como-Instalar%3F)
+1.1. [Python 3](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Como-Instalar%3F#python-3)
+1.2. [OpenCV, Matplotlib e NumPy](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Como-Instalar%3F#opencv-matplotlib-e-numpy)
 
-- [Iniciando no OpenCV](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV)
-  - [Leitura](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV#leitura)
-  - [Escrita](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV#escrita)
-  - [Visualização](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV#visualização)
-  - [Fechamento ao executar](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV#fechamento-ao-executar)
+2. [Iniciando no OpenCV](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV)
+2.1. [Leitura](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV#leitura)
+2.2. [Escrita](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV#escrita)
+2.3. [Visualização](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV#visualização)
+2.4. [Fechamento ao executar](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV#fechamento-ao-executar)
   - [Destruir janela(s)](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV#destruir-janelas)
 
 - [Operações Aritméticas e Lógicas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-Aritm%C3%A9ticas-e-L%C3%B3gicas)
