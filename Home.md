@@ -15,36 +15,40 @@
 2.3. [Visualização](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV#visualização)
 
 2.4. [Fechamento ao executar](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV#fechamento-ao-executar)
+
 2.5. [Destruir janela(s)](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV#destruir-janelas)
 
-2.6. [Operações Aritméticas e Lógicas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-Aritm%C3%A9ticas-e-L%C3%B3gicas)
+3. [Operações Aritméticas e Lógicas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-Aritm%C3%A9ticas-e-L%C3%B3gicas)
 
-2.6.1. [Adição](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#adição)
+3.1. [Adição](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#adição)
 
-2.6.2. [Subtração](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#subtração)
+3.2. [Subtração](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#subtração)
 
-2.6.3. [Multiplicação](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#multiplicação)
+3.3. [Multiplicação](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#multiplicação)
 
-2.6.4. [Divisão](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#divisão)
+3.4. [Divisão](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#divisão)
 
-2.11. [Adição ponderada](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#adição-ponderada)
-  - [AND](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#and)
-  - [OR](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#or-união)
-  - [XOR](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#xor)
-  - [NOT](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#not)
+3.5. [Adição ponderada](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#adição-ponderada)
 
-- [Transformações de intensidade](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transforma%C3%A7%C3%B5es-de-intensidade)
+3.6. [AND](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#and)
 
-- [Histogramas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Histogramas)
+3.7. [OR](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#or-união)
 
-- [Filtragem espacial](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-espacial)
+3.8. [XOR](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#xor)
 
-- [Transformada de Fourier e filtragem no domínio da frequência
+3.9. [NOT](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#not)
+
+4. [Transformações de intensidade](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transforma%C3%A7%C3%B5es-de-intensidade)
+
+5. [Histogramas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Histogramas)
+
+6. [Filtragem espacial](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-espacial)
+
+7. [Transformada de Fourier e filtragem no domínio da frequência
 ](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-domínio-da-frequência)
 
-- [Imagens coloridas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Imagens-coloridas)
+8. [Imagens coloridas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Imagens-coloridas)
 
-- [Operações morfológicas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-morfológicas)
+9. [Operações morfológicas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-morfológicas)
 
-- [Segmentação](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Segmentação)
-
+10. [Segmentação](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Segmentação)
