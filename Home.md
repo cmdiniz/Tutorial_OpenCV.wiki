@@ -1,7 +1,9 @@
 # Tutorial sobre OpenCV com Python
 
 1. [Como Instalar](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Como-Instalar%3F)
+
 1.1. [Python 3](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Como-Instalar%3F#python-3)
+
 1.2. [OpenCV, Matplotlib e NumPy](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Como-Instalar%3F#opencv-matplotlib-e-numpy)
 
 2. [Iniciando no OpenCV](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV)
