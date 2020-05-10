@@ -67,9 +67,11 @@ cap.release() # libera a câmera
 cv2.destroyAllWindows() # fecha todas as janelas
 ``` 
 
-Abaixo pode ser verificada a saída do script.
+Abaixo pode ser verificado o resultado do script:
 
 ![capture_video_exemplo](https://media.giphy.com/media/UsSpMhkRP7V8y6YEWp/giphy.gif)
+
+Um exemplo com mais recursos pode ser encontrado em: [capture_video_exemplo_completo](https://github.com/CleberPeter/Tutorial_OpenCV/blob/cleber_branch/Captura_leitura_escrita_de_sequencias_de_frames/Captura/captura_video_exemplo.py). Neste, os frames capturados são salvos em um diretório e com um período de amostragem ambos previamente definidos pelo usuário.
 
 ## Outras funções
 
