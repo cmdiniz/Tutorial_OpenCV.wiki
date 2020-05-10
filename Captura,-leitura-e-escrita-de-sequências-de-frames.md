@@ -1,4 +1,4 @@
-Nessa seção abordaremos os principais métodos para **captura**, **leitura** e **escrita** de vídeos através da biblioteca OpenCV no Python.
+Nessa seção abordaremos os principais métodos para **captura**, **leitura** e **escrita** de sequências de frames através da biblioteca OpenCV no Python.
 
 Ressaltasse que para todos os métodos utilizados neste documento é necessário previamente que se instancie um objeto da classe **VideoCapture**. O método construtor utilizado para instanciar este objeto é o que irá definir qual das ações (captura,leitura,escrita) se pretende executar.
 
@@ -39,7 +39,7 @@ else:
 
 ### Exemplo
 
-O script abaixo representa um exemplo mínimo para a captura de sequências contínuas de frames com o OpenCV no Python. Neste, cada um dos frames coletados é convertido no padrão escala de cinza e posteriormente é pode ser visualizado.
+O script abaixo representa um exemplo mínimo para a captura de sequências contínuas de frames com o OpenCV no Python. Neste, cada um dos frames coletados é convertido no padrão escala de cinza e posteriormente pode ser visualizado.
 
 ```python
 import cv2 # importa OpenCV
