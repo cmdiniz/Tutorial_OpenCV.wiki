@@ -252,6 +252,24 @@ Nessa seção serão detalhados outros métodos pertinentes da classe **videoCap
 
 Após a conclusão do processo de manipulação da câmera é SEMPRE necessário executar o método **release()**. Este método tem a finalidade de avisar ao sistema operacional que a câmera está liberada para que outro processo possa utilizá-la.
 
+A execução do **release()** também é necessária para a classe **VideoWriter**, neste caso indica ao sistema operacional que o arquivo de vídeo foi escrito e está disponível para execução.
+
 ```python
 cap.release()
+``` 
+
+### Get e Set
+
+Os métodos Get e Set da classe **videoCapture** permitem extrair e atribuir características aos vídeos. Para indicar qual parâmetro será manipulado é necessário que se indique o index do parâmetro. Estes indexes são definidos através de uma extensa lista de macros, disponível em: [Lista de Macros Vídeo - OpenCV](https://docs.opencv.org/3.4/d4/d15/group__videoio__flags__base.html#gaeb8dd9c89c10a5c63c139bf7c4f5704d)
+
+Dentre as macros existentes as de uso mais recorrente são:
+* cv2.CAP_PROP_FRAME_WIDTH - largura em pixels do frame
+* cv2.CAP_PROP_FRAME_HEIGHT - altura em pixels do frame
+* cv2.CAP_PROP_FPS - quantidade de frames por segundo do vídeo
+* cv2.CAP_PROP_FRAME_COUNT - quantidade de frames do vídeo
+
+O exemplo abaixo efetua a obtenção da largura em pixels do frame:
+
+```python
+largura = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))  # extrai a largura dos frames vídeo
 ``` 
