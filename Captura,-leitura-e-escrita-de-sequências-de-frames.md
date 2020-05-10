@@ -242,6 +242,7 @@ cv2.destroyAllWindows() # fecha todas as janelas
 ``` 
 Abaixo pode ser verificado o resultado do script:
 
+![Exemplo de escrita de vídeo](https://github.com/CleberPeter/Tutorial_OpenCV/blob/cleber_branch/Captura_leitura_escrita_de_sequencias_de_frames/Arquivos/escrita_video_exemplo.gif?raw=true)
 
 ## Outras funções
 
