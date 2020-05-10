@@ -39,6 +39,8 @@ else:
 
 ### Exemplo
 
+O script abaixo representa um exemplo mínimo para a captura de sequências contínuas de frames com o OpenCV no Python. Neste, cada um dos frames coletados é convertido no padrão escala de cinza e posteriormente é mostrado na janela.
+
 ```python
 import cv2 # importa OpenCV
 
