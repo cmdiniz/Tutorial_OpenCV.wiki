@@ -71,7 +71,7 @@ Abaixo pode ser verificado o resultado do script:
 
 ![capture_video_exemplo](https://github.com/CleberPeter/Tutorial_OpenCV/blob/cleber_branch/Captura_leitura_escrita_de_sequencias_de_frames/Arquivos/captura_video_exemplo.gif?raw=true)
 
-Um exemplo com mais recursos pode ser encontrado em: [capture_video_exemplo_completo](https://github.com/CleberPeter/Tutorial_OpenCV/blob/cleber_branch/Captura_leitura_escrita_de_sequencias_de_frames/Captura/captura_video_exemplo.py). Neste, os frames capturados são salvos com um período de amostragem definido pelo usuário, também é facultado ao usuário definir o diretório em que os frames serão salvos.
+Um exemplo com mais recursos pode ser encontrado em: [capture_video_exemplo_completo](https://github.com/CleberPeter/Tutorial_OpenCV/blob/cleber_branch/Captura_leitura_escrita_de_sequencias_de_frames/Captura/captura_video_exemplo.py). Neste, os frames capturados são salvos com um período de amostragem definido pelo usuário. Também é facultado ao usuário definir o diretório em que estes frames serão salvos.
 
 ## Leitura
 
