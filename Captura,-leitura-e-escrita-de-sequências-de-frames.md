@@ -73,6 +73,10 @@ Abaixo pode ser verificado o resultado do script:
 
 Um exemplo com mais recursos pode ser encontrado em: [capture_video_exemplo_completo](https://github.com/CleberPeter/Tutorial_OpenCV/blob/cleber_branch/Captura_leitura_escrita_de_sequencias_de_frames/Captura/captura_video_exemplo.py). Neste, os frames capturados são salvos em um diretório e com um período de amostragem ambos previamente definidos pelo usuário.
 
+## Leitura
+
+
+
 ## Outras funções
 
 Nessa seção serão detalhados outros métodos pertinentes do objeto videoCapture. 
