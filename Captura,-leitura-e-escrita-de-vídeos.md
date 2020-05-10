@@ -39,7 +39,7 @@ else:
 
 ### Exemplo
 
-O script abaixo representa um exemplo mínimo para a captura de sequências contínuas de frames com o OpenCV no Python. Neste, cada um dos frames coletados é convertido no padrão escala de cinza e posteriormente é mostrado na janela.
+O script abaixo representa um exemplo mínimo para a captura de sequências contínuas de frames com o OpenCV no Python. Neste, cada um dos frames coletados é convertido no padrão escala de cinza e posteriormente é pode ser visualizado.
 
 ```python
 import cv2 # importa OpenCV
@@ -53,7 +53,7 @@ while(True): # laço infinito
     if (ret): 
         print('Frame capturado com sucesso.')
         gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY) # converte o frame para a escala de cinza
-        cv2.imshow('videoCaptureExemplo',gray) # mostra o frame
+        cv2.imshow('captura_video_exemplo',gray) # mostra o frame
 
     else:
         print('Erro ao capturar o frame.')
@@ -66,6 +66,10 @@ while(True): # laço infinito
 cap.release() # libera a câmera
 cv2.destroyAllWindows() # fecha todas as janelas
 ``` 
+
+Abaixo pode ser verificada a saída do script.
+
+![capture_video_exemplo](https://media.giphy.com/media/UsSpMhkRP7V8y6YEWp/giphy.gif)
 
 ## Outras funções
 
