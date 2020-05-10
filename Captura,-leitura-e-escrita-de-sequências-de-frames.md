@@ -92,6 +92,9 @@ Nesta abordagem deve ser passado como parâmetro ao construtor da classe uma exp
 ```python
 cap = cv2.VideoCapture("../Arquivos/frames/frame_%01d.png")
 ``` 
+Abaixo segue o diretório:
+
+![diretorio_exemplo](https://github.com/CleberPeter/Tutorial_OpenCV/blob/cleber_branch/Captura_leitura_escrita_de_sequencias_de_frames/Arquivos/exemplo_diretorio.png?raw=true)
 
 ### Reprodução
 
@@ -155,6 +158,7 @@ cv2.destroyAllWindows() # fecha todas as janelas
 ``` 
 Abaixo é possível verificar o resultado do script:
 
+![Resultado_leitura_imagem_exemplo](https://github.com/CleberPeter/Tutorial_OpenCV/blob/cleber_branch/Captura_leitura_escrita_de_sequencias_de_frames/Arquivos/leitura_video_exemplo.gif?raw=true)
 
 ## Outras funções
 
