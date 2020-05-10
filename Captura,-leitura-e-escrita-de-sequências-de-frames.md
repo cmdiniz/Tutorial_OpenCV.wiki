@@ -98,11 +98,13 @@ Abaixo segue o diretório:
 
 ### Reprodução
 
-Para que o vídeo seja visualizado corretamente é necessário que se calcule um período de amostragem para a coleta dos frames, que é realizada através do método read(). Este período depende da quantidade de frames por segundo **(fps)** com a qual o vídeo foi codificado e também do tempo total do vídeo. Uma escolha inadequada do período impacta em uma reprodução ou muito rápida(período inferior ao adequado) ou muito lenta do vídeo(período superior ao adequado). Em algumas situações um período superior ao adequado é utilizado, nestes casos obtemos o efeito de visualização em **câmera lenta**.
+Para que o vídeo seja visualizado corretamente é necessário que se calcule um período de amostragem para a coleta dos frames, que é realizada através do método read(). Este período depende da quantidade de frames por segundo **(fps)** com a qual o vídeo foi codificado e também do tempo total do vídeo. 
+
+Uma escolha inadequada do período impacta em uma reprodução ou muito rápida(período inferior ao adequado) ou muito lenta do vídeo(período superior ao adequado). Em algumas situações um período superior ao adequado é utilizado, nestes casos obtemos o efeito de visualização em **câmera lenta**.
 
 ### Exemplo
 
-No exemplo abaixo são coletadas diversas informações sobre o vídeo e a partir destas é calculado o período de amostragem. Para garantir uma periodicidade constante na captura dos frames é utilizado um delay na execução do script, através da função **waitKey**. Também é adicionado a cada frame o número do frame em questão e o fps do vídeo.
+No exemplo abaixo são coletadas diversas informações sobre o vídeo e a partir destas é calculado o período de amostragem. Para garantir uma periodicidade constante na captura dos frames é utilizado um delay na execução do script, através da função **waitKey**. Também é adicionado a cada frame o seu número e a quantidade de frames por segundo do vídeo.
 
 ```python
 import cv2 # importa OpenCV
@@ -162,7 +164,8 @@ Abaixo é possível verificar o resultado do script:
 
 ## Escrita
 
-Nesta seção abordaremos como criar um arquivo de vídeo através da biblioteca OpenCV no Python. Primeiramente é necessário que se crie um objeto da classe **VideoWriter**. O construtor dessa classe exige que sejam passados:
+Nesta seção abordaremos como criar um arquivo de vídeo através da biblioteca OpenCV no Python. Primeiramente é necessário que se crie um objeto da classe **VideoWriter**. O construtor dessa classe exige que seja fornecido:
+
 * Nome do arquivo;
 * Codificação que será utilizada para o vídeo;
 * Quantidade de frames por segundo (fps);
@@ -201,7 +204,7 @@ largura = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))  # extrai a largura dos frames
 altura = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT)) # extrai a altura dos frames 
 
 fourcc = cv2.VideoWriter_fourcc(*'XVID') # atribiu código fourcc do codec de vídeo
-out = cv2.VideoWriter('../Arquivos/escrita_video.avi',fourcc, framesPorSegundo, (largura,altura)) # cria objeto da classe VideoWriter
+out = cv2.VideoWriter('../Arquivos/escrita_video_exemplo.avi',fourcc, framesPorSegundo, (largura,altura)) # cria objeto da classe VideoWriter
 
 tempoInicial = time.time() # atribui momento inicial
 
@@ -222,7 +225,7 @@ while(True): # laço infinito
         
         out.write(image) # escreve frame no vídeo
 
-        cv2.imshow('leitura_video_exemplo',image) # mostra o frame
+        cv2.imshow('escrita_video_exemplo',image) # mostra o frame
 
         contadorFrames+=1 # incrementa o contador de frames
 
@@ -242,7 +245,7 @@ Abaixo pode ser verificado o resultado do script:
 
 ## Outras funções
 
-Nessa seção serão detalhados outros métodos pertinentes do objeto videoCapture. 
+Nessa seção serão detalhados outros métodos pertinentes da classe **videoCapture**. 
 
 ### Release
 
