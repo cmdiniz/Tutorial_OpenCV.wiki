@@ -98,11 +98,11 @@ Abaixo segue o diretório:
 
 ### Reprodução
 
-Para que o vídeo seja visualizado corretamente é necessário que se calcule um período de amostragem para a coleta dos frames, isto é, execução do método read(). Este período depende da quantidade de frames por segundo **(fps)** com a qual o vídeo foi codificado e também do tempo do vídeo. Uma escolha inadequada do período impacta em uma reprodução ou muito rápida ou muito lenta do vídeo.
+Para que o vídeo seja visualizado corretamente é necessário que se calcule um período de amostragem para a coleta dos frames, que é realizada através do método read(). Este período depende da quantidade de frames por segundo **(fps)** com a qual o vídeo foi codificado e também do tempo total do vídeo. Uma escolha inadequada do período impacta em uma reprodução ou muito rápida(período inferior ao adequado) ou muito lenta do vídeo(período superior ao adequado). Em algumas situações um período superior ao adequado é utilizado, nestes casos obtemos o efeito de visualização em **câmera lenta**.
 
 ### Exemplo
 
-No exemplo abaixo são coletadas diversas informações sobre o vídeo e a partir destas é calculado o período de amostragem. Também é adicionado a cada frame o número do frame em questão e o fps do vídeo.
+No exemplo abaixo são coletadas diversas informações sobre o vídeo e a partir destas é calculado o período de amostragem. Para garantir uma periodicidade constante na captura dos frames é utilizado um delay na execução do script, através da função **waitKey**. Também é adicionado a cada frame o número do frame em questão e o fps do vídeo.
 
 ```python
 import cv2 # importa OpenCV
@@ -161,6 +161,84 @@ Abaixo é possível verificar o resultado do script:
 ![Resultado_leitura_imagem_exemplo](https://github.com/CleberPeter/Tutorial_OpenCV/blob/cleber_branch/Captura_leitura_escrita_de_sequencias_de_frames/Arquivos/leitura_video_exemplo.gif?raw=true)
 
 ## Escrita
+
+Nesta seção abordaremos como criar um arquivo de vídeo através da biblioteca OpenCV no Python. Primeiramente é necessário que se crie um objeto da classe **VideoWriter**. O construtor dessa classe exige que sejam passados:
+* Nome do arquivo;
+* Codificação que será utilizada para o vídeo;
+* Quantidade de frames por segundo (fps);
+* Resolução dos frames (largura x altura);
+
+```python
+out = cv2.VideoWriter('nome_arquivo.formato', codec_fourcc, fps, (largura,altura))
+``` 
+
+A especificação da codificação utilizada deve ser efetuada através do código **FourCC**, um código padrão de 4 bytes que indica a codificação do vídeo. A lista de todos as codificações suportados por este padrão pode ser obtida em [FourCC_Codecs](http://www.fourcc.org/codecs.php). No exemplo abaixo é utilizada a codificação XVID, com 20 fps e resolução de 640x480 no formato avi.
+
+```python
+out = cv2.VideoWriter('output.avi', cv2.VideoWriter_fourcc(*'XVID'), 20.0, (640,480))
+``` 
+
+### Exemplo
+No exemplo abaixo é produzido um vídeo com 10 frames por segundo a partir de um conjunto de imagens amostradas a 2 frames por segundo, como resultado obtemos um vídeo "acelerado", afinal o tempo total do vídeo é diminuído 5x.
+
+```python
+import cv2 # importa OpenCV
+import time # importa a classe tempo
+
+### inicializacoes ###
+contadorFrames = 0 # inicializa o contador de frames
+framesPorSegundo = 10 # atribui a quantidade de frames que deve ser visualizada em 1s
+
+fonte = cv2.FONT_HERSHEY_SIMPLEX # configura a fonte do texto
+escalaDaFonte = 0.8 # configura o tamanho da fonte do texto
+cor = (255, 0, 0) # cor no formato BGR
+espessuraTexto = 1 # configura a espessurada da fonte do texto
+######################
+
+cap = cv2.VideoCapture("../Arquivos/frames/frame_%01d.png") # cria objeto da classe VideoCapture | seleciona endereço do conjunto de imagens
+
+largura = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))  # extrai a largura dos frames 
+altura = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT)) # extrai a altura dos frames 
+
+fourcc = cv2.VideoWriter_fourcc(*'XVID') # atribiu código fourcc do codec de vídeo
+out = cv2.VideoWriter('../Arquivos/escrita_video.avi',fourcc, framesPorSegundo, (largura,altura)) # cria objeto da classe VideoWriter
+
+tempoInicial = time.time() # atribui momento inicial
+
+while(True): # laço infinito
+
+    ret, frame = cap.read() # captura o frame
+        
+    if (ret): 
+        # print('Frame capturado com sucesso.')
+        
+        org = (int(largura*0.7), int(altura*0.2)) # atribui a posição do texto
+        texto = 'frame: ' + str(contadorFrames) # atribui o texto com o número do frame
+        image = cv2.putText(frame, texto, org, fonte, escalaDaFonte, cor, espessuraTexto, cv2.LINE_AA) # escreve o texto
+
+        org = (int(largura*0.7), int(altura*0.2)+30) # atribui a posição do texto
+        texto = 'tempo: ' + str(round(time.time()-tempoInicial,2)) + 's' # atribui o texto com a quantidade de frames por segundo
+        image = cv2.putText(frame, texto, org, fonte, escalaDaFonte, cor, espessuraTexto, cv2.LINE_AA) 
+        
+        out.write(image) # escreve frame no vídeo
+
+        cv2.imshow('leitura_video_exemplo',image) # mostra o frame
+
+        contadorFrames+=1 # incrementa o contador de frames
+
+    else:
+        print('Erro ao capturar o frame.')
+        break
+
+    if cv2.waitKey(100) & 0xFF == ord('q'): # aguarda a tecla 'q' 
+        break
+
+cap.release() # libera a câmera
+out.release() # libera o arquivo de vídeo
+cv2.destroyAllWindows() # fecha todas as janelas
+``` 
+Abaixo pode ser verificado o resultado do script:
+
 
 ## Outras funções
 
