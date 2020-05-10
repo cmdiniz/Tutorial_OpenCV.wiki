@@ -160,6 +160,8 @@ Abaixo é possível verificar o resultado do script:
 
 ![Resultado_leitura_imagem_exemplo](https://github.com/CleberPeter/Tutorial_OpenCV/blob/cleber_branch/Captura_leitura_escrita_de_sequencias_de_frames/Arquivos/leitura_video_exemplo.gif?raw=true)
 
+## Escrita
+
 ## Outras funções
 
 Nessa seção serão detalhados outros métodos pertinentes do objeto videoCapture. 
