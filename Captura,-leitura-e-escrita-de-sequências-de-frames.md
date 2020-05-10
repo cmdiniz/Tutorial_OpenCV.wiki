@@ -99,7 +99,7 @@ Para que o vídeo seja visualizado corretamente é necessário que se calcule um
 
 ### Exemplo
 
-No exemplo abaixo são coletadas diversas informações sobre o vídeo e a partir destas é calculado o período de amostragem, o qual depende tanto do tempo do vídeo quanto de seu fps.
+No exemplo abaixo são coletadas diversas informações sobre o vídeo e a partir destas é calculado o período de amostragem. Também é adicionado a cada frame o número do frame em questão e o fps do vídeo.
 
 ```python
 import cv2 # importa OpenCV
@@ -153,6 +153,7 @@ while((time.time()-tempoInicial) < tempoVideo): # tempo do vídeo atingido?
 cap.release() # libera a câmera
 cv2.destroyAllWindows() # fecha todas as janelas
 ``` 
+Abaixo é possível verificar o resultado do script:
 
 
 ## Outras funções
