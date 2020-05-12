@@ -31,7 +31,7 @@ cv2.imwrite('imagem1_add_imagem1.png', imagem1_add_imagem1)
 cv2.imshow('imagem1 adiciona imagem1', imagem1_add_imagem1)
 cv2.waitKey(0)
 ```
-Neste exemplo foi adicionada a mesma imagem e é possivel facilmente identificar mudanças da imagem original.
+No exemplo acima foi adicionada a mesma imagem e é possivel, facilmente, identificar mudanças da imagem original.
 
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Opera%C3%A7%C3%B5es%20aritm%C3%A9ticas%20e%20l%C3%B3gicas/add.gif)
 
