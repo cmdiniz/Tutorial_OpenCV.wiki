@@ -71,6 +71,13 @@ Nesta seção, vamos aprender a acessar e modificar valores dos pixels, acessar 
 Quase todas as operações nesta seção estão relacionadas principalmente ao Numpy, e não ao OpenCV. É necessário um bom conhecimento do Numpy para escrever um código melhor otimizado com o OpenCV.
 
 #### Acessando e modificando valores dos pixels
+Primeiro vamos carregar uma imagem colorida:
+```python3
+import numpy as np
+import cv2 as cv
+
+img = cv.imread('messi5.jpg')
+```
 
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Como-Instalar%3F) | 
