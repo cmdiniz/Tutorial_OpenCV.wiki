@@ -36,7 +36,7 @@ cv2.waitKey(0)
 ![Imagem Outono](https://raw.githubusercontent.com/cmdiniz/Tutorial_OpenCV/f81dc5cd9e4c48c29a3b21b7783c8cfca29f6e20/imagem1_add_imagem1.png)
 
 No exemplo acima foi adicionada a mesma imagem e é possivel, facilmente, identificar mudanças na imagem original.
-
+Logo abaixo temos uma animação que demonstra a soma de imagens.
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Opera%C3%A7%C3%B5es%20aritm%C3%A9ticas%20e%20l%C3%B3gicas/add.gif)
 
 ### Subtração
