@@ -100,10 +100,20 @@ print( img[100,100] )
 Numpy é uma biblioteca otimizada para cálculos rápidos de vetores (array). Portanto, basta acessar cada valor de pixel e modificá-lo, sendo um processo muito lento.
 
 ##### Nota
+O método acima é normalmente utilizado para selecionar uma região de uma matriz, digamos as 5 primeiras linhas e as 3 últimas colunas. Para acesso individual dos pixels, os métodos de array Numpy, array.item() e array.itemset() são considerados melhores. No entanto, eles sempre retornam um escalar. Portanto, se você quiser acessar todos os valores B, G, R, precisará chamar array.item() separadamente para cada valor.
 
+#### Melhor método de acesso e edição de pixels
 
+```python3
+# acessando o valor vermelho
+img.item(10,10,2)
+#saída: 59
 
-
+# modificando valor vermelho
+img.itemset((10,10,2),100)
+img.item(10,10,2)
+#saída: 100
+```
 
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Como-Instalar%3F) | 
