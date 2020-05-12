@@ -11,6 +11,7 @@ cv2.imshow('Imagem Outono', imagem1
 cv2.waitKey(0)
 cv2.destroyAllWindows()
 ```
+![Imagem Outono](https://raw.githubusercontent.com/cmdiniz/Tutorial_OpenCV/f81dc5cd9e4c48c29a3b21b7783c8cfca29f6e20/outono.png)
 Após, repetir a mesma linguagem de programação para a imagem 2. Procure colocar nomes nas imagens de fácil escrita e sem acentos gráficos.
 ```python3
 imagem2 = cv2.imread ('rosto.png')
