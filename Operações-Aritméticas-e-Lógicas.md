@@ -1,4 +1,4 @@
-Nessa seção você verá como fazer operações aritméticas e lógicas utilizando a biblioteca OpenCV, fazendo uso de funções como adição e subtração e AND ou OR.
+Nessa seção você verá como fazer operações aritméticas e lógicas utilizando a biblioteca OpenCV, fazendo uso de funções como adição, subtração, multiplicação, divisão e operações lógicas.
 
 # Operações Aritméticas
 
