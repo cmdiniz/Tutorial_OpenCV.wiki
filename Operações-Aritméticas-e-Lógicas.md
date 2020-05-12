@@ -42,6 +42,13 @@ Logo abaixo temos uma animação que demonstra a soma de imagens.
 
 ### Mistura de Imagens
 Também é adição de imagens, mas pesos diferentes são dados às imagens para dar uma sensação de mistura ou transparência.
+```python3
+dst = cv2.addWeighted (imagem1,0.7, imagem1,0.3,0)
+cv2.imshow ( 'dst' , dst)
+cv2.waitKey (0)
+cv2.destroyAllWindows ()
+```
+Percebe-se que são dados pesos diferentes para cada imagem, no caso 0.7 e 0.3, respectivamente.
 
 ### Subtração
 A subtração entre duas imagens utilizando o OpenCV é feita da seguinte forma:
