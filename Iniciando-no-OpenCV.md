@@ -70,6 +70,7 @@ Neste código, é importada em seu cabeçalho a biblioteca para uso de suas fun�
 Nesta seção, vamos aprender a acessar e modificar valores dos pixels, acessar propriedades das imagens, definir uma região de interesse(ROI) e por fim, dividir e mesclar imagens.
 Quase todas as operações nesta seção estão relacionadas principalmente ao Numpy, e não ao OpenCV. É necessário um bom conhecimento do Numpy para escrever um código melhor otimizado com o OpenCV.
 
+#### Acessando e modificando valores dos pixels
 
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Como-Instalar%3F) | 
