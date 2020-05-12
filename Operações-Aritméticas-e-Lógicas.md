@@ -40,6 +40,9 @@ No exemplo acima foi adicionada a mesma imagem e é possivel, facilmente, identi
 Logo abaixo temos uma animação que demonstra a soma de imagens.
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Opera%C3%A7%C3%B5es%20aritm%C3%A9ticas%20e%20l%C3%B3gicas/add.gif)
 
+### Mistura de Imagens
+Também é adição de imagens, mas pesos diferentes são dados às imagens para dar uma sensação de mistura ou transparência.
+
 ### Subtração
 A subtração entre duas imagens utilizando o OpenCV é feita da seguinte forma:
 
