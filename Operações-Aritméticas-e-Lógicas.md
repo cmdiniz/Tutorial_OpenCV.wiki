@@ -23,6 +23,7 @@ cv2.destroyAllWindows()
 A adição entre duas imagens utilizando o OpenCV é feita da seguinte forma:
 
 `cv2.add(imagem_1, imagem_2)`
+
 Foi utilizado o código abaixo. Lembre que as imagens devem possuir mesma configurações e tamanhos.
 ```python3
 imagem1_add_imagem1 = cv2.add (imagem1, imagem1)
