@@ -41,7 +41,7 @@ Logo abaixo temos uma animação que demonstra a soma de imagens.
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Opera%C3%A7%C3%B5es%20aritm%C3%A9ticas%20e%20l%C3%B3gicas/add.gif)
 
 ### Mistura de Imagens
-Também é adição de imagens, mas pesos diferentes são dados às imagens para dar uma sensação de mistura ou transparência.
+Também é adição de imagens, mas pesos diferentes são dados às imagens para dar uma sensação de mistura ou transparência. O código é demonstrado a seguir.
 ```python3
 dst = cv2.addWeighted (imagem1,0.7, imagem1,0.3,0)
 cv2.imshow ( 'dst' , dst)
