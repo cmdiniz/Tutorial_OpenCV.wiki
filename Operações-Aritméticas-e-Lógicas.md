@@ -24,6 +24,14 @@ A adição entre duas imagens utilizando o OpenCV é feita da seguinte forma:
 
 `cv2.add(imagem_1, imagem_2)`
 
+Foi utilizado o código abaixo. Lembre que as imagens devem possuir mesma configurações e tamanhos.
+```python3
+imagem1_add_imagem1 = cv2.add (imagem1, imagem1)
+cv2.imwrite('imagem1_add_imagem1.png', imagem1_add_imagem1)
+cv2.imshow('imagem1 adiciona imagem1', imagem1_add_imagem1)
+cv2.waitKey(0)
+```
+Neste exemplo foi adicionada a mesma imagem e é possivel facilmente identificar mudanças da imagem original.
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Opera%C3%A7%C3%B5es%20aritm%C3%A9ticas%20e%20l%C3%B3gicas/add.gif)
 
 ### Subtração
