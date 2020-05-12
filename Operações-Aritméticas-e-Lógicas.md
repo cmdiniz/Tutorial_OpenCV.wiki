@@ -4,6 +4,15 @@ Nessa seção você verá como fazer operações aritméticas e lógicas utiliza
 
 A partir daqui, espera-se que você tenha armazenado os dados das suas imagens em variáveis, conforme explicado no tópico anterior.
 
+Vamos relembrar:
+```python3
+imagem1 = cv2.imread ('outono.png')
+cv2.imshow('Imagem Outono', imagem1
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+```
+Após, repetir a mesma linguagem de programação para a imagem 2. Procure colocar nomes de fácil escrita e sem acentos gráficos.
+
 ### Adição
 A adição entre duas imagens utilizando o OpenCV é feita da seguinte forma:
 
