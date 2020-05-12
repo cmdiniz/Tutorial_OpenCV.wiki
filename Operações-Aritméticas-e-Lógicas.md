@@ -12,6 +12,12 @@ cv2.waitKey(0)
 cv2.destroyAllWindows()
 ```
 Após, repetir a mesma linguagem de programação para a imagem 2. Procure colocar nomes de fácil escrita e sem acentos gráficos.
+```python3
+imagem2 = cv2.imread ('rosto.png')
+cv2.imshow('Imagem Rosto', imagem2)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+```
 
 ### Adição
 A adição entre duas imagens utilizando o OpenCV é feita da seguinte forma:
