@@ -18,7 +18,7 @@
 
 2.5. [Destruir janela(s)](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV#destruir-janelas)
 
-2.6. [Informações Básicas com imagens](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV#Informações Básicas com imagens]
+2.6. [Informações Básicas de Imagens](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV#Informações-Básicas-de-Imagens)
 
 3. [Operações Aritméticas e Lógicas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-Aritm%C3%A9ticas-e-L%C3%B3gicas)
 
