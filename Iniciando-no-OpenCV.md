@@ -83,13 +83,27 @@ Você pode acessar o valor de um pixel por suas coordenadas de linha e coluna. P
 ```python3
 px = img[100,100]
 print( px )
-[157 166 200]
+#saída: [157 166 200]
 
 # acessando somente o pixel azul
 azul = img[100,100,0]
 print( azul )
-157
+#saída: 157
 ```
+Você pode modificar os valores dos pixels da mesma maneira.
+```python3
+img[100,100] = [255,255,255]
+print( img[100,100] )
+#saída:[255 255 255]
+```
+##### Atenção
+Numpy é uma biblioteca otimizada para cálculos rápidos de vetores (array). Portanto, basta acessar cada valor de pixel e modificá-lo, sendo um processo muito lento.
+
+##### Nota
+
+
+
+
 
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Como-Instalar%3F) | 
