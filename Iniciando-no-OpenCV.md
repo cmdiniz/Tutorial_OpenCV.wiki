@@ -78,6 +78,18 @@ import cv2 as cv
 
 img = cv.imread('messi5.jpg')
 ```
+Você pode acessar o valor de um pixel por suas coordenadas de linha e coluna. Para imagem BGR, ele retorna uma matriz de valores azul, verde e vermelho. Para imagem em escala de cinza, apenas a intensidade correspondente é retornada.
+
+```python3
+px = img[100,100]
+print( px )
+[157 166 200]
+
+# acessando somente o pixel azul
+azul = img[100,100,0]
+print( azul )
+157
+```
 
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Como-Instalar%3F) | 
