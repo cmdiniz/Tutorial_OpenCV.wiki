@@ -151,6 +151,25 @@ img[273:333, 100:160] = bola
 ##### Resultado
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/Informa%C3%A7%C3%B5es-B%C3%A1sicas-de-Imagens/Iniciando%20no%20OpenCV/roi.jpg)
 
+#### Divisão e mesclagem de canais de imagem
+Às vezes, você precisará trabalhar separadamente nos canais B, G, R de uma imagem. Nesse caso, você precisa dividir a imagem BGR em canais únicos. Em outros casos, pode ser necessário ingressar nesses canais individuais para criar uma imagem BGR. Você pode fazer isso com o código abaixo
+
+```python3
+b,g,r = cv.split(img)
+img = cv.merge((b,g,r))
+```
+ou
+
+```python3
+b = img[:,:,0]
+```
+Suponha que você queira definir todos os pixels vermelhos como zero - não é necessário dividir os canais primeiro. A indexação numpy é mais rápida:
+
+```python3
+img[:,:,2] = 0
+```
+##### Atenção
+cv.split() é uma operação de muito custo (em termos de tempo). Portanto, use-o apenas se necessário. Caso contrário, vá para a indexação do Numpy.
 
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Como-Instalar%3F) | 
