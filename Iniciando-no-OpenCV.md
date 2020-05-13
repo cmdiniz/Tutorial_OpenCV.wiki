@@ -115,6 +115,18 @@ img.item(10,10,2)
 #saída: 100
 ```
 
+#### Acessando as Propriedades da Imagem
+As propriedades da imagem incluem número de linhas, colunas e canais; tipo de dados da imagem; número de pixels; etc.
+O formato de uma imagem é acessado por img.shape. Este, retorna uma tupla do número de linhas, colunas e canais (se a imagem for colorida):
+
+```python3
+print(img.shape)
+#saída: (342, 548, 3)
+```
+##### Nota
+Se uma imagem estiver em escala de cinza, a tupla retornada conterá apenas o número de linhas e colunas. Portanto, é um bom método para verificar se a imagem carregada é em escala de cinza ou em cores.
+
+
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Como-Instalar%3F) | 
 [Próxima](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas)
