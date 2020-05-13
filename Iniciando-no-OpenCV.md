@@ -126,6 +126,30 @@ print(img.shape)
 ##### Nota
 Se uma imagem estiver em escala de cinza, a tupla retornada conterá apenas o número de linhas e colunas. Portanto, é um bom método para verificar se a imagem carregada é em escala de cinza ou em cores.
 
+##### O número total de pixels é acessado por img.size
+```python3
+print(img.size)
+#saída: 562248
+```
+
+##### O tipo de dados da imagem é obtido por img.dtype
+```python3
+print(img.dtype)
+#saída: uint8
+```
+##### Nota
+img.dtype é muito importante durante a depuração, porque um grande número de erros no código OpenCV-Python é causado por tipo de dados inválidos.
+
+#### Imagem ROI (Region of Interest / Região de interesse)
+Às vezes, você terá que manipular com certas regiões das imagens. Para a detecção dos olhos nas imagens, a primeira detecção de rosto é feita em toda a imagem. Quando um rosto é obtido, selecionamos a região do rosto sozinha e procuramos olhos dentro dela, em vez de pesquisar a imagem inteira. Melhora a precisão (porque os olhos estão sempre nos rostos, óbvio) e o desempenho (porque procuramos em uma área pequena).
+
+O ROI é obtido novamente usando a indexação Numpy. Aqui selecionamos a bola e copiamos para outra região da imagem:
+```python3
+bola = img[280:340, 330:390]
+img[273:333, 100:160] = bola
+```
+##### Resultado
+
 
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Como-Instalar%3F) | 
