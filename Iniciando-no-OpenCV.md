@@ -149,6 +149,7 @@ bola = img[280:340, 330:390]
 img[273:333, 100:160] = bola
 ```
 ##### Resultado
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/Informa%C3%A7%C3%B5es-B%C3%A1sicas-de-Imagens/Iniciando%20no%20OpenCV/roi.jpg)
 
 
 ***
