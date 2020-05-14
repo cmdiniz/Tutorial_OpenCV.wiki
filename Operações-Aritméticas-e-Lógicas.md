@@ -58,8 +58,8 @@ A subtração entre duas imagens utilizando o OpenCV é feita da seguinte forma:
 Foi utilizado o código abaixo. Lembre que as imagens devem possuir mesma configuração e tamanho.
 ```python3
 imagem1_add_imagem1 = cv2.subtract (imagem1, imagem1)
-cv2.imwrite('imagem1_sub_imagem1.png', imagem1_sub_imagem1)
-cv2.imshow('imagem1 subtrai imagem1', imagem1_sub_imagem1)
+cv2.imwrite('imagem1_sub_imagem1.png', imagem1_add_imagem1)
+cv2.imshow('imagem1 subtrai imagem1', imagem1_add_imagem1)
 cv2.waitKey(0)
 cv2.destroyAllWindows()
 ```
