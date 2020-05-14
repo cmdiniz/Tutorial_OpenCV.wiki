@@ -64,6 +64,8 @@ cv2.waitKey(0)
 cv2.destroyAllWindows()
 ```
 Ao realizarmos a subtração de uma imagem igual a outra, como no código acima, o resultado será de uma imagem de fundo preto.
+
+Logo abaixo temos uma animação que demonstra a subtração de imagens.
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Opera%C3%A7%C3%B5es%20aritm%C3%A9ticas%20e%20l%C3%B3gicas/subtract.gif)
 
 ### Multiplicação
