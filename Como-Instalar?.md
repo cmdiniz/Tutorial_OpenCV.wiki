@@ -5,7 +5,7 @@ Em alguns sistemas operacionais, como o Windows, o interpretador da linguagem n�
 
 <details><summary><strong>Windows</strong></summary>
 
-- Faça o download da versão mais recente do instalador para o sistema operacional clicando [aqui](www.python.org/downloads). A versão mais recente da linguagem disponibilizada até a última edição deste documento é a 3.8.
+- Faça o download da versão mais recente do instalador para o sistema operacional clicando [aqui](http://www.python.org/downloads). A versão mais recente da linguagem disponibilizada até a última edição deste documento é a 3.8.
 - Execute o arquivo de instalação e marque a opção “Add Python 3.x to PATH”, como mostra a figura abaixo.
 ![](https://i.imgur.com/E7bRnRe.png)
 - Se tudo der certo, você deverá ver a tela conforme a figura abaixo.
@@ -23,7 +23,7 @@ Em alguns sistemas operacionais, como o Windows, o interpretador da linguagem n�
 
 <details><summary><strong>MacOS</strong></summary>
 
-- Assim como o Windows, o macOS possui um instalador gráfico. Ele pode ser baixado [aqui](www.python.org/downloads), escolhendo a opção referente ao macOS.
+- Assim como o Windows, o macOS possui um instalador gráfico. Ele pode ser baixado [aqui](http://www.python.org/downloads), escolhendo a opção referente ao macOS.
 - Ao finalizar o download do arquivo, você deverá executar o arquivo de instalação que contém a extensão .dmg. A instalação será feita de maneira semelhante ao Windows, sem a necessidade de marcar a opção "Add Python 3.7 to PATH", visto que o sistema faz isso de forma automática. 
 
 _Note que, se você estiver rodando a última versão do sistema, o macOS 10.15 (Catalina), você não necessita fazer o download do Python visto que ele já vem instalado por padrão._
