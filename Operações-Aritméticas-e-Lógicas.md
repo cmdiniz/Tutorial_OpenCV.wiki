@@ -127,6 +127,15 @@ Como mostra o código acima, os parâmetros são, respectivamente:
 
 * **dtype** - _profundidade opcional da matriz de saída; quando as duas matrizes de entrada têm a mesma profundidade, o dtype pode ser definido como -1, o que será equivalente a src1.depth ()._
 
+Para demonstrar seu uso foi utilizado o código abaixo:
+```python3
+imagem1_addWeighted_imagem1 = cv2.addWeighted (imagem1, 0.2, imagem1, 0.4, 128)
+cv2.imwrite('imagem1_addWeighted_imagem1.png', imagem1_addWeighted_imagem1)
+cv2.imshow('imagem1 addWeighted imagem1', imagem1_addWeighted_imagem1)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+```
+A seguir temos uma animação que demonstra a adição ponderada de imagens.
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Opera%C3%A7%C3%B5es%20aritm%C3%A9ticas%20e%20l%C3%B3gicas/add_weighted.gif)
 
 # Operações Lógicas
