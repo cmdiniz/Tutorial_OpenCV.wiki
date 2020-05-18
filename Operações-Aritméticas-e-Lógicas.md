@@ -146,6 +146,7 @@ As operações lógicas funcionam de forma semelhante as portas lógicas estudad
 A função AND utilizando o OpenCV é feita da seguinte forma:
 
 `cv2.bitwise_and(imagem_1, imagem_2)`
+
 Para demonstrar seu uso foi utilizado o código abaixo:
 ```python3
 imagem1_and_imagem1 = cv2.bitwise_and (imagem1, imagem1)
@@ -153,7 +154,6 @@ cv2.imwrite('imagem1_and_imagem1.png', imagem1_and_imagem1)
 cv2.imshow('imagem1 and imagem1', imagem1_and_imagem1)
 cv2.waitKey(0)
 cv2.destroyAllWindows()
-
 ```
 A seguir temos uma animação que demonstra a operação lógica AND de imagens diferentes.
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Opera%C3%A7%C3%B5es%20aritm%C3%A9ticas%20e%20l%C3%B3gicas/and.gif)
@@ -163,6 +163,15 @@ A função OR utilizando o OpenCV é feita da seguinte forma:
 
 `cv2.bitwise_or(imagem_1, imagem_2)`
 
+Para demonstrar seu uso foi utilizado o código abaixo:
+```python3
+imagem1_or_imagem1 = cv2.bitwise_or (imagem1, imagem1)
+cv2.imwrite('imagem1_or_imagem1.png', imagem1_or_imagem1)
+cv2.imshow('imagem1 or imagem1', imagem1_or_imagem1)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+```
+A seguir temos uma animação que demonstra a operação lógica OR de imagens diferentes.
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Opera%C3%A7%C3%B5es%20aritm%C3%A9ticas%20e%20l%C3%B3gicas/or.gif)
 
 ### XOR
