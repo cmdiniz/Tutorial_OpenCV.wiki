@@ -140,7 +140,7 @@ A seguir temos uma animação que demonstra a adição ponderada de imagens dife
 
 # Operações Lógicas
 
-As operações lógicas funcionam de forma semelhante as portas lógicas estudadas no decorrer do curso.
+As operações lógicas funcionam de forma semelhante as portas lógicas estudadas no decorrer do curso. Isso inclui as operações AND, OR, NOT e XOR.
 
 ### AND
 A função AND utilizando o OpenCV é feita da seguinte forma:
