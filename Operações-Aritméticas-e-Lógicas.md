@@ -203,7 +203,7 @@ cv2.imshow('imagem1 not imagem1', imagem1_not_imagem1)
 cv2.waitKey(0)
 cv2.destroyAllWindows()
 ```
-A seguir temos uma animação que demonstra a operação lógica NOT de uma imagem.
+A seguir temos uma animação que demonstra a operação lógica NOT de uma mesma imagem.
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Opera%C3%A7%C3%B5es%20aritm%C3%A9ticas%20e%20l%C3%B3gicas/not.gif)
 
 ***
