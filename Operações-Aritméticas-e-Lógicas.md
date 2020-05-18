@@ -73,6 +73,10 @@ A multiplicação entre duas imagens utilizando o OpenCV é feita da seguinte fo
 
 `cv2.multiply(imagem_1, imagem_2)`
 
+Foi utilizado o código abaixo. Lembre que as imagens devem possuir mesma configuração e tamanho.
+```python3
+
+```
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Opera%C3%A7%C3%B5es%20aritm%C3%A9ticas%20e%20l%C3%B3gicas/multiply.gif)
 
 ### Divisão
