@@ -37,7 +37,7 @@ cv2.waitKey(0)
 
 No exemplo acima foi adicionada a mesma imagem e é possivel, facilmente, identificar mudanças na imagem original.
 
-Logo abaixo temos uma animação que demonstra a soma de imagens.
+Logo abaixo temos uma animação que demonstra a soma de imagens diferentes.
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Opera%C3%A7%C3%B5es%20aritm%C3%A9ticas%20e%20l%C3%B3gicas/add.gif)
 
 ### Mistura de Imagens
@@ -65,7 +65,7 @@ cv2.destroyAllWindows()
 ```
 Ao realizarmos a subtração de uma imagem igual a outra, como no código acima, o resultado será de uma imagem de fundo preto.
 
-Logo abaixo temos uma animação que demonstra a subtração de imagens.
+Logo abaixo temos uma animação que demonstra a subtração de imagens diferentes.
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Opera%C3%A7%C3%B5es%20aritm%C3%A9ticas%20e%20l%C3%B3gicas/subtract.gif)
 
 ### Multiplicação
@@ -83,7 +83,7 @@ cv2.destroyAllWindows()
 ```
 Ao realizarmos a multiplicação de uma imagem igual a outra, como no código acima, o resultado será de uma imagem de fundo branco.
 
-Logo abaixo temos uma animação que demonstra a multiplicação de imagens.
+Logo abaixo temos uma animação que demonstra a multiplicação de imagens diferentes.
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Opera%C3%A7%C3%B5es%20aritm%C3%A9ticas%20e%20l%C3%B3gicas/multiply.gif)
 
 ### Divisão
@@ -101,7 +101,7 @@ cv2.destroyAllWindows()
 ```
 Ao realizarmos a divisão de uma imagem por outra igual, como no código acima, o resultado será de uma imagem de fundo preto.
 
-Logo abaixo temos uma animação que demonstra a divisão de imagens.
+Logo abaixo temos uma animação que demonstra a divisão de imagens diferentes.
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Opera%C3%A7%C3%B5es%20aritm%C3%A9ticas%20e%20l%C3%B3gicas/divide.gif)
 
 ### Adição ponderada
@@ -135,7 +135,7 @@ cv2.imshow('imagem1 addWeighted imagem1', imagem1_addWeighted_imagem1)
 cv2.waitKey(0)
 cv2.destroyAllWindows()
 ```
-A seguir temos uma animação que demonstra a adição ponderada de imagens.
+A seguir temos uma animação que demonstra a adição ponderada de imagens diferentes.
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Opera%C3%A7%C3%B5es%20aritm%C3%A9ticas%20e%20l%C3%B3gicas/add_weighted.gif)
 
 # Operações Lógicas
