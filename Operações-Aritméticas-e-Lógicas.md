@@ -179,6 +179,15 @@ A função XOR utilizando o OpenCV é feita da seguinte forma:
 
 `cv2.bitwise_xor(imagem_1, imagem_2)`
 
+Para demonstrar seu uso foi utilizado o código abaixo:
+```python3
+imagem1_xor_imagem1 = cv2.bitwise_xor (imagem1, imagem1)
+cv2.imwrite('imagem1_xor_imagem1.png', imagem1_xor_imagem1)
+cv2.imshow('imagem1 xor imagem1', imagem1_xor_imagem1)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+```
+A seguir temos uma animação que demonstra a operação lógica XOR de imagens diferentes.
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Opera%C3%A7%C3%B5es%20aritm%C3%A9ticas%20e%20l%C3%B3gicas/xor.gif)
 
 ### NOT
