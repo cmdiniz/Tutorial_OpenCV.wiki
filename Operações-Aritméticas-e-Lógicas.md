@@ -195,6 +195,15 @@ A função NOT utilizando o OpenCV é feita da seguinte forma:
 
 `cv2.bitwise_not(imagem_1)`
 
+Para demonstrar seu uso foi utilizado o código abaixo:
+```python3
+imagem1_not_imagem1 = cv2.bitwise_not (imagem1, imagem1)
+cv2.imwrite('imagem1_not_imagem1.png', imagem1_not_imagem1)
+cv2.imshow('imagem1 not imagem1', imagem1_not_imagem1)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+```
+A seguir temos uma animação que demonstra a operação lógica NOT de uma imagem.
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Opera%C3%A7%C3%B5es%20aritm%C3%A9ticas%20e%20l%C3%B3gicas/not.gif)
 
 ***
