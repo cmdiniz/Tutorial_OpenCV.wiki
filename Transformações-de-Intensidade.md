@@ -18,6 +18,9 @@ Nesta seção veremos como funcionam as principais transformações de intensida
 É a técnica de transformação mais simples onde cada pixel de uma imagem (em escala de cinza) é alterado para “0” caso seu valor seja menor que um valor limite e, caso contrário, o pixel é alterado para um valor máximo pré-definido. Deste modo teremos uma imagem processada com apenas 2 níveis (binária), por isso essa técnica também é chamada de **_binarização_**.
 
 No OpenCV utilizamos a função **_cv.threshold_** para a limiarização. Esta função possui os seguintes parâmetros:
+```python3
+retval, dst = cv.threshold(src, thresh, maxval, type[, dst])
+```
 
 * **src**: imagem de origem (em escala de cinza);
 * **thresh**: valor limite usado para classificar os valores do pixel [0-255];
@@ -76,13 +79,16 @@ O OpenCV fornece outros tipos de limiarização, que podem ser configurados atra
 Quando uma imagem apresenta diferentes condições de iluminação em diferentes áreas, utilizar apenas um limiar para todos os pixels pode não gerar bons resultados. Para esses casos, o OpenCV oferece funções de limiar adaptativo, onde o algoritmo calcula o limiar para pequenas regiões ao invés de calcular para toda a imagem. Portanto, obtemos limites diferentes para diferentes regiões da mesma imagem e isso nos dá melhores resultados quando a iluminação é variável.
 
 A função **_cv2.adaptiveThreshold_** possui os seguintes parâmetros:
+```python3
+dst = cv.adaptiveThreshold(src, maxValue, adaptiveMethod, thresholdType, blockSize, C[, dst])
+```
 
 * **src**: imagem de origem (em escala de cinza);
 * **maxval**: valor máximo atribuído para os valores que excedem o valor limite [0-255];
 * **adaptiveMethod**: método do algoritmo a ser utilizado para calcular a limiarização. Pode-se optar por dois valores:
   * **_cv2.ADAPTIVE_THRESH_MEAN_C_**: o valor do limiar do pixel é a média da área dos seus vizinhos;
   * **_cv2.ADAPTIVE_THRESH_GAUSSIAN_C_**: o valor do limiar do pixel é a soma gaussiana ponderada dos valores dos seus vizinhos;
-* **type**: tipo de função de limiarização aplicada (como visto anteriormente);
+* **thresholdType**: tipo de função de limiarização aplicada (como visto anteriormente);
 * **blocksize**: tamanho da janela de vizinhança do pixel (3, 5, 7, etc)
 * **C**: constante subtraída da média ou da média ponderada;
 * **dst**:  imagem de destino processada (opcional);
@@ -125,7 +131,7 @@ cv2.destroyAllWindows()
 | ------ | ------ |
 |![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/sod_blur.png)|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/sod_lim_bin.png)|
 
-|Lim. Adaptativa (ADAPTIVE_THRESH_MEAN_C)|Lim. Adaptativa (ADAPTIVE_THRESH_GAUSSIAN_C)|
+|Lim. Adaptativa Média (ADAPTIVE_THRESH_MEAN_C)|Lim. Adaptativa Gaussiana (ADAPTIVE_THRESH_GAUSSIAN_C)|
 | ------ | ------ |
 |![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/sod_med.png)|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/sod_gau.png)|
 
