@@ -13,7 +13,36 @@ Onde **_g(x,y)_** é a imagem processada.
 
 Nesta seção veremos como funcionam as principais transformações de intensidade utilizando para isso, as funções já disponíveis na biblioteca do OpenCV.
 
-## Limiarização
+## Limiarização (Thresholding)
+
+É a técnica de transformação mais simples onde cada pixel de uma imagem (em escala de cinza) é alterado para “0” caso seu valor seja menor que um valor limite e, caso contrário, o pixel é alterado para um valor máximo pré-definido. Deste modo teremos uma imagem processada com apenas 2 níveis (binária), por isso essa técnica também é chamada de **_binarização_**.
+
+No OpenCV utilizamos a função **_cv.threshold_** para a limiarização. Esta função possui os seguintes parâmetros:
+
+* **src**: imagem de origem (em escala de cinza);
+* **thresh**: valor limite usado para classificar os valores do pixel [0-255];
+* **maxval**: valor máximo atribuído para os valores que excedem o valor limite [0-255];
+* **type**: tipo de função de limiarização aplicada (ver abaixo);
+* **dst**:  imagem de destino processada (opcional);
+
+O tipo de função padrão para a binarização é a **cv.THRESH_BINARY**. No exemplo abaixo, transformamos todos os pixels que estão acima de 50% da escala de cinza (>128) para preto (255) e os que estão abaixo (<=128) em um pixel branco (0):
+
+```python3
+import cv2
+
+#Lê e mostra imagem original
+img1 = cv2.imread('lena_gray_512.tif', cv2.IMREAD_GRAYSCALE)
+cv2.imshow('image', img1)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+
+#Aplica limiarização, mostra e salva imagem
+ret, img2 = cv2.threshold(img1, 128, 255, cv2.THRESH_BINARY)
+cv2.imshow('image2', img2)
+cv2.imwrite('lena_gray_limiarizada.png', img2)
+cv2.waitKey(0)
+```
+
 Esta função é conhecida por fazer a binarização de imagem, ou seja, ela tem a função de mapear uma imagem em dois níveis de cores (preto e branco).
 
 Para aplicar a limiarização, basta utilizar o seguinte código:
