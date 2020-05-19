@@ -138,20 +138,47 @@ cv2.destroyAllWindows()
 
 ## Transformação Logarítmica 
 
-Esta transformação tem como objetivo principal principal comprimir a faixa de valores de pixeis mais claros e expandir a faixa de valores de pixeis mais escuros.
+Esta transformação tem como objetivo principal principal comprimir a faixa de valores de pixels mais claros e expandir a faixa de valores de pixels mais escuros.
 
-Para aplicarmos o logaritmo em uma imagem utilizamos a seguinte equação:
+A  transformação logarítmica pode ser equacionada da seguinte maneira:
 
-> S = C*log (1 + R)
-	
-Transcrevendo a equação em código, a transformação e feita da seguinte forma:
+```sh
+S = C*log(1+R)
+```
+Onde R é o pixel original, S o pixel processado e C uma constante.
+
+Não há uma função pronta no OpenCV para a transformação logarítmica, entretanto é possível facilmente transcrever a equação em código conforme mostrado abaixo:
 	
 ```python3
-imagem_2 = (np.log(imagem_1+1)/(np.log(1+np.max(imagem_1))))*255
-imagem_2 = np.array(imagem_2, dtype=np.uint8)
+c = 255 / (np.log(1 + np.max(img1)))
+img2 = c * np.log(1 + img1)
 ```
+Abaixo é mostrada a aplicação deste método em uma imagem, para fins de comaparação:
 
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/log.gif)
+```python3
+import cv2
+import numpy as np
+
+img1 = cv2.imread('boathouse.png')
+cv2.imshow('Imagem original', img1)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+
+#Transformação logarítmica
+c = 255 / (np.log(1 + np.max(img1)))
+img2 = c * np.log(1 + img1)
+
+#Converte o tipo
+img2 = np.array(img2, dtype=np.uint8)
+
+#Mostra a imagem processada
+cv2.imshow('Transfomacao logaritimica', img2)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+```
+|Imagem original (escala de cinza) | Transformação Logarítmica |
+| ------ | ------ |
+|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/boathouse.png)|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/boathouse_2.png)|
 
 ## Transformação Exponencial
 
