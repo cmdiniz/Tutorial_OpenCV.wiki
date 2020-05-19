@@ -71,6 +71,65 @@ O OpenCV fornece outros tipos de limiarização, que podem ser configurados atra
 | ------ | ------ |
 |![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/tozero_inv.png)|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/THRESH_TOZERO_INV.png)|
 
+## Limiarização Adaptativa (Adaptative Thresholding)
+
+Quando uma imagem apresenta diferentes condições de iluminação em diferentes áreas, utilizar apenas um limiar para todos os pixels pode não gerar bons resultados. Para esses casos, o OpenCV oferece funções de limiar adaptativo, onde o algoritmo calcula o limiar para pequenas regiões ao invés de calcular para toda a imagem. Portanto, obtemos limites diferentes para diferentes regiões da mesma imagem e isso nos dá melhores resultados quando a iluminação é variável.
+
+A função **_cv2.adaptiveThreshold_** possui os seguintes parâmetros:
+
+* **src**: imagem de origem (em escala de cinza);
+* **maxval**: valor máximo atribuído para os valores que excedem o valor limite [0-255];
+* **adaptiveMethod**: método do algoritmo a ser utilizado para calcular a limiarização. Pode-se optar por dois valores:
+  * **_cv2.ADAPTIVE_THRESH_MEAN_C_**: o valor do limiar do pixel é a média da área dos seus vizinhos;
+  * **_cv2.ADAPTIVE_THRESH_GAUSSIAN_C_**: o valor do limiar do pixel é a soma gaussiana ponderada dos valores dos seus vizinhos;
+* **type**: tipo de função de limiarização aplicada (como visto anteriormente);
+* **blocksize**: tamanho da janela de vizinhança do pixel (3, 5, 7, etc)
+* **C**: constante subtraída da média ou da média ponderada;
+* **dst**:  imagem de destino processada (opcional);
+
+No código abaixo foi aplicado um _blur_ a uma imagem com diferentes regiões de iluminação. Depois foi mostrado a aplicação de uma limiarização binária, uma adaptativa sobre a média e uma adaptativa sobre a gaussiana ponderada, para demonstrar os diferentes resultados dos métodos.
+
+```python3
+
+import cv2
+import numpy as np
+
+#Lê e mostra imagem original
+img1 = cv2.imread('sudoku.jpg', cv2.IMREAD_GRAYSCALE)
+img1 = cv2.medianBlur(img1,5)
+
+#Limiarização binária
+ret, img2 = cv2.threshold(img1, 128, 255, cv2.THRESH_BINARY)
+
+#Limiarizações adaptativas
+img3 = cv2.adaptiveThreshold(img1,255,cv2.ADAPTIVE_THRESH_MEAN_C,\
+           cv2.THRESH_BINARY,11,2)
+img4 = cv2.adaptiveThreshold(img1,255,cv2.ADAPTIVE_THRESH_GAUSSIAN_C,\
+           cv2.THRESH_BINARY,11,2)
+
+cv2.imshow('Imagem original com blur', img1)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+cv2.imshow('Limiarização Binária', img2)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+cv2.imshow('Limiarização Adaptativa Média', img3)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+cv2.imshow('Limiarização Adaptativa Gaussiana', img4)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+```
+
+|Imagem original (com blur)| Limiarização Binária |
+| ------ | ------ |
+|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/sod_blur.png)|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/sod_lim_bin.png)|
+
+|Limiarização Adaptativa adaptiveMethod=ADAPTIVE_THRESH_MEAN_C|Limiarização Adaptativa adaptiveMethod=ADAPTIVE_THRESH_GAUSSIAN_C|
+| ------ | ------ |
+|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/sod_med.png)|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/sod_gau.png)|
+
+
 ## Transformação Logarítmica 
 
 Esta transformação tem como objetivo principal principal comprimir a faixa de valores de pixeis mais claros e expandir a faixa de valores de pixeis mais escuros.
