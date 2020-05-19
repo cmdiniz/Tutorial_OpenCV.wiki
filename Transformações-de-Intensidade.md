@@ -1,4 +1,17 @@
-Nessa seção você verá como funcionam as três principais transformações de intensidade, sendo elas a limiarização, a transformação logarítmica e a transformação exponencial.
+As transformações de intensidade são técnicas de processamento de imagem que operam no domínio espacial e atuam diretamente em cada pixel da imagem. Considerando _**r**_ o pixel original e _**s**_ o pixel resultante de uma transformação _**T**_, temos que uma transformação de intensidade pode ser descrita como:
+
+```sh
+s = T(r)
+```
+
+Considerando uma imagem em escala de cinza f(x,y) temos a equação equivalente:
+
+```sh
+g(x,y)= T[ƒ(x,y)]
+```
+Onde **_g(x,y)_** é a imagem processada.
+
+Nesta seção veremos como funcionam as principais transformações de intensidade utilizando para isso, as funções já disponíveis na biblioteca do OpenCV.
 
 ## Limiarização
 Esta função é conhecida por fazer a binarização de imagem, ou seja, ela tem a função de mapear uma imagem em dois níveis de cores (preto e branco).
