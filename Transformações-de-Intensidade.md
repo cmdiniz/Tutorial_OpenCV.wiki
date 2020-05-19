@@ -49,6 +49,15 @@ O resultado da binarização da imagem pode ser observado a seguir:
 | ------ | ------ |
 | ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/lena_gray_512.png)| ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/THRESH_BINARY.png)|
 
+Pode-se observar que a curva **_g(x,y)_** do filtro acima é uma função binária conforme abaixo:
+
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/binary.png)
+
+O OpenCV fornece outros tipos de limiarização, que podem ser configurados através do parâmetro **_type_**. Abaixo, estão os possíveis tipos de filtros e as imagens processadas por eles, utilizando os mesmos parâmetros de **_thresh_** e **_maxval_** do código anterior:
+
+
+--------------
+
 Esta função é conhecida por fazer a binarização de imagem, ou seja, ela tem a função de mapear uma imagem em dois níveis de cores (preto e branco).
 
 Para aplicar a limiarização, basta utilizar o seguinte código:
