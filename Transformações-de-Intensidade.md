@@ -125,7 +125,7 @@ cv2.destroyAllWindows()
 | ------ | ------ |
 |![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/sod_blur.png)|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/sod_lim_bin.png)|
 
-|Limiarização Adaptativa adaptiveMethod=ADAPTIVE_THRESH_MEAN_C|Limiarização Adaptativa adaptiveMethod=ADAPTIVE_THRESH_GAUSSIAN_C|
+|Lim. Adaptativa (ADAPTIVE_THRESH_MEAN_C)|Lim. Adaptativa (ADAPTIVE_THRESH_GAUSSIAN_C)|
 | ------ | ------ |
 |![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/sod_med.png)|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/sod_gau.png)|
 
