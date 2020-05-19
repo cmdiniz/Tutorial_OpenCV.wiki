@@ -43,6 +43,13 @@ cv2.imwrite('lena_gray_limiarizada.png', img2)
 cv2.waitKey(0)
 ```
 
+O resultado da binarização da imagem pode ser observado a seguir:
+
+| THRESH_BINARY|   |
+| ------ | ------ |
+| Imagem1 | Imagem2 |
+
+
 Esta função é conhecida por fazer a binarização de imagem, ou seja, ela tem a função de mapear uma imagem em dois níveis de cores (preto e branco).
 
 Para aplicar a limiarização, basta utilizar o seguinte código:
