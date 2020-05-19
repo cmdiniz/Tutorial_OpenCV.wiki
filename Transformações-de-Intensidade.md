@@ -4,7 +4,7 @@ As transformações de intensidade são técnicas de processamento de imagem que
 s = T(r)
 ```
 
-Considerando uma imagem em escala de cinza f(x,y) temos a equação equivalente:
+Considerando uma imagem em escala de cinza **_f(x,y)_** temos a equação equivalente:
 
 ```sh
 g(x,y)= T[ƒ(x,y)]
@@ -55,18 +55,21 @@ Pode-se observar que a curva **_g(x,y)_** do filtro acima é uma função binár
 
 O OpenCV fornece outros tipos de limiarização, que podem ser configurados através do parâmetro **_type_**. Abaixo, estão os possíveis tipos de filtros e as imagens processadas por eles, utilizando os mesmos parâmetros de **_thresh_** e **_maxval_** do código anterior:
 
+| type = THRESH_BINARY_INV | |
+| ------ | ------ |
+| ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/bin_inv.png) |![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/THRESH_BINARY_INV.png)|
 
---------------
+| type = THRESH_TRUNC | |
+| ------ | ------ |
+|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/trunc.png)|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/THRESH_TRUNC.png)|
 
-Esta função é conhecida por fazer a binarização de imagem, ou seja, ela tem a função de mapear uma imagem em dois níveis de cores (preto e branco).
+| type = THRESH_TOZERO| |
+| ------ | ------ |
+|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/tozero.png)|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/THRESH_TOZERO.png)|
 
-Para aplicar a limiarização, basta utilizar o seguinte código:
-
-```python3
-_, imagem_2 = cv2.threshold(imagem_1, 128, 255, cv2.THRESH_TOZERO_INV)
-```
-
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/threshold.gif)
+| type = THRESH_TOZERO_INV| |
+| ------ | ------ |
+|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/tozero_inv.png)|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/THRESH_TOZERO_INV.png)|
 
 ## Transformação Logarítmica 
 
