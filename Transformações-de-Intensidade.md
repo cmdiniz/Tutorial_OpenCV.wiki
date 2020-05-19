@@ -187,8 +187,12 @@ Esta transformação tem como objetivo principal expandir a faixa de valores de 
 Podemos transformar uma imagem exponencialmente utilizando a função:
 
 ```python3
-img2 = cv2.normalize(imagem_1.astype('double'), None, 0.0, 1.0, cv2.NORM_MINMAX)
+dst = cv2.normalize(src, dst[, alpha[, beta[, norm_type[, dtype[, mask]]]]])
 ```
+* **alpha**: valor de normalização ou limite inferior do intervalo no caso de normalização de intervalo;
+* **beta**: limite superior do intervalo em caso de normalização de intervalo; não é usado para a normalização da norma;
+* **norm_type**: tipo de normalização;
+
 O código abaixo aplica a transformação exponencial e exibe as imagens de antes/depois:
 
 ```python3
