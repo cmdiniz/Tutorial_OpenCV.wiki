@@ -45,10 +45,9 @@ cv2.waitKey(0)
 
 O resultado da binarização da imagem pode ser observado a seguir:
 
-| THRESH_BINARY|   |
+|Imagem original (escala de cinza) | type = THRESH_BINARY  |
 | ------ | ------ |
-| Imagem1 | Imagem2 |
-
+| ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/lena_gray_512.png)| ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/THRESH_BINARY.png)|
 
 Esta função é conhecida por fazer a binarização de imagem, ou seja, ela tem a função de mapear uma imagem em dois níveis de cores (preto e branco).
 
