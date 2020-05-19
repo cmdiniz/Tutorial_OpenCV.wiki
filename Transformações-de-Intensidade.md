@@ -182,15 +182,36 @@ cv2.destroyAllWindows()
 
 ## Transformação Exponencial
 
-Esta transformação tem como objetivo principal expandir a faixa de valores de pixeis mais claros e comprimir a faixa de valores de pixeis mais escuros, ou seja, o contrário da transformação exponencial. 
+Esta transformação tem como objetivo principal expandir a faixa de valores de pixels mais claros e comprimir a faixa de valores de pixels mais escuros, ou seja, fazer o contrário da transformação exponencial.
 
-A transformação exponencial de uma imagem utilizando o OpenCV é feita da seguinte forma:
- 
+Podemos transformar uma imagem exponencialmente utilizando a função:
+
 ```python3
-imagem_2 = cv2.normalize(imagem_1.astype('double'), None, 0.0, 1.0, cv2.NORM_MINMAX)
+img2 = cv2.normalize(imagem_1.astype('double'), None, 0.0, 1.0, cv2.NORM_MINMAX)
 ```
+O código abaixo aplica a transformação exponencial e exibe as imagens de antes/depois:
 
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/normalize.gif)
+```python3
+import cv2
+import numpy as np
+
+img1 = cv2.imread('pirate.tif')
+cv2.imshow('Imagem original', img1)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+
+#Transformação exponencial
+img2 = cv2.normalize(img1.astype('double'), None, 0.0, 1.0, cv2.NORM_MINMAX)
+
+#Mostra a imagem processada
+cv2.imshow('Transfomacao exponencial', img2)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+```
+|Imagem original (escala de cinza) | Transformação Exponencial|
+| ------ | ------ |
+|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/pirate.png)|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/pirate_2.png)|
+
 
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-Aritm%C3%A9ticas-e-L%C3%B3gicas) | 
