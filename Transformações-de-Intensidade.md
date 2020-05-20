@@ -216,6 +216,16 @@ cv2.destroyAllWindows()
 | ------ | ------ |
 |![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/pirate.png)|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/pirate_2.png)|
 
+## Transformação Gama
+
+A correção gama é uma transformação muito utilizada para a exibição de imagens na tela, evitando o branqueamento ou o escurecimento excessivo quando apresentada em monitores de diferentes tecnologias e/ou configurações. São equação é basicamente a lei de potência, dada por:
+
+```sh
+S = C*R^g
+```
+Onde **_R_** é o pixel original, **_S_** o pixel processado, **_C_** uma constante e **_g_** o fator de correção gama.
+
+
 
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-Aritm%C3%A9ticas-e-L%C3%B3gicas) | 
