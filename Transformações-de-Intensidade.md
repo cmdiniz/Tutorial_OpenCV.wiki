@@ -153,7 +153,7 @@ Não há uma função pronta no OpenCV para a transformação logarítmica, entr
 c = 255 / (np.log(1 + np.max(img1)))
 img2 = c * np.log(1 + img1)
 ```
-Abaixo é mostrada a aplicação deste método em uma imagem, para fins de comaparação:
+Abaixo é mostrada a aplicação deste método em uma imagem, para fins de comparação:
 
 ```python3
 import cv2
