@@ -218,7 +218,7 @@ cv2.destroyAllWindows()
 
 ## Transformação Gama
 
-A correção gama é uma transformação muito utilizada para a exibição de imagens na tela, evitando o branqueamento ou o escurecimento excessivo quando apresentada em monitores de diferentes tecnologias e/ou configurações. Sua equação é basicamente a mesma da _Lei de Potência_, que dada por:
+A correção gama é uma transformação muito utilizada para a exibição de imagens na tela, evitando o branqueamento ou o escurecimento excessivo quando apresentada em monitores de diferentes tecnologias e/ou configurações. Sua equação é basicamente a mesma da _Lei de Potência_, que é dada por:
 
 ```sh
 S = C*R^g
