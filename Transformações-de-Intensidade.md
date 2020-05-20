@@ -86,7 +86,7 @@ dst = cv.adaptiveThreshold(src, maxValue, adaptiveMethod, thresholdType, blockSi
 * **src**: imagem de origem (em escala de cinza);
 * **maxval**: valor máximo atribuído para os valores que excedem o valor limite [0-255];
 * **adaptiveMethod**: método do algoritmo a ser utilizado para calcular a limiarização. Pode-se optar por dois valores:
-  * **_cv2.ADAPTIVE_THRESH_MEAN_C_**: o valor do limiar do pixel é a média da área dos seus vizinhos;
+  * **_cv2.ADAPTIVE_THRESH_MEAN_C_**: o valor do limiar do pixel é a média da valor dos seus vizinhos;
   * **_cv2.ADAPTIVE_THRESH_GAUSSIAN_C_**: o valor do limiar do pixel é a soma gaussiana ponderada dos valores dos seus vizinhos;
 * **thresholdType**: tipo de função de limiarização aplicada (como visto anteriormente);
 * **blocksize**: tamanho da janela de vizinhança do pixel (3, 5, 7, etc)
