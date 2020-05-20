@@ -145,7 +145,7 @@ A  transformação logarítmica pode ser equacionada da seguinte maneira:
 ```sh
 S = C*log(1+R)
 ```
-Onde R é o pixel original, S o pixel processado e C uma constante.
+Onde **_R_** é o pixel original, **_S_** o pixel processado e **_C_** uma constante.
 
 Não há uma função pronta no OpenCV para a transformação logarítmica, entretanto é possível facilmente transcrever a equação em código conforme mostrado abaixo:
 	
