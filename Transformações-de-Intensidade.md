@@ -218,14 +218,47 @@ cv2.destroyAllWindows()
 
 ## Transformação Gama
 
-A correção gama é uma transformação muito utilizada para a exibição de imagens na tela, evitando o branqueamento ou o escurecimento excessivo quando apresentada em monitores de diferentes tecnologias e/ou configurações. São equação é basicamente a lei de potência, dada por:
+A correção gama é uma transformação muito utilizada para a exibição de imagens na tela, evitando o branqueamento ou o escurecimento excessivo quando apresentada em monitores de diferentes tecnologias e/ou configurações. Sua equação é basicamente a mesma da _Lei de Potência_, que dada por:
 
 ```sh
 S = C*R^g
 ```
 Onde **_R_** é o pixel original, **_S_** o pixel processado, **_C_** uma constante e **_g_** o fator de correção gama.
 
+O código abaixo implementa a equação acima e demonstra o resultado de diferentes valores de gama para a mesma imagem de entrada:
+```python3
+import cv2
+import numpy as np
 
+img1 = cv2.imread('mandril_gray.tif')
+cv2.imshow('Imagem original', img1)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+
+#Testaremos 4 valores de gama
+for gamma in [0.1, 0.5, 1.2, 2.2, 3.0]:
+    #Transforação Gama
+    img_gamma = np.array(255 * (img1 / 255) ** gamma, dtype='uint8')
+
+    #Mostra imagem processada
+    cv2.imwrite('img_gamma_' + str(gamma) + '.png', img_gamma)
+    cv2.imshow('Transformacao Gama '+ str(gamma), img_gamma)
+    cv2.waitKey(0)
+    cv2.destroyAllWindows()
+```
+Resultados:
+
+|Imagem original (escala de cinza) | Transformação Gama (g = 0.1)|
+| ------ | ------ |
+|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/mandril_gray.png)|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/img_gamma_0.1.png)|
+
+| Transformação Gama (g = 0.5)| Transformação Gama (g = 1.2)|
+| ------ | ------ |
+|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/img_gamma_0.5.png)|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/img_gamma_1.2.png)|
+
+| Transformação Gama (g = 2.2)| Transformação Gama (g = 3.0)|
+| ------ | ------ |
+|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/img_gamma_2.2.png)|![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transforma%C3%A7%C3%B5es%20de%20intensidade/img_gamma_3.0.png)|
 
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-Aritm%C3%A9ticas-e-L%C3%B3gicas) | 
