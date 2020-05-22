@@ -90,7 +90,26 @@ O filtro pode ser aplicado utilizado o metodo bilateralfilter da biblioteca Open
 é necessário passar 4 parametros: primeiro é a imagem a ser tratada, tamanho do filtro (Quanto maior o tamanho
 do filtro mais lento a execução do metodo), terceiro seria o sigma color e o quarto seria o sigma space. 
 
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/codigobilateralfilter.PNG)
+```python3
+import cv2 
+import matplotlib.image as image
+
+import matplotlib.pyplot as plt
+
+
+fig,axis = plt.subplots(figsize = (24,10))
+
+imgOriginal = image.imread('crianca.jpg') 
+bilateralFilter = cv2.bilateralFilter(imgOriginal,35,70,50)
+
+plt.subplot(2,4,1) 
+plt.imshow(imgOriginal)
+plt.title('Imagem Original')
+
+plt.subplot(2,4,2) 
+plt.imshow(bilateralFilter)
+plt.title('Imagem bilateralFilter')
+```
 
  Resultado Abaixo:
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/filtrobilateral.PNG)
@@ -101,7 +120,26 @@ mais escuras que o fundo, sem realçar pontos isolados.
 o Fltro de Sobel pode ser aplicado pela Função Sobel da Biblioteca OpenCV. É requerido 5 parametros:
 a imagem, varivel que armazenarrá o valor que representa o pixel,o terceiro e quarto parametro definem o realce que será aplicado e o quinto é o tamanho da mascara da filtragem.
 
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/codigosobel.PNG)
+```python3
+import cv2 
+import matplotlib.image as image
+
+import matplotlib.pyplot as plt
+
+
+fig,axis = plt.subplots(figsize = (24,10))
+
+imgOriginal = image.imread('crianca.jpg') 
+Sobel = cv2.Sobel(imgOriginal,0,0,1,ksize=5)
+
+plt.subplot(2,4,1) 
+plt.imshow(imgOriginal)
+plt.title('Imagem Original')
+
+plt.subplot(2,4,2) 
+plt.imshow(Sobel)
+plt.title('Imagem Sobel')
+```
 
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/resultado_filtro_sobel.PNG)
 
