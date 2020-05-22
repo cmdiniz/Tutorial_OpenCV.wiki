@@ -109,6 +109,9 @@ a imagem, varivel que armazenarrá o valor que representa o pixel,o terceiro e q
 O Filtro Laplaciano é utilizada para realçar as border ou descontinuidades na imagem, porém ameniza regiões com nivel cinza constante.
 A primeira imagem a da figura da esquerda é a original e a da direita representa a imagem que foi tratada juntamente com o filtro.
 Para utilizar esse filtro é necessário dois parametros, a imagem e o grau de realce.
+
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/CodigoLaplacian.PNG)
+
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/ResultadoFiltroLaupacian.PNG)
 ## filter2D
 Completar
