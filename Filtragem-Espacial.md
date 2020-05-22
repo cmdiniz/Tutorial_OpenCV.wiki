@@ -90,23 +90,7 @@ O filtro pode ser aplicado utilizado o metodo bilateralfilter da biblioteca Open
 é necessário passar 4 parametros: primeiro é a imagem a ser tratada, tamanho do filtro (Quanto maior o tamanho
 do filtro mais lento a execução do metodo), terceiro seria o sigma color e o quarto seria o sigma space. 
 
-
-import cv2
-import matplotlib.image as image
-import matplotlib.pyplot as plt
-
-fig,axis = plt.subplots(figsize = (24,10))
-
-imgOriginal = image.imread('crianca.jpg')
-bilateralFilter = cv2.bilateralFilter(imgOriginal,35,70,50)
-
-plt.subplot(2,4,1)
-plt.imshow(imgOriginal)
-plt.title('Imagem Original')
-
-plt.subplot(2,4,2)
-plt.imshow(bilateralFilter)
-plt.title('Imagem bilateralFilter')
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/codigobilateralfilter.PNG)
 
  Resultado Abaixo:
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/filtrobilateral.PNG)
