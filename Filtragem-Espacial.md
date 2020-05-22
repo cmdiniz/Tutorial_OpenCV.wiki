@@ -204,7 +204,7 @@ plt.title('Imagem Resultante'), plt.xticks([]), plt.yticks([])
 ```
 Resultado
 
-<img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/canny.png" alt="Imagem original" width="300">
+<img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/canny.png" alt="Imagem original" width="800">
 
 
 
