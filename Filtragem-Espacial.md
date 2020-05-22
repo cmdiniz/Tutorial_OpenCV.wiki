@@ -84,9 +84,59 @@ A seguir será demonstrada a eficiência do filtro gaussiano para o tratamento d
 
 
 ## bilateralFilter
-Completar
+
+De todos os filtros que são utilizados, o filtro BiLateral é o mais utilizado para quem tem o objetivo de suavizar a imagem preservando seus detalhes de bordas e contornos. Seu processo de suavização é semelhante ao gaussiano,
+O filtro pode ser aplicado utilizado o metodo bilateralfilter da biblioteca OpenCV. Para funcionar corretamete
+é necessário passar 4 parametros: primeiro é a imagem a ser tratada, tamanho do filtro (Quanto maior o tamanho
+do filtro mais lento a execução do metodo), terceiro seria o sigma color e o quarto seria o sigma space. 
+
+
+import cv2
+import matplotlib.image as image
+import matplotlib.pyplot as plt
+
+fig,axis = plt.subplots(figsize = (24,10))
+
+imgOriginal = image.imread('crianca.jpg')
+bilateralFilter = cv2.bilateralFilter(imgOriginal,35,70,50)
+
+plt.subplot(2,4,1)
+plt.imshow(imgOriginal)
+plt.title('Imagem Original')
+
+plt.subplot(2,4,2)
+plt.imshow(bilateralFilter)
+plt.title('Imagem bilateralFilter')
+
+# Resultado Abaixo:
+https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/filtrobilateral.PNG
+
 ## Sobel
-Completar
+É um filtro utilizado para realçar os contornos da imagem. Esse filtro não linear realça linhas vertificais  e horizontais
+mais escuras que o fundo, sem realçar pontos isolados.
+o Fltro de Sobel pode ser aplicado pela Função Sobel da Biblioteca OpenCV. É requerido 5 parametros:
+a imagem, varivel que armazenarrá o valor que representa o pixel,o terceiro e quarto parametro definem o realce que será aplicado e o quinto é o tamanho da mascara da filtragem.
+
+import cv2
+import matplotlib.image as image
+import matplotlib.pyplot as plt
+
+fig,axis = plt.subplots(figsize = (24,10))
+
+imgOriginal = image.imread('crianca.jpg')
+Sobel = cv2.Sobel(imgOriginal,0,0,1,ksize=5)
+
+plt.subplot(2,4,1)
+plt.imshow(imgOriginal)
+plt.title('Imagem Original')
+
+plt.subplot(2,4,2)
+plt.imshow(Sobel)
+plt.title('Imagem Sobel')
+
+
+https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/resultado_filtro_sobel.PNG
+
 ## Laplacian
 O Filtro Laplaciano é utilizada para realçar as border ou descontinuidades na imagem, porém ameniza regiões com nivel cinza constante.
 A primeira imagem a da figura da esquerda é a original e a da direita representa a imagem que foi tratada juntamente com o filtro.
