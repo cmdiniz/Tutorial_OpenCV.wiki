@@ -82,14 +82,16 @@ A seguir será demonstrada a eficiência do filtro gaussiano para o tratamento d
 
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/resultado_gaussianblur_3.jpg)
 
-## medianBlur
-Completar
+
 ## bilateralFilter
 Completar
 ## Sobel
 Completar
 ## Laplacian
-Completar
+O Filtro Laplaciano é utilizada para realçar as border ou descontinuidades na imagem, porém ameniza regiões com nivel cinza constante.
+A primeira imagem a da figura da esquerda é a original e a da direita representa a imagem que foi tratada juntamente com o filtro.
+Para utilizar esse filtro é necessário dois parametros, a imagem e o grau de realce.
+![](https://drive.google.com/file/d/1sTfIyq5WBxzyx-0icmSmKfLAQWdAaVzz/view?usp=sharing)
 ## filter2D
 Completar
 
