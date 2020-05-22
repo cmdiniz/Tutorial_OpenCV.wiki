@@ -153,7 +153,8 @@ import matplotlib.pyplot as plt
 
 fig,axis = plt.subplots(figsize = (24,10))
 
-imgOriginal = image.imread('crianca.jpg') 
+imagem = image.imread('lena.tif') 
+imgOriginal = cv2.cvtColor(imgOriginal, cv2.COLOR_BGR2RGB)
 Laplacian = cv2.Laplacian(imgOriginal,5)
 
 plt.subplot(2,4,1) 
@@ -165,7 +166,7 @@ plt.imshow(Laplacian)
 plt.title('Imagem Laplacian')
 ```
 Resultado:
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/resultadolaplacian.PNG)
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/lenalaplacian.PNG)
 ## Filtro2D
 
 Para a utilização deste metodo é utilizado 3 parâmetros : A imagem de entrada, profundidade desejada da imagem de saida 
@@ -192,7 +193,7 @@ plt.subplot(2,4,2)
 plt.imshow(filter2D)
 plt.title('Imagem filter2D')
 ```
-Resultado:
+
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/lenafiltro2D.PNG)
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Histogramas) | 
