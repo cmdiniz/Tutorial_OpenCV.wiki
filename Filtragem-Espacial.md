@@ -179,6 +179,32 @@ Resultado:
 Esse operador é amplamente utilizado e ainda é considerado "estado da arte" na detecção de bordas. O método tenta alcançar uma boa localização das arestas, além de fornecer apenas uma única marcação em cada borda. Em sua essência, o "filtro" Canny é um método de gradiente, baseado em derivadas usando também o método de zero crossing
 para localizar as borda. De certa forma, o detector Canny usa um conjunto de filtros orientados, mesclando várias resoluções de imagem e os resultados individuais em um mapa de borda comum. Além disso, o algoritmo não apenas gera um mapa de borda binário, bem como também cadeias conectadas de pixels de borda, o que simplifica bastante as etapas de processamento. Assim, mesmo em sua forma básica (de escala única), o operador Canny é frequentemente preferido em relação a outros métodos de detecção de borda.
 
+```python3
+#importando bibliotecas#
+import cv2
+import matplotlib.pyplot as plt 
+
+#funcao para redimensionar e exibir as imagens#
+def display_img(img,cmap='gray'):
+    fig = plt.figure(figsize=(12,10))
+    ax = fig.add_subplot(111)
+    ax.imshow(img,cmap)
+    
+#leitura da imagem de entrada
+img = cv2.imread("img.tif",0)
+display_img(img)
+
+#Operador Canny
+edges = cv2.Canny(img,100,200)
+#exibe os resultados
+plt.subplot(121),plt.imshow(img,cmap = 'gray')
+plt.title('Imagem Original'), plt.xticks([]), plt.yticks([])
+plt.subplot(122),plt.imshow(edges,cmap = 'gray')
+plt.title('Imagem Resultante'), plt.xticks([]), plt.yticks([])
+```
+Resultado
+
+<img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/canny.png" alt="Imagem original" width="300">
 
 
 
