@@ -112,7 +112,7 @@ plt.title('Imagem bilateralFilter')
 ```
 
 Resultado:
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/filtrobilateral.PNG)
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/resultadobilateral.PNG)
 
 ## Sobel
 É um filtro utilizado para realçar os contornos da imagem. Esse filtro não linear realça linhas vertificais  e horizontais
@@ -141,7 +141,7 @@ plt.imshow(Sobel)
 plt.title('Imagem Sobel')
 ```
 Resultado:
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/resultado_filtro_sobel.PNG)
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/resultadosobel.PNG)
 
 ## Laplacian
 O Filtro Laplaciano é utilizada para realçar as border ou descontinuidades na imagem, porém ameniza regiões com nivel cinza constante.
@@ -168,7 +168,7 @@ plt.imshow(Laplacian)
 plt.title('Imagem Laplacian')
 ```
 Resultado:
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/ResultadoFiltroLaupacian.PNG)
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/resultadolaplacian.PNG)
 ## Filtro2D
 
 Para a utilização deste metodo é utilizado 3 parâmetros : A imagem de entrada, profundidade desejada da imagem de saida 
@@ -195,7 +195,7 @@ plt.imshow(filter2D)
 plt.title('Imagem filter2D')
 ```
 Resultado:
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/filtro2d.PNG)
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/resultadofiltro2D.PNG)
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Histogramas) | 
 [Próxima](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia)
