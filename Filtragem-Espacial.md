@@ -180,7 +180,8 @@ import matplotlib.pyplot as plt
 
 fig,axis = plt.subplots(figsize = (24,10))
 
-imgOriginal = image.imread('crianca.jpg') 
+imagem = image.imread('lena.tif') 
+imgOriginal = cv2.cvtColor(imgOriginal, cv2.COLOR_BGR2RGB)
 filter2D = cv2.filter2D(imgOriginal,-25,5)
 
 plt.subplot(2,4,1) 
@@ -192,7 +193,7 @@ plt.imshow(filter2D)
 plt.title('Imagem filter2D')
 ```
 Resultado:
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/resultadofiltro2D.PNG)
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/lenafiltro2D.PNG)
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Histogramas) | 
 [Próxima](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia)
