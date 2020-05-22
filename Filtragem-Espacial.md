@@ -101,23 +101,7 @@ mais escuras que o fundo, sem realçar pontos isolados.
 o Fltro de Sobel pode ser aplicado pela Função Sobel da Biblioteca OpenCV. É requerido 5 parametros:
 a imagem, varivel que armazenarrá o valor que representa o pixel,o terceiro e quarto parametro definem o realce que será aplicado e o quinto é o tamanho da mascara da filtragem.
 
-import cv2
-import matplotlib.image as image
-import matplotlib.pyplot as plt
-
-fig,axis = plt.subplots(figsize = (24,10))
-
-imgOriginal = image.imread('crianca.jpg')
-Sobel = cv2.Sobel(imgOriginal,0,0,1,ksize=5)
-
-plt.subplot(2,4,1)
-plt.imshow(imgOriginal)
-plt.title('Imagem Original')
-
-plt.subplot(2,4,2)
-plt.imshow(Sobel)
-plt.title('Imagem Sobel')
-
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/codigosobel.PNG)
 
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/resultado_filtro_sobel.PNG)
 
