@@ -114,8 +114,26 @@ Para utilizar esse filtro é necessário dois parametros, a imagem e o grau de r
 
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/ResultadoFiltroLaupacian.PNG)
 ## filter2D
-Completar
 
+
+import cv2 
+import matplotlib.image as image
+
+import matplotlib.pyplot as plt
+
+
+fig,axis = plt.subplots(figsize = (24,10))
+
+imgOriginal = image.imread('crianca.jpg') 
+filter2D = cv2.filter2D(imgOriginal,-25,5)
+
+plt.subplot(2,4,1) 
+plt.imshow(imgOriginal)
+plt.title('Imagem Original')
+
+plt.subplot(2,4,2) 
+plt.imshow(filter2D)
+plt.title('Imagem filter2D')
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Histogramas) | 
 [Próxima](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia)
