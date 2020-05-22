@@ -2,16 +2,7 @@ Os filtros espaciais são matrizes que percorrem toda a imagem alterando os valo
 
 Esse procedimento de deslocamento da máscara sobre a imagem que efetua as devidas operações é denominado convolução.
 
-
-## Filtragem Gaussiana (blur) 
-
-```python3
-imagem_2 = cv2.GaussianBlur(imagem_1, (5, 5), cv2.BORDER_DEFAULT)
-```
-
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/blur.gif)
-
-## medianBlur
+## Filtro de média (blur)
 
 O filtro de média é um filtro linear, utilizado para suavização de imagens. Ele substitui cada pixel da imagem pelo valor médio de sua vizinhança. Quanto maior a ordem da matriz que representa a máscara, maior será o número de pixels vizinhos considerados, logo, mais intenso será o efeito de suavização.
 
@@ -37,6 +28,18 @@ plt.imshow(imgTratada)
 plt.title('Imagem Tratada')
 
 ```
+
+## Filtragem Gaussiana (blur) 
+
+```python3
+imagem_2 = cv2.GaussianBlur(imagem_1, (5, 5), cv2.BORDER_DEFAULT)
+```
+
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/blur.gif)
+
+## medianBlur
+
+
 
 
 ## bilateralFilter
