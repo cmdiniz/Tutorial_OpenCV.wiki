@@ -2,11 +2,16 @@ Os filtros espaciais são matrizes que percorrem toda a imagem alterando os valo
 
 Esse procedimento de deslocamento da máscara sobre a imagem que efetua as devidas operações é denominado convolução.
 
+A imagem utilizada nos testes pode ser obtida 
+[aqui](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/arquivo_crianca.jpg).
+
 ## Filtro de média (blur)
 
 O filtro de média é um filtro linear, utilizado para suavização de imagens. Ele substitui cada pixel da imagem pelo valor médio de sua vizinhança. Quanto maior a ordem da matriz que representa a máscara, maior será o número de pixels vizinhos considerados, logo, mais intenso será o efeito de suavização.
 
-O filtro de média pode ser aplicado pela função blur da biblioteca OpenCV, que requer apenas dois parâmetros. O primeiro refere-se à imagem que será submetida ao filtro, o segundo, à dimensão da máscara que será aplicada. O código seguinte exemplifica como realizar a aplicação do filtro de média:
+O filtro de média pode ser aplicado pela função blur da biblioteca OpenCV, que requer apenas dois parâmetros. O primeiro refere-se à imagem que será submetida ao filtro, o segundo, à dimensão da máscara que será aplicada. 
+
+O código seguinte exemplifica como realizar a aplicação do filtro de média:
 
 ```python3
 import cv2
@@ -29,19 +34,56 @@ plt.title('Imagem Tratada')
 
 ```
 
+Resultado 
+
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/resultado_blur.jpg)
+
 ## Filtragem Gaussiana (blur) 
 
-```python3
-imagem_2 = cv2.GaussianBlur(imagem_1, (5, 5), cv2.BORDER_DEFAULT)
-```
+Assim como o filtro de média, o gaussiano também é um filtro linear. Este apresenta bons resultados no tratamento de imagens com ruído gaussiano. Sua aplicação com a biblioteca OpenCV pode ser realizada pelo método "GaussianBlur".
 
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/blur.gif)
+Três parâmetros são necessários para execução desse método. O primeiro deles é a imagem a ser tratada; o segundo, a dimensão da matriz que representa a máscara de filtragem; e o último, o grau de suavização. É recomendado que a máscara seja uma matriz quadrada, com número ímpar de linhas e colunas. Quanto maior a dimensão da máscara, maior será o efeito do filtro sobre a imagem. 
+
+O código seguinte exemplifica a aplicação do filtro gaussiano com o método GaussianBlur.
+
+```python3
+import cv2
+import matplotlib.image as image
+import matplotlib.pyplot as plt
+
+fig,axis = plt.subplots(figsize = (24,10))
+
+imgOriginal = image.imread('crianca.jpg')
+imgTratada = cv2.GaussianBlur(imgOriginal,(45,45), 0)
+plt.style.use("dark_background")
+
+plt.subplot(2,4,1)
+plt.imshow(imgOriginal)
+plt.title('Imagem Original')
+
+plt.subplot(2,4,2)
+plt.imshow(imgTratada)
+plt.title('Imagem Tratada')
+
+```
+Resultado
+
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/resultado_gaussianblur.jpg)
+
+Diferente do filtro de média, o filtro guassiano possui um parâmetro que define o grau de suavização. Esse parâmetro, denominado sigma, refere-se ao desvio padrão da função gaussiana. Na prática, quanto maior o valor desse parâmetro, mais intensa será a suavização. O valor de sigma é definido por um número inteiro positivo.
+
+A figura a seguir demonstra como a variação do parâmetro de intensidade e a ordem da matriz que representa a máscara influenciam no efeito do filtro sobre a imagem.
+
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/resultado_gaussianblur_2.jpg)
+
+A primeira imagem da figura, da esquerda para a direita, apresenta o arquivo original. A segunda representa a imagem original após ser submetido ao filtro gaussiano, com máscara de ordem 41x41 e sigma igual 4. A última imagem demonstra a suavização desse mesmo arquivo, com a máscara de ordem 81x81 e sigma igual a 8.
+
+A seguir será demonstrada a eficiência do filtro gaussiano para o tratamento de imagens com ruído. A figura seguinte apresenta duas imagens. A da esquerda exibe ema fotografia com ruído gaussiano e, a da direita, existe a mesma fotografia após o tratamento com o filtro com máscara 5x5 e sigma igual a 18.
+
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/resultado_gaussianblur_3.jpg)
 
 ## medianBlur
-
-
-
-
+Completar
 ## bilateralFilter
 Completar
 ## Sobel
