@@ -35,7 +35,7 @@ Resultado
 
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/woman_blur.jpg)
 
-##Filtro de Mediana
+## Filtro de Mediana
 
 O filtro de mediana é uma técnica de filtragem digital, geralmente usada para remover o ruído substituindo cada pixel de entrada pela mediana das entradas dos pixels vizinhos. Na maioria dos casos a mediana é fácil de ser definida, correspondendo ao valor do meio, para um número ímpar de entradas. Esse procedimento se mostra extremamente eficiente na remoção de ruídos do tipo "salt and pepper".
 Outro fato interessante de ser mencionado é que, para o caso do filtro gaussiano, por exemplo, o valor filtrado para o elemento central pode ser um valor não existente na imagem original. No entanto, esse não é o caso na filtragem mediana, pois o elemento central é sempre substituído por algum valor de pixel da imagem. Isso reduz o ruído de maneira efetiva.
