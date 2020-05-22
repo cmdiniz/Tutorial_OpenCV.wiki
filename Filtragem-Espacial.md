@@ -111,7 +111,7 @@ plt.imshow(bilateralFilter)
 plt.title('Imagem bilateralFilter')
 ```
 
- Resultado Abaixo:
+Resultado:
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/filtrobilateral.PNG)
 
 ## Sobel
@@ -140,7 +140,7 @@ plt.subplot(2,4,2)
 plt.imshow(Sobel)
 plt.title('Imagem Sobel')
 ```
-
+Resultado:
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/resultado_filtro_sobel.PNG)
 
 ## Laplacian
@@ -167,7 +167,7 @@ plt.subplot(2,4,2)
 plt.imshow(Laplacian)
 plt.title('Imagem Laplacian')
 ```
-
+Resultado:
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/ResultadoFiltroLaupacian.PNG)
 ## Filtro2D
 
@@ -194,7 +194,7 @@ plt.subplot(2,4,2)
 plt.imshow(filter2D)
 plt.title('Imagem filter2D')
 ```
-
+Resultado:
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/filtro2d.PNG)
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Histogramas) | 
