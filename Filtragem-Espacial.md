@@ -43,7 +43,7 @@ A função utilizada nesse exemplo é "cv2.medianBlur ()". Essa que calcula a me
 Observe o código do exemplo abaixo:
 
 ```python3
-#improtar bibliotecas#
+#importando bibliotecas#
 import cv2
 import matplotlib.pyplot as plt 
 
@@ -64,8 +64,8 @@ display_img(median)
 
 ```
 Resultado
-![Texto da propriedade alt](/home/rvillarins/resultado/img.png "imagem original")
-![Texto da propriedade alt](/home/rvillarins/resultado/img_median.png "imagem resultante")
+![](/home/rvillarins/resultado/img.png "imagem original")
+![](/home/rvillarins/resultado/img_median.png "imagem resultante")
 
 ## Filtragem Gaussiana (blur) 
 
