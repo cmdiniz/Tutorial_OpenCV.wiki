@@ -126,7 +126,8 @@ import matplotlib.pyplot as plt
 
 fig,axis = plt.subplots(figsize = (24,10))
 
-imgOriginal = image.imread('crianca.jpg') 
+imagem = image.imread('lena.tif') 
+imgOriginal = cv2.cvtColor(imgOriginal, cv2.COLOR_BGR2RGB)
 Sobel = cv2.Sobel(imgOriginal,0,0,1,ksize=5)
 
 plt.subplot(2,4,1) 
@@ -138,7 +139,7 @@ plt.imshow(Sobel)
 plt.title('Imagem Sobel')
 ```
 Resultado:
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/resultadosobel.PNG)
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/lenasobel.PNG)
 
 ## Laplacian
 O Filtro Laplaciano é utilizada para realçar as border ou descontinuidades na imagem, porém ameniza regiões com nivel cinza constante.
