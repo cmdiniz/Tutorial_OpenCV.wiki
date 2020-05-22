@@ -64,9 +64,7 @@ display_img(median)
 ```
 Resultado
 
-<h5>Imagem original</h5>
 <img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/img.png" alt="Imagem original" width="300">
-<h5>Imagem resultante</h5>
 <img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/img_median.png" alt="Imagem resultante" width="300">
 
 ## Filtragem Gaussiana (blur) 
