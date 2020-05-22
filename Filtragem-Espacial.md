@@ -109,8 +109,26 @@ a imagem, varivel que armazenarrá o valor que representa o pixel,o terceiro e q
 O Filtro Laplaciano é utilizada para realçar as border ou descontinuidades na imagem, porém ameniza regiões com nivel cinza constante.
 A primeira imagem a da figura da esquerda é a original e a da direita representa a imagem que foi tratada juntamente com o filtro.
 Para utilizar esse filtro é necessário dois parametros, a imagem e o grau de realce.
+```python3
+import cv2 
+import matplotlib.image as image
 
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/CodigoLaplacian.PNG)
+import matplotlib.pyplot as plt
+
+
+fig,axis = plt.subplots(figsize = (24,10))
+
+imgOriginal = image.imread('crianca.jpg') 
+Laplacian = cv2.Laplacian(imgOriginal,5)
+
+plt.subplot(2,4,1) 
+plt.imshow(imgOriginal)
+plt.title('Imagem Original')
+
+plt.subplot(2,4,2) 
+plt.imshow(Laplacian)
+plt.title('Imagem Laplacian')
+```
 
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/ResultadoFiltroLaupacian.PNG)
 ## filter2D
@@ -135,6 +153,8 @@ plt.subplot(2,4,2)
 plt.imshow(filter2D)
 plt.title('Imagem filter2D')
 ```
+
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/filtro2d.PNG)
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Histogramas) | 
 [Próxima](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia)
