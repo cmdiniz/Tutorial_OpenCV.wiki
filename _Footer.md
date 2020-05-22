@@ -11,6 +11,7 @@ Giovane Gomes Silva (MEEC)<br>
 Morgana Macedo Azevedo da Rosa (MEEC)<br>
 [Patrick Jean Barboza Fernandes (MEEC)](https://github.com/patrickfernandes)<br>
 Patrícia Ucker (MEEC)<br>
+[Raphael Teixeira Villarins (MEEC)](https://github.com/rvillarins)<br>
 [Victor Hugo da Silveira Lima (EC)](https://github.com/victorhslima98)<br>
 [Thayná Almeida da Rosa de Oliveira (EC)](https://github.com/euthayna)<br>
 
