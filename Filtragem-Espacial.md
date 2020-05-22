@@ -108,8 +108,8 @@ plt.subplot(2,4,2)
 plt.imshow(bilateralFilter)
 plt.title('Imagem bilateralFilter')
 
-# Resultado Abaixo:
-https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/filtrobilateral.PNG
+ Resultado Abaixo:
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/filtrobilateral.PNG)
 
 ## Sobel
 É um filtro utilizado para realçar os contornos da imagem. Esse filtro não linear realça linhas vertificais  e horizontais
@@ -135,7 +135,7 @@ plt.imshow(Sobel)
 plt.title('Imagem Sobel')
 
 
-https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/resultado_filtro_sobel.PNG
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/resultado_filtro_sobel.PNG)
 
 ## Laplacian
 O Filtro Laplaciano é utilizada para realçar as border ou descontinuidades na imagem, porém ameniza regiões com nivel cinza constante.
