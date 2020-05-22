@@ -83,11 +83,11 @@ A seguir será demonstrada a eficiência do filtro gaussiano para o tratamento d
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/resultado_gaussianblur_3.jpg)
 
 
-## bilateralFilter
+## BilateralFilter
 
 De todos os filtros que são utilizados, o filtro BiLateral é o mais utilizado para quem tem o objetivo de suavizar a imagem preservando seus detalhes de bordas e contornos. Seu processo de suavização é semelhante ao gaussiano,
 O filtro pode ser aplicado utilizado o metodo bilateralfilter da biblioteca OpenCV. Para funcionar corretamete
-é necessário passar 4 parametros: primeiro é a imagem a ser tratada, tamanho do filtro (Quanto maior o tamanho
+é necessário passar 4 parâmetros: Primeiro é a imagem a ser tratada, tamanho do filtro (Quanto maior o tamanho
 do filtro mais lento a execução do metodo), terceiro seria o sigma color e o quarto seria o sigma space. 
 
 ```python3
@@ -117,8 +117,8 @@ plt.title('Imagem bilateralFilter')
 ## Sobel
 É um filtro utilizado para realçar os contornos da imagem. Esse filtro não linear realça linhas vertificais  e horizontais
 mais escuras que o fundo, sem realçar pontos isolados.
-o Fltro de Sobel pode ser aplicado pela Função Sobel da Biblioteca OpenCV. É requerido 5 parametros:
-a imagem, varivel que armazenarrá o valor que representa o pixel,o terceiro e quarto parametro definem o realce que será aplicado e o quinto é o tamanho da mascara da filtragem.
+o Fltro de Sobel pode ser aplicado pela Função Sobel da Biblioteca OpenCV. É requerido 5 parâmetros:
+a imagem, varivel que armazenarrá o valor que representa o pixel,o terceiro e quarto parâmetro definem o realce que será aplicado e o quinto é o tamanho da mascara da filtragem.
 
 ```python3
 import cv2 
@@ -146,7 +146,7 @@ plt.title('Imagem Sobel')
 ## Laplacian
 O Filtro Laplaciano é utilizada para realçar as border ou descontinuidades na imagem, porém ameniza regiões com nivel cinza constante.
 A primeira imagem a da figura da esquerda é a original e a da direita representa a imagem que foi tratada juntamente com o filtro.
-Para utilizar esse filtro é necessário dois parametros, a imagem e o grau de realce.
+Para utilizar esse filtro é necessário dois parâmetros: A  imagem e o grau de realce.
 ```python3
 import cv2 
 import matplotlib.image as image
@@ -169,7 +169,10 @@ plt.title('Imagem Laplacian')
 ```
 
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/ResultadoFiltroLaupacian.PNG)
-## filter2D
+## Filtro2D
+
+Para a utilização deste metodo é utilizado 3 parâmetros : A imagem de entrada, profundidade desejada da imagem de saida 
+e o kernel da imagem.
 
 ```python3
 import cv2 
