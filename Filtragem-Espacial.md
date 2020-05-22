@@ -47,10 +47,9 @@ Observe o código do exemplo abaixo:
 import cv2
 import matplotlib.pyplot as plt 
 
-#funcao para redimensionar e exibe as imagens#
-def display_img(img,cmap='gray'):#comando que passa a imagem para níveis de cinza
-                                 #caso a imagem seja originalmente colorida
-    fig = plt.figure(figsize=(12,10))#redimensionamento da imagem
+#funcao para redimensionar e exibir as imagens#
+def display_img(img,cmap='gray'):
+    fig = plt.figure(figsize=(12,10))
     ax = fig.add_subplot(111)
     ax.imshow(img,cmap)
     
@@ -65,7 +64,9 @@ display_img(median)
 ```
 Resultado
 
+<h5>Imagem original</h5>
 <img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/img.png" alt="Imagem original" width="300">
+<h5>Imagem resultante</h5>
 <img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/img_median.png" alt="Imagem resultante" width="300">
 
 ## Filtragem Gaussiana (blur) 
