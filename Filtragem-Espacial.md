@@ -64,7 +64,7 @@ display_img(median)
 
 ```
 Resultado
-![](/home/rvillarins/resultado/img.png "imagem original")
+![](![imagem_original](/home/rvillarins/resultado/img.png) "imagem original")
 ![](/home/rvillarins/resultado/img_median.png "imagem resultante")
 
 ## Filtragem Gaussiana (blur) 
