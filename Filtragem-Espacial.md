@@ -35,6 +35,38 @@ Resultado
 
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/woman_blur.jpg)
 
+##Filtro de Mediana
+
+O filtro de mediana é uma técnica de filtragem digital, geralmente usada para remover o ruído substituindo cada pixel de entrada pela mediana das entradas dos pixels vizinhos. Na maioria dos casos a mediana é fácil de ser definida, correspondendo ao valor do meio, para um número ímpar de entradas. Esse procedimento se mostra extremamente eficiente na remoção de ruídos do tipo "salt and pepper".
+Outro fato interessante de ser mencionado é que, para o caso do filtro gaussiano, por exemplo, o valor filtrado para o elemento central pode ser um valor não existente na imagem original. No entanto, esse não é o caso na filtragem mediana, pois o elemento central é sempre substituído por algum valor de pixel da imagem. Isso reduz o ruído de maneira efetiva.
+A função utilizada nesse exemplo é "cv2.medianBlur ()". Essa que calcula a mediana de todos os pixels sob a janela do kernel e o pixel central é substituído pelo valor mediano citado. Essa função conta com dois parâmetros de entrada: a imagem que irá ser processada e o tamanho do kernel. No caso do último parâmetro citado, este deve apresentar um número ímpar positivo. Isso porque, na ocorrência de um número par de entradas, há mais de uma mediana possível.
+Observe o código do exemplo abaixo:
+
+```python3
+#improtar bibliotecas#
+import cv2
+import matplotlib.pyplot as plt 
+
+#funcao para redimensionar e exibe as imagens#
+def display_img(img,cmap='gray'):#comando que passa a imagem para níveis de cinza
+                                 #caso a imagem seja originalmente colorida
+    fig = plt.figure(figsize=(12,10))#redimensionamento da imagem
+    ax = fig.add_subplot(111)
+    ax.imshow(img,cmap)
+    
+#faz a leitura da imagem de entrada
+img = cv2.imread("img.tif",0)
+display_img(img)
+
+#aplica o filtro de mediana na imagem#
+median = cv2.medianBlur(img, 15)#numero de entradas ímpar positivo
+display_img(median)
+
+```
+Resultado
+![Texto da propriedade alt](/home/rvillarins/resultado/img.png "imagem original")
+![Texto da propriedade alt](/home/rvillarins/resultado/img_median.png "imagem resultante")
+
 ## Filtragem Gaussiana (blur) 
 
 Assim como o filtro de média, o gaussiano também é um filtro linear. Este apresenta bons resultados no tratamento de imagens com ruído gaussiano. Sua aplicação com a biblioteca OpenCV pode ser realizada pelo método "GaussianBlur".
