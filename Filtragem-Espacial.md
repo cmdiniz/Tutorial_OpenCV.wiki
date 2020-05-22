@@ -174,6 +174,14 @@ plt.title('Imagem Sobel')
 Resultado:
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/lenasobel.PNG)
 
+## Operado Canny de detecção de bordas ("Filtro" de Canny)
+
+Esse operador é amplamente utilizado e ainda é considerado "estado da arte" na detecção de bordas. O método tenta alcançar uma boa localização das arestas, além de fornecer apenas uma única marcação em cada borda. Em sua essência, o "filtro" Canny é um método de gradiente, baseado em derivadas usando também o método de zero crossing
+para localizar as borda. De certa forma, o detector Canny usa um conjunto de filtros orientados, mesclando várias resoluções de imagem e os resultados individuais em um mapa de borda comum. Além disso, o algoritmo não apenas gera um mapa de borda binário, bem como também cadeias conectadas de pixels de borda, o que simplifica bastante as etapas de processamento. Assim, mesmo em sua forma básica (de escala única), o operador Canny é frequentemente preferido em relação a outros métodos de detecção de borda.
+
+
+
+
 ## Laplacian
 O Filtro Laplaciano é utilizada para realçar as border ou descontinuidades na imagem, porém ameniza regiões com nivel cinza constante.
 A primeira imagem a da figura da esquerda é a original e a da direita representa a imagem que foi tratada juntamente com o filtro.
