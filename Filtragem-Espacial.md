@@ -96,7 +96,8 @@ import matplotlib.pyplot as plt
 
 fig,axis = plt.subplots(figsize = (24,10))
 
-imgOriginal = image.imread('crianca.jpg') 
+imagem = image.imread('lena.tif') 
+imgOriginal = cv2.cvtColor(imgOriginal, cv2.COLOR_BGR2RGB)
 bilateralFilter = cv2.bilateralFilter(imgOriginal,35,70,50)
 
 plt.subplot(2,4,1) 
@@ -109,7 +110,7 @@ plt.title('Imagem bilateralFilter')
 ```
 
 Resultado:
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/resultadobilateral.PNG)
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/lenabilateralfilter.PNG)
 
 ## Sobel
 É um filtro utilizado para realçar os contornos da imagem. Esse filtro não linear realça linhas vertificais  e horizontais
