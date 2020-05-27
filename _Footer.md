@@ -7,6 +7,7 @@ Giovane Gomes Silva (MEEC)<br>
 [Juliano Marin Londero (MEEC)](https://github.com/julianolondero)<br>
 [Karen Rediess Müller Soria (EC)](https://github.com/KarencomK)<br>
 [Lucas Pereira Ferreira (EC)](https://github.com/lucaspeferreira)<br>
+[Maigui Farias Souza (MEEC)](https://github.com/maigui)<br>
 [Matheus Kern Protzen (EC)](https://github.com/MatheusKProt)<br>
 Morgana Macedo Azevedo da Rosa (MEEC)<br>
 [Patrick Jean Barboza Fernandes (MEEC)](https://github.com/patrickfernandes)<br>
