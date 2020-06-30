@@ -1,3 +1,7 @@
+Na área de estudo sobre processamento de imagens, as operações morfológicas são operações que modificam o formato ou a estrutura dos objetos representados em uma imagem. Essas rotinas são aplicadas a qualquer tipo de imagem, entretanto, são mais frequentemente utilizadas em imagens binárias, com a finalidade de realçar o objeto de interesse, ou tratar ruídos provocados pelo processo de binarização.
+
+Um exemplo em que se pode observar essas operações são em sistemas que realizem leitura de placas de veículos por imagem. É comum que as fotos	 capturadas das placas não apresentem, em um primeiro momento, a nitidez necessária para	que elas sejam	 lidas	 pelo sistema. O tratamento  dessas	 imagens	 com operações morfológicas, para realçar os	 caracteres	 representados	 na fotografia, servem como uma	solução	recorrente para	este tipo problema.
+
 As transformações morfológicas são algumas operações simples baseadas na forma da imagem. É normalmente realizado em imagens binárias. Ele precisa de duas entradas, uma é a nossa imagem original, a segunda é chamada de elemento estruturante ou núcleo que decide a natureza da operação.
 ## Erosion() e Dilation()
 
