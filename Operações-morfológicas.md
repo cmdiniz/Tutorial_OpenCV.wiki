@@ -2,7 +2,66 @@ Na área de estudo sobre processamento de imagens, as operações morfológicas 
 
 Um exemplo em que se pode observar essas operações são em sistemas que realizem leitura de placas de veículos por imagem. É comum que as fotos	 capturadas das placas não apresentem, em um primeiro momento, a nitidez necessária para	que elas sejam	 lidas	 pelo sistema. O tratamento  dessas	 imagens	 com operações morfológicas, para realçar os	 caracteres	 representados	 na fotografia, servem como uma	solução	recorrente para	este tipo problema.
 
-As transformações morfológicas são algumas operações simples baseadas na forma da imagem. É normalmente realizado em imagens binárias. Ele precisa de duas entradas, uma é a nossa imagem original, a segunda é chamada de elemento estruturante ou núcleo que decide a natureza da operação.
+A figura a seguir exemplifica este processo. A imagem à esquerda apresenta a fotografia original da placa do veículo, e à
+direita, a mesma fotografia após ser submetida ao procedimento de binarização. 
+
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/operacoes_morfologicas/placa2.png)
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/operacoes_morfologicas/placa3.png)
+
+Submetendo essa imagem a um tratamento com operações morfológicas, é possível corrigir as falhas nos caracteres. Compare visualmente ambas e observe que, após o tratamento, os caracteres estão corretamente preenchidos, podendo ser considerados como
+regiões isoladas de pixels brancos.
+
+## Elemento Estruturante
+
+
+Esse	 elemento	 pode	 ser	 visto	 como	 uma	 imagem	 binária,
+menor	 que	 a	 imagem	 original,	 armazenado	 geralmente	 em	 uma
+matriz	 quadrada.	 Ele	 é	 a	 base	 para	 que	 qualquer	 operação
+morfológica	seja	executada.
+
+Assim	 como	 os	 filtros	 espaciais,	 estudados	 nos	 capítulos
+anteriores,	 a	 matriz	 que	 representa	 o	 elemento	 estruturante
+percorrerá	 toda	 a	 imagem	 a	 ser	 tratada.	 Nesse	 processo,	 uma
+determinada	operação	morfológica	será	realizada	pixel	 a	pixel	na
+imagem,	alterando	o	valor	de	cada	um	deles	para	seguir	o	padrão
+definido	por	esse	elemento.
+
+A	figura	seguinte	ilustra	três	desses	padrões,	ou	seja,	matrizes
+de	 elementos	 estruturantes	 comumente	 utilizados.	 São	 eles,
+respectivamente,	retangular,	elipse	e	cruz.
+
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/operacoes_morfologicas/elementro_estruturante.png)
+
+A	biblioteca	OpenCV	possui	esses	três	elementos	estruturantes
+predefinidos,	 prontos	 para	 serem	 usados.	 O	 código	 exemplifica como	é	possível	obter	a	matriz	de	cada	um:
+
+```python
+#	Retangular
+>>>	cv2.getStructuringElement(cv2.MORPH_RECT,(5,5))
+array([ [1,	1,	1,	1,	1],
+	[1,	1,	1,	1,	1],
+	[1,	1,	1,	1,	1],
+	[1,	1,	1,	1,	1],
+	[1,	1,	1,	1,	1]],	dtype=uint8)
+
+#	Elíptico
+>>>	cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(5,5))
+array([ [0,	0,	1,	0,	0],
+	[1,	1,	1,	1,	1],
+	[1,	1,	1,	1,	1],
+	[1,	1,	1,	1,	1],
+	[0,	0,	1,	0,	0]],	dtype=uint8)
+
+#	Cruz
+>>>	cv2.getStructuringElement(cv2.MORPH_CROSS,(5,5))
+array([ [0,	0,	1,	0,	0],
+	[0,	0,	1,	0,	0],
+	[1,	1,	1,	1,	1],
+	[0,	0,	1,	0,	0],
+	[0,	0,	1,	0,	0]],	dtype=uint8)
+
+```
+
 ## Erosion() e Dilation()
 
 Os métodos são montados das seguintes formas:
