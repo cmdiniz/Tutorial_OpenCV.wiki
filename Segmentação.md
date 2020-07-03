@@ -107,3 +107,41 @@ Veja o resultado abaixo. Para algumas moedas, a região em que se tocam é segme
 
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-morfol%C3%B3gicas)
+
+
+
+## Thresholding (Limiar)
+
+É uma técnica no OpenCV, que é a atribuição de valores de pixel em relação ao valor limite fornecido. No limiar, cada valor de pixel é comparado com o valor limite. Se o valor do pixel for menor que o limite, ele será definido como 0; caso contrário, será definido como um valor máximo (geralmente 255). O limiar é uma técnica de segmentação muito popular, usada para separar um objeto considerado como primeiro plano e seu plano de fundo. Um limite é um valor que possui duas regiões em ambos os lados, ou seja, abaixo do limite ou acima dele.
+
+Uma das derivações do Limiar é o Limiar Binário onde os pixels são 255 ou 0. Em vários casos, preto ou branco.
+Parâmetros da Imagem:
+
+- O primeiro parâmetro aqui é a imagem;
+- O próximo parâmetro é o limite, estamos escolhendo 200;
+- O próximo é o valor máximo, que escolhemos como 255;
+- O ultimo temos o tipo de limite, que escolhemos como THRESH_BINARY;
+
+- Código Abaixo Explicando como é aplicado  o THRESH_BINARY :
+
+```python3
+
+from matplotlib import pyplot as plt
+import cv2 
+import numpy as np
+import imageio
+
+fig,axis = plt.subplots(figsize = (16,8))
+img = imageio.imread('children.jpg')
+orginal = cv2.cvtColor(img, cv2.COLOR_BGR2BGRA)
+
+retval, threshold = cv2.threshold(img, 200, 255, cv2.THRESH_BINARY)
+imagemajustada = np.hstack((img, threshold))
+ 
+plt.imshow(imagemajustada)
+
+
+```
+
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Segmentação/ThreshHoldBinary.PNG)
+
