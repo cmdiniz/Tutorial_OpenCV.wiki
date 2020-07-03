@@ -27,11 +27,25 @@ As principais vantagens do método, em relação a linearização por exemplo, s
 
 A desvantagem da técnica é que normalmente precisa-se conhecer os pontos onde será considerado como as bacias hidrográficas. Se feito um posicionamento aleatório, a segmentação pode se tornar muito fragmentada, o que não é interessante.
 
+Abaixo, um exemplo de como utilizar a *Transformação de Distância* junto com o algoritmo Watershed para segmentar objetos que se tocam mutuamente.
+
+```python3
+INSERIR IMAGEM 1 
+```
+
+
+
+
 A detecção de bordas de uma imagem utilizando o algoritmo de Watershed junto com o OpenCV é feita da seguinte forma:
 
 ```python3
 Inserir algoritmo do Watershed 
 ```
+
+
+
+
+
 
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Segmenta%C3%A7%C3%A3o/watershed.gif)
 
