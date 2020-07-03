@@ -100,16 +100,18 @@ Veja o resultado mostrado no mapa de cores do *JET*. A região azul escura mostr
 INSERIR IMAGEM 5 (Azul) 
 ```
 
+Agora nosso marcador está pronto. É hora da etapa final, aplique o Watershed. A imagem do marcador será modificada. A região do limite será marcada com -1, código abaixo.
 
+```python3
+markers = cv.watershed(img,markers)
+img[markers == -1] = [255,0,0]
+```
 
+Veja o resultado abaixo. Para algumas moedas, a região em que se tocam é segmentada corretamente e, para algumas, não.
 
-
-
-
-
-
-
-
+```python3
+INSERIR IMAGEM 6 (duas imagens) 
+```
 
 
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Segmenta%C3%A7%C3%A3o/watershed.gif)
