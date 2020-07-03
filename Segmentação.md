@@ -111,9 +111,7 @@ img[markers == -1] = [255,0,0]
 
 Veja o resultado abaixo. Para algumas moedas, a região em que se tocam é segmentada corretamente e, para algumas, não.
 
-<p align="center">
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Segmenta%C3%A7%C3%A3o/watershed6.jpg)
-</p>
+![center](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Segmenta%C3%A7%C3%A3o/watershed6.jpg)
 
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Segmenta%C3%A7%C3%A3o/watershed.gif)
 
