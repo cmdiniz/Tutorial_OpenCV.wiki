@@ -38,10 +38,29 @@ Primeiro, encontramos uma estimativa aproximada das moedas. Para isso, podemos u
 import numpy as np
 import cv2 as cv
 from matplotlib import pyplot as plt
-img = cv.imread('coins.png')
+img = cv.imread('moedas.png')
 gray = cv.cvtColor(img,cv.COLOR_BGR2GRAY)
 ret, thresh = cv.threshold(gray,0,255,cv.THRESH_BINARY_INV+cv.THRESH_OTSU)
 ```
+O Resultado é observado na imagem abaixo:
+
+```python3
+INSERIR IMAGEM 2 (RESULTADO) 
+```
+
+Agora é preciso remover pequenos ruídos brancos na imagem. Para isso, podemos usar a *abertura morfológica*. Para remover pequenos orifícios no objeto, podemos usar o *fechamento morfológico*. Portanto, agora sabemos com certeza que a região próxima ao centro dos objetos está em primeiro plano e a região muito distante do objeto está em segundo plano. Somente a região que não temos certeza é a região limite das moedas.
+
+Então, precisamos extrair a área que temos certeza de que são moedas. A erosão remove os pixels do limite. Portanto, o que resta, podemos ter certeza de que é moeda. Isso funcionaria se os objetos não estivessem se tocando. Mas, como eles estão se tocando, outra boa opção seria encontrar a transformação de distância e aplicar um limite adequado. Em seguida, precisamos encontrar a área na qual temos certeza de que não são moedas. Para isso, dilatamos o resultado. A dilatação aumenta o limite do objeto para o fundo. Dessa forma, podemos garantir que qualquer região do plano de fundo seja realmente um plano de fundo, já que a região limite é removida. Veja a imagem abaixo.
+
+```python3
+INSERIR IMAGEM 3 (RESULTADO, duas imagens) 
+```
+
+
+
+
+
+
 
 
 
