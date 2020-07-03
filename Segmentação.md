@@ -77,21 +77,35 @@ unknown = cv.subtract(sure_bg,sure_fg)
 
 Veja o resultado. Na imagem limiar, obtemos algumas regiões de moedas que temos certeza de que são moedas e que agora são destacadas. (Em alguns casos, você pode estar interessado apenas na segmentação de primeiro plano, não na separação de objetos que se tocam mutuamente. Nesse caso, você não precisa usar a *transformação de distância*, apenas a erosão é suficiente. A erosão é apenas outro método para extrair uma área segura do primeiro plano.)
 
-
 ```python3
 INSERIR IMAGEM 4 (RESULTADO, duas imagens) 
 ```
+Após saber com certeza quais são as regiões das moedas, quais são os antecedentes e tudo, criamos o marcador (uma matriz do mesmo tamanho da imagem original, mas com o tipo de dados int32) e rotulamos as regiões dentro dela. As regiões que sabemos com certeza (em primeiro plano ou em segundo plano) são rotuladas com números inteiros positivos, mas com números diferentes e a área que não sabemos com certeza é deixada como zero. Para isso, usamos *cv.connectedComponents()*. Ele rotula o fundo da imagem com 0 e outros objetos são rotulados com números inteiros a partir de 1.
 
-
-
-
-
-
-A detecção de bordas de uma imagem utilizando o algoritmo de Watershed junto com o OpenCV é feita da seguinte forma:
+Mas sabemos que se o fundo estiver marcado com 0, Watershed considerará como área desconhecida. Então, queremos marcá-lo com um número inteiro diferente. Então, marcaremos a região desconhecida, com 0, código abaixo.
 
 ```python3
-Inserir algoritmo do Watershed 
+# Rotulando o marcador
+ret, markers = cv.connectedComponents(sure_fg)
+
+# Adicione 1 a todos os marcadores para garantir que o plano de fundo não seja 0, mas 1
+markers = markers+1
+
+# Agora, marque a região desconhecida com zero
+markers[unknown==255] = 0 
 ```
+Veja o resultado mostrado no mapa de cores do *JET*. A região azul escura mostra a região desconhecida. Moedas seguras são coloridas com valores diferentes. A área restante com certeza de fundo é exibida em azul mais claro em comparação com a região desconhecida.
+
+```python3
+INSERIR IMAGEM 5 (Azul) 
+```
+
+
+
+
+
+
+
 
 
 
