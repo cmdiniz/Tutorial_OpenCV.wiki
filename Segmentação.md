@@ -62,11 +62,14 @@ As demais regiões são aquelas que não temos ideia, seja de moedas ou de fundo
 # Remoção de ruído
 kernel = np.ones((3,3),np.uint8)
 opening = cv.morphologyEx(thresh,cv.MORPH_OPEN,kernel, iterations = 2)
+
 # Área de fundo certo (sure background area)
 sure_bg = cv.dilate(opening,kernel,iterations=3)
+
 # Encontrar uma área segura em primeiro plano (Finding sure foreground area)
 dist_transform = cv.distanceTransform(opening,cv.DIST_L2,5)
 ret, sure_fg = cv.threshold(dist_transform,0.7*dist_transform.max(),255,0)
+
 # Localizando regiões desconhecidas (Finding unknown region)
 sure_fg = np.uint8(sure_fg)
 unknown = cv.subtract(sure_bg,sure_fg) 
