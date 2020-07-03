@@ -75,6 +75,12 @@ sure_fg = np.uint8(sure_fg)
 unknown = cv.subtract(sure_bg,sure_fg) 
 ```
 
+Veja o resultado. Na imagem limiar, obtemos algumas regiões de moedas que temos certeza de que são moedas e que agora são destacadas. (Em alguns casos, você pode estar interessado apenas na segmentação de primeiro plano, não na separação de objetos que se tocam mutuamente. Nesse caso, você não precisa usar a *transformação de distância*, apenas a erosão é suficiente. A erosão é apenas outro método para extrair uma área segura do primeiro plano.)
+
+
+```python3
+INSERIR IMAGEM 4 (RESULTADO, duas imagens) 
+```
 
 
 
