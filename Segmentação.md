@@ -29,7 +29,9 @@ A desvantagem da técnica é que normalmente precisa-se conhecer os pontos onde 
 
 Um exemplo de como utilizar a *Transformação de Distância* junto com o algoritmo Watershed para segmentar objetos que se tocam mutuamente, é visto na imagem das moedas abaixo, que estão se "tocando". Mesmo se você limiar, ela estará se tocando.
 
+<p align="center">
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Segmenta%C3%A7%C3%A3o/watershed1.jpg)
+</p>
 
 Primeiro, encontramos uma estimativa aproximada das moedas. Para isso, podemos usar a *binarização do Otsu's*, código abaixo.
 
@@ -43,13 +45,17 @@ ret, thresh = cv.threshold(gray,0,255,cv.THRESH_BINARY_INV+cv.THRESH_OTSU)
 ```
 O Resultado é observado na imagem abaixo:
 
+<p align="center">
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Segmenta%C3%A7%C3%A3o/watershed2.jpg)
+</p>
 
 Agora é preciso remover pequenos ruídos brancos na imagem. Para isso, podemos usar a *abertura morfológica*. Para remover pequenos orifícios no objeto, podemos usar o *fechamento morfológico*. Portanto, agora sabemos com certeza que a região próxima ao centro dos objetos está em primeiro plano e a região muito distante do objeto está em segundo plano. Somente a região que não temos certeza é a região limite das moedas.
 
 Então, precisamos extrair a área que temos certeza de que são moedas. A erosão remove os pixels do limite. Portanto, o que resta, podemos ter certeza de que é moeda. Isso funcionaria se os objetos não estivessem se tocando. Mas, como eles estão se tocando, outra boa opção seria encontrar a transformação de distância e aplicar um limite adequado. Em seguida, precisamos encontrar a área na qual temos certeza de que não são moedas. Para isso, dilatamos o resultado. A dilatação aumenta o limite do objeto para o fundo. Dessa forma, podemos garantir que qualquer região do plano de fundo seja realmente um plano de fundo, já que a região limite é removida. Veja a imagem abaixo.
 
+<p align="center">
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Segmenta%C3%A7%C3%A3o/watershed3.jpg)
+</p>
 
 As demais regiões são aquelas que não temos ideia, seja de moedas ou de fundo. O algoritmo Watershed deve encontrá-lo. Essas áreas são normalmente em torno dos limites das moedas onde o primeiro plano e o fundo se encontram (ou até duas moedas diferentes se encontram). Isso pode ser chamado de borda e pode ser obtido subtraindo a área *sure_fg* da área *sure_bg*, código abaixo.
 
@@ -72,7 +78,9 @@ unknown = cv.subtract(sure_bg,sure_fg)
 
 Veja o resultado. Na imagem limiar, obtemos algumas regiões de moedas que temos certeza de que são moedas e que agora são destacadas. (Em alguns casos, você pode estar interessado apenas na segmentação de primeiro plano, não na separação de objetos que se tocam mutuamente. Nesse caso, você não precisa usar a *transformação de distância*, apenas a erosão é suficiente. A erosão é apenas outro método para extrair uma área segura do primeiro plano.)
 
+<p align="center">
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Segmenta%C3%A7%C3%A3o/watershed4.jpg)
+</p>
 
 Após saber com certeza quais são as regiões das moedas, quais são os antecedentes e tudo, criamos o marcador (uma matriz do mesmo tamanho da imagem original, mas com o tipo de dados int32) e rotulamos as regiões dentro dela. As regiões que sabemos com certeza (em primeiro plano ou em segundo plano) são rotuladas com números inteiros positivos, mas com números diferentes e a área que não sabemos com certeza é deixada como zero. Para isso, usamos *cv.connectedComponents()*. Ele rotula o fundo da imagem com 0 e outros objetos são rotulados com números inteiros a partir de 1.
 
@@ -90,7 +98,9 @@ markers[unknown==255] = 0
 ```
 Veja o resultado mostrado no mapa de cores do *JET*. A região azul escura mostra a região desconhecida. Moedas seguras são coloridas com valores diferentes. A área restante com certeza de fundo é exibida em azul mais claro em comparação com a região desconhecida.
 
+<p align="center">
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Segmenta%C3%A7%C3%A3o/watershed5.jpg)
+</p>
 
 Agora nosso marcador está pronto. É hora da etapa final, aplique o Watershed. A imagem do marcador será modificada. A região do limite será marcada com -1, código abaixo.
 
@@ -101,8 +111,9 @@ img[markers == -1] = [255,0,0]
 
 Veja o resultado abaixo. Para algumas moedas, a região em que se tocam é segmentada corretamente e, para algumas, não.
 
+<p align="center">
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Segmenta%C3%A7%C3%A3o/watershed6.jpg)
-
+</p>
 
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Segmenta%C3%A7%C3%A3o/watershed.gif)
 
