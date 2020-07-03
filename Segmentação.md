@@ -106,9 +106,6 @@ Veja o resultado abaixo. Para algumas moedas, a região em que se tocam é segme
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Segmenta%C3%A7%C3%A3o/watershed.gif)
 
 ***
-[Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-morfol%C3%B3gicas)
-
-
 
 ## Thresholding (Limiar)
 
@@ -145,3 +142,4 @@ plt.imshow(imagemajustada)
 
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Segmentação/ThreshHoldBinary.PNG)
 
+[Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-morfol%C3%B3gicas)
