@@ -27,10 +27,20 @@ As principais vantagens do método, em relação a linearização por exemplo, s
 
 A desvantagem da técnica é que normalmente precisa-se conhecer os pontos onde será considerado como as bacias hidrográficas. Se feito um posicionamento aleatório, a segmentação pode se tornar muito fragmentada, o que não é interessante.
 
-Abaixo, um exemplo de como utilizar a *Transformação de Distância* junto com o algoritmo Watershed para segmentar objetos que se tocam mutuamente.
+Um exemplo de como utilizar a *Transformação de Distância* junto com o algoritmo Watershed para segmentar objetos que se tocam mutuamente, é visto na imagem das moedas abaixo, que estão se "tocando". Mesmo se você limiar, ela estará se tocando.
 
 ```python3
 INSERIR IMAGEM 1 
+```
+Primeiro, encontramos uma estimativa aproximada das moedas. Para isso, podemos usar a *binarização do Otsu's*, código abaixo.
+
+```python3
+import numpy as np
+import cv2 as cv
+from matplotlib import pyplot as plt
+img = cv.imread('coins.png')
+gray = cv.cvtColor(img,cv.COLOR_BGR2GRAY)
+ret, thresh = cv.threshold(gray,0,255,cv.THRESH_BINARY_INV+cv.THRESH_OTSU)
 ```
 
 
