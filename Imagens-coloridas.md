@@ -94,12 +94,8 @@ As imagens coloridas são representadas primordialmente por espaço de cores. Es
 
 O espaço RGB basicamente descreve as cores como uma tupla de três componentes. Cada componente pode assumir um valor entre 0 e 255. Para as coordenadas (0, 0, 0), temos a representação de preto, enquanto para (255, 255, 255) representa-se o branco. Com base nessas lógica, para representar apenas uma cor, o valor de uma das coordenadas deve ser máximo, enquanto o restante deve ser nulo. Por exemplo, para retratar apenas azul na tela, precisaríamos das cordenadas (0,0,255), ou seja, R (Red) = 0, G (Green) = 0 e B (Blue) = 255.
 
-Para uma representação mais diversa, esses valores podem interagir com base nas coordenadas, criando outras cores. Abaixo podemos observar algumas combinações.
   
- ** Cor	          Coordenadas RGB **
-  Vermelho	    255, 0, 0
-  Laranja	    255, 128, 0
-  Rosa	            255, 153, 255
+
 
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia) | 
