@@ -88,6 +88,12 @@ Salva a Imagem
 
 ![](https://i.imgur.com/IT3GmmA.png)
 
+## Identificação de Cores:
+
+As imagens coloridas são representadas primordialmente por espaço de cores. Esses padrões basicamente descrevem o intervalo de cores através de coordenadas numéricas. Dois dos principais espaços de cores que podemos citar, são: RGB (vermelho, verde, azul) e HSV (matiz, saturação, valor).
+
+O espaço RGB basicamente descreve as cores como uma tupla de três componentes. Cada componente pode assumir um valor entre 0 e 255. Para as coordenadas (0, 0, 0), temos a representação de preto, enquanto para (255, 255, 255) representa-se o branco. Com base nessas lógica, para representar apenas uma cor, o valor de uma das coordenadas deve ser máximo, enquanto o restante deve ser nulo. Por exemplo, para retratar apenas azul na tela, precisaríamos das cordenadas (0,0,255), ou seja, R (Red) = 0, G (Green) = 0 e B (Blue) = 255.
+
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia) | 
 [Próxima](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-morfol%C3%B3gicas)
