@@ -96,7 +96,7 @@ O espaço RGB basicamente descreve as cores como uma tupla de três componentes.
 
 No caso do espaço HSV, a componente de Matiz (Hue), define qual será a cor dentro de um amplo espectro, podendo atingir valores de 0 a 360 ou variando de 0 a 100% dependendo da aplicação. Para a Saturação (saturation), temos um mecanismo de controle da adição de tom de cinza na imagem, ou seja, quanto menor esse valor, maior será a mistura de cinza na cor. Essa propriedade varia em uma escala de 0 a 100%. Por fim, temos o controle de brilho (brightness). Esse que, como sugere o nome, define o brilho da cor escolhida, em uma escala que também varia de 0 a 100%.
 
-### Identificação de cores em HSV
+### Limiarização de cores em HSV
 
 Abaixo seguem o código utilizado, bem como a imagem original e a máscara resultante do procedimento.
 
