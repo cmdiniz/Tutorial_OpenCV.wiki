@@ -94,6 +94,7 @@ As imagens coloridas são representadas primordialmente por espaço de cores. Es
 
 O espaço RGB basicamente descreve as cores como uma tupla de três componentes. Cada componente pode assumir um valor entre 0 e 255. Para as coordenadas (0, 0, 0), temos a representação de preto, enquanto para (255, 255, 255) representa-se o branco. Com base nessas lógica, para representar apenas uma cor, o valor de uma das coordenadas deve ser máximo, enquanto o restante deve ser nulo. Por exemplo, para retratar apenas azul na tela, precisaríamos das cordenadas (0,0,255), ou seja, R (Red) = 0, G (Green) = 0 e B (Blue) = 255.
 
+No caso do espaço HSV, a componente de Matiz (Hue), define qual será a cor dentro de um amplo espectro, podendo atingir valores de 0 a 360 ou variando de 0 a 100% dependendo da aplicação. Para a Saturação (saturation), temos um mecanismo de controle da adição de tom de cinza na imagem, ou seja, quanto menor esse valor, maior será a mistura de cinza na cor. Essa propriedade varia em uma escala de 0 a 100%. Por fim, temos o controle de brilho (brightness). Esse que, como sugere o nome, define o brilho da cor escolhida, em uma escala que também varia de 0 a 100%.
   
 
 
