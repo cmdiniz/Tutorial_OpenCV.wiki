@@ -67,7 +67,7 @@ Resultado
 <img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/img.png" alt="Imagem original" width="300">
 <img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Filtragem%20espacial/img_median.png" alt="Imagem resultante" width="300">
 
-## Filtragem Gaussiana (blur) 
+## Filtragem Gaussiana (GaussianBlur) 
 
 Assim como o filtro de média, o gaussiano também é um filtro linear. Este apresenta bons resultados no tratamento de imagens com ruído gaussiano. Sua aplicação com a biblioteca OpenCV pode ser realizada pelo método "GaussianBlur".
 
