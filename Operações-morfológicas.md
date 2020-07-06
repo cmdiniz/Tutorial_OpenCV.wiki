@@ -22,33 +22,33 @@ Na figura seguinte, são ilustrados três desses padrões, ou seja, matrizes de 
 
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/operacoes_morfologicas/padroes_elemento_estruturante.jpg)
 
-
 O OpenCV possui	esses três elementos estruturantes predefinidos, prontos para serem usados. O código abaixo mostra como é possível obter a matriz de cada um:
 
+#### Exemplo
 ```python
-#	Retangular
->>>	cv2.getStructuringElement(cv2.MORPH_RECT,(5,5))
-array([ [1,	1,	1,	1,	1],
-	[1,	1,	1,	1,	1],
-	[1,	1,	1,	1,	1],
-	[1,	1,	1,	1,	1],
-	[1,	1,	1,	1,	1]],	dtype=uint8)
+# Retangular
+>>> cv2.getStructuringElement(cv2.MORPH_RECT,(5,5))
+array([ [1, 1, 1, 1, 1],
+	[1, 1, 1, 1, 1],
+	[1, 1, 1, 1, 1],
+	[1, 1, 1, 1, 1],
+	[1, 1, 1, 1, 1]], dtype=uint8)
 
-#	Elíptico
->>>	cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(5,5))
-array([ [0,	0,	1,	0,	0],
-	[1,	1,	1,	1,	1],
-	[1,	1,	1,	1,	1],
-	[1,	1,	1,	1,	1],
-	[0,	0,	1,	0,	0]],	dtype=uint8)
+# Elíptico
+>>> cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(5,5))
+array([ [0, 0, 1, 0, 0],
+	[1, 1, 1, 1, 1],
+	[1, 1, 1, 1, 1],
+	[1, 1, 1, 1, 1],
+	[0, 0, 1, 0, 0]], dtype=uint8)
 
-#	Cruz
->>>	cv2.getStructuringElement(cv2.MORPH_CROSS,(5,5))
-array([ [0,	0,	1,	0,	0],
-	[0,	0,	1,	0,	0],
-	[1,	1,	1,	1,	1],
-	[0,	0,	1,	0,	0],
-	[0,	0,	1,	0,	0]],	dtype=uint8)
+# Cruz
+>>> cv2.getStructuringElement(cv2.MORPH_CROSS,(5,5))
+array([ [0, 0, 1, 0, 0],
+	[0, 0, 1, 0, 0],
+	[1, 1, 1, 1, 1],
+	[0, 0, 1, 0, 0],
+	[0, 0, 1, 0, 0]], dtype=uint8)
 
 ```
 
@@ -58,18 +58,18 @@ Em alguns casos especiais, quando nenhum dos elementos estruturante predefinidos
 
 A seguir é exemplificado um código desse procedimento.
 
+#### Exemplo
 ```python
 
-import	cv2
-import	numpy	as	np
+import cv2
+import numpy as np
 
-elementoEstruturante	=	np.matrix([
-		[0,	0,	1,	0,	0],
-		[0,	1,	1,	1,	0],
-		[1,	1,	1,	1,	1],
-		[0,	1,	1,	1,	0],
-		[0,	0,	1,	0,	0]
-],	np.uint8)
+elementoEstruturante = np.matrix([
+		[0, 0, 1, 0, 0],
+		[0, 1, 1, 1, 0],
+		[1, 1, 1, 1, 1],
+		[0, 1, 1, 1, 0],
+		[0, 0, 1, 0, 0]], np.uint8)
 
 ```
 
@@ -91,6 +91,7 @@ A função erode, da biblioteca OpenCV, serve para aplicar a operação de eros�
 
 Abaixo consta um exemplo com elemento estruturante elíptico definido em uma matriz quadrada de 5 linhas e 5 colunas. O tamanho dessa matriz e o número de iterações são definidos por tentativa e erro até que o resultado esperado seja obtido. Uma sugestão é realizar o primeiro teste com apenas uma iteração e uma matriz de ordem 3 e, caso o resultado não seja satisfatório, aumentar esse valor de forma gradual.
 
+#### Exemplo
 ```python
 import cv2
 import numpy as np
@@ -132,9 +133,17 @@ Os métodos da função erode podem ser montados das seguintes formas:
 **borderValue** - _valor da borda no caso de uma borda constante_
 
 
-### Dilatation()
+#### Operação de Dilatação
 
-É exatamente o oposto da erosão. Aqui, um elemento de pixel é '1' se pelo menos um pixel sob o kernel for '1'. Portanto, aumenta a região branca na imagem ou o tamanho do objeto em primeiro plano. Normalmente, em casos como remoção de ruído, a erosão é seguida por dilatação. Porque a erosão remove ruídos brancos, mas também reduz o nosso objeto. Então nós dilatamos. Como o ruído acaba, eles não voltam, mas nossa área de objetos aumenta. Também é útil para unir partes quebradas de um objeto.
+A operação de dilatação exatamente o oposto da erosão. Nesse procedimento, a área do objeto de interesse será dilatada, ou  seja, o objeto do primeiro plano ficará maior do que era inicialmente. A figura a seguir ilustra esta operação.
+
+A primeira imagem, da esquerda para a direita, apresenta uma imagem binária, a segunda, a representação de um elemento estruturante em forma de cruz, e a terceira, o resultado do procedimento de dilatação da primeira imagem com o elemento estruturante apresentado na segunda imagem.
+
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/operacoes_morfologicas/operacao_dilatacao.jpg)
+
+O algoritmo da operação de dilatação, assim como o de erosão, consistem em sobrepor cada pixel da imagem de entrada com o centro do elemento estruturante. Se todos os pontos do elemento estruturante coincidirem com os pontos do objeto de interesse, então, esse ponto torna-se parte do objeto na imagem de saída. Diferente da operação de erosão, nesta, a imagem de saída é inicializada como uma cópia da imagem de entrada.
+
+A função dilate, da biblioteca OpenCV, possibilita a execução dessa operação. Ela requer os mesmos parâmetros apresentados na função erode.
 
 #### Exemplo
 ```python
