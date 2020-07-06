@@ -46,7 +46,7 @@ O código de implementação, como pode-se ver, também é apresentado na mesma 
 #### Novo Exemplo ####
 Serão utilizadas duas imagens, uma em preto e branco e outra colorida. Seguem abaixo as imagens danificadas e suas respectivas máscaras:
 
-![rosto_avariado](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/rosto_avariado.png)
+![rosto_avariado](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/rosto_avariado.png) ![mascara](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/rosto_mascara.png)
 
 
 ### Artigos citados ###
