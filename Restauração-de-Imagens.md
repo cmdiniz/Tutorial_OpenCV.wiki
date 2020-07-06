@@ -18,5 +18,8 @@ Será abordado um método de restauração de imagens denominado __inpainting__.
 O OpenCV fornece 2 algoritmos projetados para este fim e ambos podem ser acessados pela mesma função ****cv.inpaint()****.
 
 #### 1. Algoritmo cv.INPAINT_TELEA ####
+O primeiro algoritmo é baseado no artigo ** "Uma técnica de pintura de imagens baseada no método de marcha rápida" ** de Alexandru Telea em 2004.
+
+Considere uma região na imagem a ser pintada. O algoritmo começa a partir do limite desta região e entra no interior da região, preenchendo gradualmente tudo primeiro. É necessário pintar uma pequena vizinhança ao redor do pixel na vizinhança. Esse pixel é substituído pela soma ponderada normalizada de todos os pixels conhecidos na vizinhança. A seleção dos pesos é uma questão importante. É dada maior ponderação aos pixels próximos ao ponto, próximos ao normal do limite e aos que estão nos contornos do limite. Depois que um pixel é pintado, ele passa para o próximo pixel mais próximo usando o Método de marcha rápida. O FMM garante que os pixels próximos aos pixels conhecidos sejam pintados primeiro, para que funcione como uma operação heurística manual. Esse algoritmo é ativado usando o sinalizador cv.INPAINT_TELEA .
 
 #### 2. Algoritmo cv.INPAINT_NS ####
