@@ -121,6 +121,7 @@ cv2.waitKey(0)
 cv2.destroyAllWindows()
 
 ```
+<img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Imagem%20colorida/FigP0606(color_bars).tif" alt="Imagem original" width="300">
 
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia) | 
