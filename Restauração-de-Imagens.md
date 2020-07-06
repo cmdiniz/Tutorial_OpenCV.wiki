@@ -16,3 +16,7 @@ Será abordado um método de restauração de imagens denominado __inpainting__.
 
 ### Algoritmos Utilizados ###
 O OpenCV fornece 2 algoritmos projetados para este fim e ambos podem ser acessados pela mesma função ****cv.inpaint()****.
+
+#### Algoritmo cv.INPAINT_TELEA ####
+
+#### Algoritmo cv.INPAINT_NS ####
