@@ -96,7 +96,26 @@ O espaço RGB basicamente descreve as cores como uma tupla de três componentes.
 
 No caso do espaço HSV, a componente de Matiz (Hue), define qual será a cor dentro de um amplo espectro, podendo atingir valores de 0 a 360 ou variando de 0 a 100% dependendo da aplicação. Para a Saturação (saturation), temos um mecanismo de controle da adição de tom de cinza na imagem, ou seja, quanto menor esse valor, maior será a mistura de cinza na cor. Essa propriedade varia em uma escala de 0 a 100%. Por fim, temos o controle de brilho (brightness). Esse que, como sugere o nome, define o brilho da cor escolhida, em uma escala que também varia de 0 a 100%.
   
+```python3
+import cv2
+import matplotlib.pyplot as plt 
+import numpy as np
 
+img = cv2.imread('FigP0606(color_bars).tif')
+hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
+#display_img(hsv)
+
+lower_range = np.array([110,50,50])
+upper_range = np.array([130,255,255])
+
+mask = cv2.inRange(hsv, lower_range, upper_range)
+
+cv2.imshow('image', img)
+cv2.imshow('mask', mask)
+
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+```
 
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia) | 
