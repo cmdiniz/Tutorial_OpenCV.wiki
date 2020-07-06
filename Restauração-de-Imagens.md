@@ -44,7 +44,8 @@ O código de implementação, como pode-se ver, também é apresentado na mesma 
 ![Exemplo de aplicação](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/exemplo_opencv.png)
 
 #### Novo Exemplo ####
-FAZER FAZER FAZER FAZER FAZER FAZER FAZER FAZER FAZER FAZER FAZER FAZER
+Serão utilizadas duas imagens, uma em preto e branco e outra colorida. Seguem abaixo as imagens danificadas e suas respectivas máscaras:
+
 
 ### Artigos citados ###
 1. Bertalmio, Marcelo, Andrea L. Bertozzi e Guillermo Sapiro. ****"Navier-stokes, dinâmica de fluidos e pintura de imagem e vídeo"****. In Computer Vision and Pattern Recognition, 2001. CVPR 2001. Anais da Conferência da IEEE Computer Society de 2001, vol. 1, pp. I-355. IEEE, 2001.
