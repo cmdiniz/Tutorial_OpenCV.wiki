@@ -48,7 +48,7 @@ Serão utilizadas duas imagens, uma em preto e branco e outra colorida. Seguem a
 
 ![rosto_avariado](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/rosto_avariado.png) ![mascara](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/rosto_mascara.png)
 
-![bigben_avariado](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/bigben_avariado.png) 
+![bigben_avariado](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/bigben_avariado.png) ![mascara](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/bigben_mascara.png)
 
 
 ### Artigos citados ###
