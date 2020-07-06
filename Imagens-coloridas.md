@@ -99,23 +99,27 @@ No caso do espaço HSV, a componente de Matiz (Hue), define qual será a cor den
 ### Identificação de cores em HSV
 
 ```python3
+#importando bibliotecas#
 import cv2
-import matplotlib.pyplot as plt 
 import numpy as np
 
+#Faz a leitura da imagem
 img = cv2.imread('FigP0606(color_bars).tif')
+#Converte a imagem das coordenadas BGR para HSV
 hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
-
+#Define os limites inferiores e superiores (respectivamente)
+#Para detectar a cor azul
 lower_range = np.array([110,50,50])
 upper_range = np.array([130,255,255])
-
+#Cria a máscara da Imagem
 mask = cv2.inRange(hsv, lower_range, upper_range)
-
+#Exibe a imagem original e a máscara de "detecção"
 cv2.imshow('image', img)
 cv2.imshow('mask', mask)
-
+#Permite visualizar e fechar as imagens 
 cv2.waitKey(0)
 cv2.destroyAllWindows()
+
 ```
 
 ***
