@@ -85,7 +85,40 @@ cv.imshow('resultado', dst)
 cv.waitKey(0)
 cv.destroyAllWindows()
 ```
+A seguir são demonstrados os códigos para realizar a recuperação das duas imagens através do sinalizador ****cv.INPAINT_NS****:
+```python3
+import cv2 as cv
 
+##imagem bigben
+
+img = cv.imread('bigben_avariado.png')
+cv.imshow('bigben_avariado.png', img)
+cv.waitKey(0)
+mask = cv.imread('bigben_mascara.png', 0)
+cv.imshow('mask', mask)
+cv.waitKey(0)
+
+dst = cv.inpaint(img, mask, 3, cv.INPAINT_NS)
+
+cv.imshow('resultado', dst)
+cv.waitKey(0)
+cv.destroyAllWindows()
+
+##imagem rosto
+
+img = cv.imread('rosto_avariado.png')
+cv.imshow('rosto_avariado.png', img)
+cv.waitKey(0)
+mask = cv.imread('rosto_mascara.png', 0)
+cv.imshow('mask', mask)
+cv.waitKey(0)
+
+dst = cv.inpaint(img, mask, 3, cv.INPAINT_NS)
+
+cv.imshow('resultado', dst)
+cv.waitKey(0)
+cv.destroyAllWindows()
+```
 
 ### Artigos citados ###
 1. Bertalmio, Marcelo, Andrea L. Bertozzi e Guillermo Sapiro. ****"Navier-stokes, dinâmica de fluidos e pintura de imagem e vídeo"****. In Computer Vision and Pattern Recognition, 2001. CVPR 2001. Anais da Conferência da IEEE Computer Society de 2001, vol. 1, pp. I-355. IEEE, 2001.
