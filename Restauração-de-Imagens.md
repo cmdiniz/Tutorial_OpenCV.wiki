@@ -34,6 +34,7 @@ Esse algoritmo é baseado na dinâmica de fluidos e utiliza equações diferenci
 Para isso, são utilizados alguns métodos da dinâmica de fluidos. Uma vez obtidas, as cores são preenchidas para reduzir a variação mínima nessa área. Esse algoritmo é ativado usando o sinalizador ****cv.INPAINT_NS**** .
 
 ### Código e Exemplos ###
+Primeiramente, deve-se criar uma máscara do mesmo tamanho da imagem de entrada, em que pixels diferentes de zero correspondem à área a ser pintada. Todo o resto é simples. A imagem está degradada com alguns traços pretos (adicionados manualmente). Os traços correspondentes foram criados com a ferramenta ****Paint****.
 
 ### Artigos citados ###
 1. Bertalmio, Marcelo, Andrea L. Bertozzi e Guillermo Sapiro. ****"Navier-stokes, dinâmica de fluidos e pintura de imagem e vídeo"****. In Computer Vision and Pattern Recognition, 2001. CVPR 2001. Anais da Conferência da IEEE Computer Society de 2001, vol. 1, pp. I-355. IEEE, 2001.
