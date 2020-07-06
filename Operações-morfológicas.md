@@ -52,9 +52,64 @@ array([ [0,	0,	1,	0,	0],
 
 ```
 
-## Erosion() e Dilation()
+Em muitos casos, quando se tem por objetivo o realce de objetos de interesse com formato predominantemente circular, o elemento estruturante elíptico apresenta melhores resultados. De outra forma, caso o objeto de interesse seja retangular, o elemento estruturante retangular será o mais indicado.
 
-Os métodos são montados das seguintes formas:
+Em alguns casos especiais, quando nenhum dos elementos estruturante predefinidos apresentam bons resultados, é possível criar elementos estruturantes personalizados. 
+
+A seguir é exemplificado um código desse procedimento.
+
+```python
+
+import	cv2
+import	numpy	as	np
+
+elementoEstruturante	=	np.matrix([
+		[0,	0,	1,	0,	0],
+		[0,	1,	1,	1,	0],
+		[1,	1,	1,	1,	1],
+		[0,	1,	1,	1,	0],
+		[0,	0,	1,	0,	0]
+],	np.uint8)
+
+```
+
+### Erosão e Dilatação 
+
+As operações de erosão e dilatação podem ser consideradas como duas operações primitivas que são a base para todas as outras existentes. Consequentemente, as demais operações podem ser reduzidas a uma sequência de erosões e dilatações.
+
+#### Operação de Erosão
+
+A operação de erosão pode ser caracterizada pela corrosão das arestas do objeto, resultando em uma imagem reduzida do objeto. A imagem a seguir ilustra esse tipo de operação.
+
+A primeira imagem pode ser considerada como uma imagem binária, na seguinte vemos a representação de um elemento estruturante retangular e, na terceira, o resultado do procedimento de erosão da primeira imagem com o elemento estruturante apresentado na segunda.
+
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/operacoes_morfologicas/operacao_erosao.jpg)
+
+Observe na figura anterior, que a terceira imagem apresenta o objeto de interesse encolhido. O algorítmo da operação de erosão sobrepõe cada pixel da imagem de entrada com o centro do elemento estruturante. Se todos os pontos do elemento estruturante coincidirem com os pontos do objeto de interesse, então, esse ponto torna-se parte do objeto na imagem de saída. É importante ressalter que a imagem de saída é inicializada apenas com o fundo, ou seja, sem nenhum objeto inicialmente apresentado.
+
+A função erode, da biblioteca OpenCV, serve para aplicar a operação de erosão a uma imagem. São necessários três parâmetros: a imagem a ser tratada, o elemento estruturante e o número de iterações desejadas.
+
+Abaixo consta um exemplo com elemento estruturante elíptico definido em uma matriz quadrada de 5 linhas e 5 colunas. O tamanho dessa matriz e o número de iterações são definidos por tentativa e erro até que o resultado esperado seja obtido. Uma sugestão é realizar o primeiro teste com apenas uma iteração e uma matriz de ordem 3 e, caso o resultado não seja satisfatório, aumentar esse valor de forma gradual.
+
+```python
+import cv2
+import numpy as np
+imagemOriginal = cv2.imread("rolamento.bmp",	0)
+elementoEstruturante = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5,5))
+imagemProcessada = cv2.erode(imagemOriginal, elementoEstruturante, iterations = 2)
+cv2.imshow("Original",	imagemOriginal)
+cv2.imshow("Resultado",	imagemProcessada)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+```
+
+A figura à seguir apresenta o resultado da execução do código anterior. Da esquerda para direita: imagem original, imagem após duas iterações da operação de erosão.
+
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/operacoes_morfologicas/circulos_erosao.jpg)
+
+Se observarmos a figura podemos notar que a corrosão, além de reduzir a área do objeto, eliminou completamente o círculo de seu interior. A operação de erosão apresenta bons resultados no tratamento de imagens ruidosas, justamente por corroer também os pixels que podem representar ruídos na imagem.
+
+Os métodos da função erode podem ser montados das seguintes formas:
 
 `dst = cv2.erode(src, kernel[, dst[, anchor[, iterations[, borderType[, borderValue]]]]])`
 
@@ -76,32 +131,6 @@ Os métodos são montados das seguintes formas:
 
 **borderValue** - _valor da borda no caso de uma borda constante_
 
-### Erosion()
-
-A idéia básica da erosão é exatamente como a erosão do solo, corroendo os limites do objeto em primeiro plano (tente sempre manter o primeiro plano em branco). Então o que isso faz? O kernel desliza pela imagem. Um pixel na imagem original (1 ou 0) será considerado 1 apenas se todos os pixels sob o kernel forem 1, caso contrário, ele será corroído (zerado).
-
-Então, o que acontece é que todos os pixels próximos ao limite serão descartados, dependendo do tamanho do kernel. Portanto, a espessura ou o tamanho do objeto em primeiro plano diminui ou simplesmente a região branca diminui na imagem. É útil para remover pequenos ruídos brancos, desconectar dois objetos conectados etc.
-
-#### Exemplo
-```python
-import cv2
-import numpy as np
-
-# lendo a imagem
-img = cv2.imread('image.png', 0) 
-
-# Ocupando uma matriz de tamanho 5 para o kernel
-kernel = np.ones((5,5), np.uint8)
-
-img_erosion = cv2.erode(img, kernel, iterations=1)
-
-cv2.imshow('Input', img)
-cv2.imshow('Erosion', img_erosion)
-
-cv2.waitKey(0)
-```
-#### Resultado
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/3966fc45b5d7cdf9e1c50a8a6f42db63ef1435c7/operacoes_morfologicas/erosion.gif)
 
 ### Dilatation()
 
