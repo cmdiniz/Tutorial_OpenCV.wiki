@@ -10,3 +10,6 @@ A maioria das pessoas deve possuir algumas fotos antigas e degradadas, em suas c
 Você já pensou em restaurar essas imagens? Não se pode, simplesmente, apagá-los em uma ferramenta de pintura, pois apenas substituirá estruturas pretas por estruturas brancas, que não têm utilidade. Nesses casos, é usada uma técnica chamada de pintura de imagem (__inpainting__). A idéia básica é simples: substituir essas marcas ruins pelos pixels vizinhos para que pareçam a vizinhança. Considere a imagem mostrada abaixo (retirada da Wikipedia ):
 
 ![Exemplo de uso do método](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/restauracao_exemplo.png)
+
+### Algoritmos Utilizados ###
+O OpenCV fornece 2 algoritmos projetados para este fim e ambos podem ser acessados pela mesma função ****cv.inpaint()****.
