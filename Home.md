@@ -54,3 +54,5 @@
 9. [Operações morfológicas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-morfológicas)
 
 10. [Segmentação](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Segmentação)
+
+11. [Restauração de Imagens - Método "inpaint"](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Restauração de Imagens - Método "inpainting")
