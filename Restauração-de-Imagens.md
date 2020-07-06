@@ -6,9 +6,9 @@ Será abordado um método de restauração de imagens denominado __inpainting__.
 * conhecer funcionalidades __inpainting__ no OpenCV.
 
 ### Idéia do Método ###
-A maioria das pessoas deve possuir algumas fotos antigas e degradadas, em suas casas, com algumas manchas pretas, alguns traços e outros pequenos defeitos quaisquer.
-Você já pensou em restaurar essas imagens? Não se pode, simplesmente, apagá-los em uma ferramenta de pintura, pois apenas substituirá estruturas pretas por estruturas brancas, que não têm utilidade. Nesses casos, é usada uma técnica chamada de pintura de imagem (__inpainting__). A idéia básica é simples: substituir essas marcas ruins pelos pixels vizinhos para que pareçam a vizinhança.
- Considere as imagens (original e restaurada) mostradas abaixo:
+# A maioria das pessoas deve possuir algumas fotos antigas e degradadas, em suas casas, com algumas manchas pretas, alguns traços e outros pequenos defeitos quaisquer.
+# Você já pensou em restaurar essas imagens? Não se pode, simplesmente, apagá-los em uma ferramenta de pintura, pois apenas substituirá estruturas pretas por estruturas brancas, que não têm utilidade. Nesses casos, é usada uma técnica chamada de pintura de imagem (__inpainting__). A idéia básica é simples: substituir essas marcas ruins pelos pixels vizinhos para que pareçam a vizinhança.
+# Considere as imagens (original e restaurada) mostradas abaixo:
 
 ![Exemplo de uso do método](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/restauracao_exemplo.png)
 
