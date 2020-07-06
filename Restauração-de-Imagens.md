@@ -50,13 +50,40 @@ Serão utilizadas duas imagens, uma em preto e branco e outra colorida. Seguem a
 
 ![bigben_avariado](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/bigben_avariado.png) ![mascara](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/bigben_mascara.png)
 
-A seguir são demonstrados os códigos para realizar a recuperação das duas imagens através do sinalizador TELEA:
+A seguir são demonstrados os códigos para realizar a recuperação das duas imagens através do sinalizador ****cv.INPAINT_TELEA****:
 
 ```python3
-imagem1 = cv2.imread ('outono.png')
-cv2.imshow('Imagem Outono', imagem1)
-cv2.waitKey(0)
-cv2.destroyAllWindows()
+import cv2 as cv
+
+##imagem bigben
+
+img = cv.imread('bigben_avariado.png')
+cv.imshow('bigben_avariado.png', img)
+cv.waitKey(0)
+mask = cv.imread('bigben_mascara.png', 0)
+cv.imshow('mask', mask)
+cv.waitKey(0)
+
+dst = cv.inpaint(img, mask, 3, cv.INPAINT_TELEA)
+
+cv.imshow('resultado', dst)
+cv.waitKey(0)
+cv.destroyAllWindows()
+
+##imagem rosto
+
+img = cv.imread('rosto_avariado.png')
+cv.imshow('rosto_avariado.png', img)
+cv.waitKey(0)
+mask = cv.imread('rosto_mascara.png', 0)
+cv.imshow('mask', mask)
+cv.waitKey(0)
+
+dst = cv.inpaint(img, mask, 3, cv.INPAINT_TELEA)
+
+cv.imshow('resultado', dst)
+cv.waitKey(0)
+cv.destroyAllWindows()
 ```
 
 
