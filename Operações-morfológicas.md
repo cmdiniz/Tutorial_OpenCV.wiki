@@ -310,7 +310,7 @@ A figura a seguir mostra as imagens obtidas com a execução do código acima. A
 
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/operacoes_morfologicas/gradiente_morfologico.jpg)
 
-## Hit-Miss
+## Acertar ou Perder
 
 A transformação Acertar ou Perder é útil para encontrar padrões em imagens binárias. Em particular, encontra os pixels cuja vizinhança corresponde à forma de um primeiro elemento estruturador B1, enquanto não corresponde à forma de um segundo elemento estruturante B2 ao mesmo tempo. Matematicamente, a operação aplicada a uma imagem A pode ser expressa da seguinte maneira:
 
