@@ -50,6 +50,15 @@ Serão utilizadas duas imagens, uma em preto e branco e outra colorida. Seguem a
 
 ![bigben_avariado](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/bigben_avariado.png) ![mascara](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/bigben_mascara.png)
 
+A seguir são demonstrados os códigos para realizar a recuperação das duas imagens através do sinalizador TELEA:
+
+```python3
+imagem1 = cv2.imread ('outono.png')
+cv2.imshow('Imagem Outono', imagem1)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+```
+
 
 ### Artigos citados ###
 1. Bertalmio, Marcelo, Andrea L. Bertozzi e Guillermo Sapiro. ****"Navier-stokes, dinâmica de fluidos e pintura de imagem e vídeo"****. In Computer Vision and Pattern Recognition, 2001. CVPR 2001. Anais da Conferência da IEEE Computer Society de 2001, vol. 1, pp. I-355. IEEE, 2001.
