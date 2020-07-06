@@ -40,3 +40,4 @@ Para isso, são utilizados alguns métodos da dinâmica de fluidos. Uma vez obti
 [Artigo](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/artigo1.pdf)
 
 2. Telea, Alexandru. ****"Uma técnica de pintura de imagem baseada no método de marcha rápida"****. Journal of graphics tools 9.1 (2004): 23-34.
+[Artigo](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/artigo2.pdf)
