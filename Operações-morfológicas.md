@@ -95,11 +95,14 @@ Abaixo consta um exemplo com elemento estruturante elíptico definido em uma mat
 ```python
 import cv2
 import numpy as np
+
 imagemOriginal = cv2.imread("rolamento.bmp",	0)
 elementoEstruturante = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5,5))
 imagemProcessada = cv2.erode(imagemOriginal, elementoEstruturante, iterations = 2)
+
 cv2.imshow("Original",	imagemOriginal)
 cv2.imshow("Resultado",	imagemProcessada)
+
 cv2.waitKey(0)
 cv2.destroyAllWindows()
 ```
@@ -161,11 +164,17 @@ cv2.waitKey(0)
 ```
 
 #### Resultado
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/3966fc45b5d7cdf9e1c50a8a6f42db63ef1435c7/operacoes_morfologicas/dilation.gif)
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/operacoes_morfologicas/letra_dilatacao.jpg)
 
-## Opening() e closing()
+### Abertura e Fechamento
 
-Esses dois métodos possuem a mesma estrutura, que é dada pela seguinte forma: 
+#### Operação de Abertura
+
+A operação de abertura tem como característica a operação de erosão seguida da operação de dilatação. Desta forma, assim como a operação de erosão, esta também é frequentemente usada para tratar ruídos.
+
+A operação de erosão, quando aplicada com este propósito, além de eliminar ruídos, corrói as arestas do objeto de interesse. Pode se aplicar esta operação na sequência, a fim de recuperar essas arestas corroídas. O mesmo resultado obtido na execução dessas duas operações pode ser obtido com a operação de abertura.
+
+A função morphologyEx da biblioteca OpenCV nos permite executar a operação de abertura rapidamente. 
 
 `cv.morphologyEx (src, dst, op, kernel, anchor = new cv.Point(-1, -1), iterations = 1, borderType = cv.BORDER_CONSTANT, borderValue = cv.morphologyDefaultBorderValue())`
 
@@ -187,53 +196,119 @@ Esses dois métodos possuem a mesma estrutura, que é dada pela seguinte forma:
 
 **borderValue** - _valor da borda no caso de uma borda constante_
 
-### Opening
 
-Opening é apenas outro nome que significa a aplicação de erosion() seguido de dilation(). Útil para remover objetos pequenos (presume-se que os objetos sejam brilhantes em um primeiro plano escuro). Aqui usamos a função da seguinte forma:
+### Exemplo
+```python
+import cv2
+import numpy as np
 
-`cv2.morphologyEx(img, cv2.MORPH_OPEN, kernel)`
+imagemOriginal = cv2.imread("rolamento-ruido-externo.bmp", 0)
+elementoEstruturante = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (3,3))
+imagemProcessada = cv2.morphologyEx(imagemOriginal, cv2.MORPH_OPEN, elementoEstruturante)
+
+cv2.imshow("Original",	imagemOriginal)
+cv2.imshow("Resultado",	imagemProcessada)
+
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+```
+
+A figura a seguir apresenta o resultado da execução do código anterior. A imagem à direita ilusta o arquivo original carregado e à esquerda, o resultado após a operação de abertura ser realizada.
+
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/operacoes_morfologicas/operacao_abertura.jpg)
+
+Observe que o ruído foi totalmente eliminado após a execução da operação de abertura.
+
+#### Operação de Fechamento
+
+A operação de fechamento é usada para preencher a imagem corrigindo pontos no objeto de interesse que foram danificados durante o processo de binarização. 
 
 #### Exemplo:
-
 ```python
 import cv2
-import numpy as np
+import numpy as	np
 
-img = cv2.imread('image.png', 0)
-kernel = np.ones((5,5), np.uint8)
-img_opening = cv2.morphologyEx(img, cv2.MORPH_OPEN, kernel)
+imagemOriginal = cv2.imread("rolamento-ruido-interno.bmp", 0)
+elementoEstruturante = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5,5))
+imagemProcessada = cv2.morphologyEx(imagemOriginal, cv2.MORPH_CLOSE, elementoEstruturante)
 
-cv2.imshow('Input', img)
-cv2.imshow('Opening', img_opening)
+cv2.imshow("Original",	imagemOriginal)
+cv2.imshow("Resultado",	imagemProcessada)
 
 cv2.waitKey(0)
+cv2.destroyAllWindows()
+
 ```
+
+A figura seguinte apresenta o resultado dessa execução do código. A imagem à direita mostra o arquivo original carregado e, à esquerda, o resultado após a operação de fechamento ser realizada.
+
 #### Resultado
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/3966fc45b5d7cdf9e1c50a8a6f42db63ef1435c7/operacoes_morfologicas/opening.gif)
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/operacoes_morfologicas/operacao_fechamento.jpg)
 
-### Closing
+Observe na figura que os pontos pretos, presentes no interior do objeto de interesse, foram completamente preenchidos após a execução dessa operação.
 
-O closing é inverso do opening, dilatação seguida pela erosão. É útil para fechar pequenos furos dentro dos objetos em primeiro plano ou pequenos pontos pretos no objeto. Aqui usamos a função da seguinte forma:
+### Abertura e fechamento em tons de cinza
 
-`cv2.morphologyEx(img, cv2.MORPH_CLOSE, kernel)`
+Apesar de ser uma técnica pouco utilizada, as operações morfológicas podem ser aplicadas também à imagens em tons de cinza. O procedimento para realizar esse processamento é o mesmo, entretanto, em vez de carregar uma imagem binária, basta carregar uma em tons de cinza.
 
-#### Exemplo
+Quando aplicada a uma imagem em tons de cinza, a operação de abertura, tende a suprimir pequenas regiões brilhantes. De maneira oposta, a operação de fechamento tenda a suprimir pequenas regiões escuras. 
 
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/operacoes_morfologicas/abertura_tons_cinza.jpg)
+
+A primeira imagem, apresenta o arquivo original carregado. A segunda exibe o resultado da operação de abertura na primeira imagem. Observe que a segunda representa informações sobre a iluminação da primeira.
+
+Subtraindo a segunda imagem da primeira, obtemos a terceira imagem. Esta nova, obtida com a operação de subtração, apesar de mais escura que a original, apresenta os grãos uniformemente iluminados. Para que um resultado ainda melhor seja alcançado, basta submeter a terceira imagem a um procedimento de ajuste de contraste, por exemplo, somá-la com ela mesma.
+
+
+### Exemplo
 ```python
 import cv2
-import numpy as np
+import numpy as	np
 
-img = cv2.imread('image.png', 0)
-kernel = np.ones((5,5), np.uint8)
-img_closing = cv2.morphologyEx(img, cv2.MORPH_CLOSE, kernel)
+imagemOriginal = cv2.imread("arroz.bmp", 0)
 
-cv2.imshow('Input', img)
-cv2.imshow('Opening', img_closing)
+elementoEstruturante = cv2.getStructuringElement(cv2.MORPH_CROSS, (100,	100))
+imagemProcessada = cv2.morphologyEx(imagemOriginal, cv2.MORPH_OPEN, elementoEstruturante)
+imagemSubtraida	= cv2.subtract(imagemOriginal,	imagemProcessada)
+
+#Ajuste de contraste
+imagemTratada =	cv2.add(imagemSubtraida, imagemSubtraida)
+cv2.imshow("Original", imagemOriginal)
+cv2.imshow("Resultado",	imagemProcessada)
+cv2.imshow("Subtraida",	imagemSubtraida)
+cv2.imshow("Tratada", imagemTratada)
 
 cv2.waitKey(0)
+cv2.destroyAllWindows()
 ```
-#### Resultado
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/3966fc45b5d7cdf9e1c50a8a6f42db63ef1435c7/operacoes_morfologicas/closing.gif)
+
+A imagem à seguir apresenta o resultado da execução desse código. A imagem da esquerda apresenta o arquivo original carregado, na segunda, à direita, temos o resultado final do tratamento para corrigir a variação de iluminação.
+
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/operacoes_morfologicas/abertura_tons_cinza_2.jpg)
+
+### Gradiente Morfológico
+
+A operação de gradiente morfológico pode ser considerada como a diferença entre a operação de dilatação e erosão de uma imagem. O resultado da operação de gradiente morfológico é uma imagem que representa a borda do objeto de interesse. 
+
+### Exemplo
+```python
+import cv2
+import numpy as	np
+
+imagemOriginal = cv2.imread("rolamento.bmp", 0)
+elementoEstruturante = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (3,3))
+imagemProcessada = cv2.morphologyEx(imagemOriginal, cv2.MORPH_GRADIENT, elementoEstruturante)
+
+cv2.imshow("Original",	imagemOriginal)
+cv2.imshow("Resultado",	imagemProcessada)
+
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+```
+
+A figura a seguir mostra as imagens obtidas com a execução do código acima. A imagem da direita ilusta o arquivo original carregado e a da esquerda o resultado após a operação de gradiente morfológico ser realizada.
+
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/operacoes_morfologicas/gradiente_morfologico.jpg)
 
 ## Hit-Miss
 
