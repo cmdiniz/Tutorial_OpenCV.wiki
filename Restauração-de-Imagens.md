@@ -27,3 +27,6 @@ A seleção dos pesos é uma questão importante. É dada maior ponderação aos
 Este método garante que os pixels próximos aos pixels conhecidos sejam pintados primeiro, para que funcione como uma operação heurística manual. Esse algoritmo é ativado usando o sinalizador ****cv.INPAINT_TELEA**** .
 
 #### 2. Algoritmo cv.INPAINT_NS ####
+O segundo algoritmo é baseado no artigo ****"Navier-Stokes, Dinâmica de Fluidos e Pintura de Imagem e Vídeo"**** de Bertalmio, Marcelo, Andrea L. Bertozzi e Guillermo Sapiro, publicado em 2001. 
+
+Esse algoritmo é baseado na dinâmica de fluidos e utiliza equações diferenciais parciais. O princípio básico é heurisítico. Primeiro, ele percorre as arestas das regiões conhecidas para as regiões desconhecidas (porque as arestas devem ser contínuas). Ele continua isofoto (linhas unindo pontos com a mesma intensidade, assim como contornos une pontos com a mesma elevação), combinando vetores de gradiente no limite da região de pintura. Para isso, são utilizados alguns métodos da dinâmica de fluidos. Uma vez obtidas, a cor é preenchida para reduzir a variação mínima nessa área. Esse algoritmo é ativado usando o sinalizador cv.INPAINT_NS .
