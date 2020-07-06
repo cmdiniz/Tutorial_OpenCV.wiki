@@ -36,3 +36,6 @@ Para isso, são utilizados alguns métodos da dinâmica de fluidos. Uma vez obti
 ### Código e Exemplos ###
 
 ### Artigos citados ###
+1. Bertalmio, Marcelo, Andrea L. Bertozzi e Guillermo Sapiro. "Navier-stokes, dinâmica de fluidos e pintura de imagem e vídeo". In Computer Vision and Pattern Recognition, 2001. CVPR 2001. Anais da Conferência da IEEE Computer Society de 2001, vol. 1, pp. I-355. IEEE, 2001.
+
+2. Telea, Alexandru. "Uma técnica de pintura de imagem baseada no método de marcha rápida". Journal of graphics tools 9.1 (2004): 23-34.
