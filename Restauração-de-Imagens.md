@@ -24,6 +24,6 @@ Considere uma região na imagem a ser pintada. O algoritmo começa a partir do l
 
 A seleção dos pesos é uma questão importante. É dada maior ponderação aos pixels próximos ao ponto, próximos ao normal do limite e aos que estão nos contornos do limite. Depois que um pixel é pintado, ele passa para o próximo pixel mais próximo usando o "Método de Marcha Rápida", também conhecido como __Fast March Method - FMM__ . 
 
-Este método garante que os pixels próximos aos pixels conhecidos sejam pintados primeiro, para que funcione como uma operação heurística manual. Esse algoritmo é ativado usando o sinalizador cv.INPAINT_TELEA .
+Este método garante que os pixels próximos aos pixels conhecidos sejam pintados primeiro, para que funcione como uma operação heurística manual. Esse algoritmo é ativado usando o sinalizador ****cv.INPAINT_TELEA**** .
 
 #### 2. Algoritmo cv.INPAINT_NS ####
