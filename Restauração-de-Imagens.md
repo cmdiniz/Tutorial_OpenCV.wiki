@@ -32,3 +32,7 @@ O segundo algoritmo é baseado no artigo ****"Navier-Stokes, Dinâmica de Fluido
 Esse algoritmo é baseado na dinâmica de fluidos e utiliza equações diferenciais parciais. O princípio básico é heurisítico. Primeiro, ele percorre as arestas das regiões conhecidas para as regiões desconhecidas (porque as arestas devem ser contínuas). Ele continua isofoto (linhas unindo pontos com a mesma intensidade, assim como contornos unem pontos com a mesma elevação), combinando vetores de gradiente no limite da região de pintura. 
 
 Para isso, são utilizados alguns métodos da dinâmica de fluidos. Uma vez obtidas, as cores são preenchidas para reduzir a variação mínima nessa área. Esse algoritmo é ativado usando o sinalizador ****cv.INPAINT_NS**** .
+
+### Código e Exemplos ###
+
+### Artigos citados ###
