@@ -121,7 +121,8 @@ cv2.waitKey(0)
 cv2.destroyAllWindows()
 
 ```
-<img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Imagem%20colorida/img_final.png" alt="Imagem original" width="300">
+<img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Imagem%20colorida/img.png" alt="Imagem original" width="300">
+<img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Imagem%20colorida/mask.png" alt="Imagem original" width="300">
 
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia) | 
