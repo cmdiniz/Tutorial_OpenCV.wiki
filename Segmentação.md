@@ -96,8 +96,8 @@ img[markers == -1] = [255,0,0]
 Para algumas moedas, a região em que se tocam é segmentada corretamente e, para algumas, não.
 
 Abaixo, um gif exibindo o resultado do código.
-XXXXXXXXXXXXXXXXXXXXXXXXXX
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Segmenta%C3%A7%C3%A3o/canny.gif)
+
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Segmenta%C3%A7%C3%A3o/SegWatershed.gif.gif)
 
 
 ***
