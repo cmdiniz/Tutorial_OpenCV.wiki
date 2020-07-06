@@ -34,7 +34,7 @@
 
      3.1.5. [Adição ponderada](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#adição-ponderada)
 
-3.2. [Operações Lógicas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-Aritm%C3%A9ticas-e-L%C3%B3gicas#opera%C3%A7%C3%B5es-l%C3%B3gicas)
+     3.2. [Operações Lógicas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-Aritm%C3%A9ticas-e-L%C3%B3gicas#opera%C3%A7%C3%B5es-l%C3%B3gicas)
 
      3.2.1. [AND](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#and)
 
@@ -64,30 +64,37 @@
 
 6. [Filtragem espacial](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-espacial)
 
-     6.1 [Filtro de média](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-espacial#filtro-de-m%C3%A9dia-blur)
+     6.1. [Filtro de média](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-espacial#filtro-de-m%C3%A9dia-blur)
 
-     6.2 [Filtro de mediana](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-espacial#filtro-de-mediana-medianblur)
+     6.2. [Filtro de mediana](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-espacial#filtro-de-mediana-medianblur)
 
-     6.3 [Filtragem Gaussiana](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-espacial#filtragem-gaussiana-blur)
+     6.3. [Filtragem Gaussiana](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-espacial#filtragem-gaussiana-blur)
 
-     6.4 [BilateralFilter](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-Espacial#bilateralfilter)
+     6.4. [BilateralFilter](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-Espacial#bilateralfilter)
 
-     6.5 [Sobel](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-Espacial#sobel)
+     6.5. [Sobel](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-Espacial#sobel)
 
-     6.6 [Operado Canny de detecção de bordas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-Espacial#operado-canny-de-detec%C3%A7%C3%A3o-de-bordas-filtro-de-canny)
+     6.6. [Operado Canny de detecção de bordas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-Espacial#operado-canny-de-detec%C3%A7%C3%A3o-de-bordas-filtro-de-canny)
 
-     6.7 [Laplacian](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-Espacial#laplacian)
+     6.7. [Laplacian](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-Espacial#laplacian)
 
-     6.8 [Filtro 2D](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-Espacial#filtro2d)
+     6.8. [Filtro 2D](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-Espacial#filtro2d)
 
-7. [Transformada de Fourier e filtragem no domínio da frequência
-](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-domínio-da-frequência)
+7. [Transformada de Fourier e filtragem no domínio da frequência](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-domínio-da-frequência)
 
-     7.1 [Transformada de Fourier](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia#transformada-de-fourier
+     7.1. [Transformada de Fourier](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia#transformada-de-fourier)
 
-     7.2 [Filtragem de domínio da frequência](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia#filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia)
+     7.2. [Filtragem de domínio da frequência](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia#filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia)
 
 8. [Imagens coloridas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Imagens-coloridas)
+
+     8.1. [Métodos de Crescimento de Regiões](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Imagens-coloridas#m%C3%A9todos-de-crescimento-de-regi%C3%B5es)
+
+     8.2. [Merging e Splint](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Imagens-coloridas#merging-e-splint)
+
+     8.3. [Funções](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Imagens-coloridas#fun%C3%A7%C3%B5es)
+
+     8.4. [Identificação de Cores](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Imagens-coloridas#identifica%C3%A7%C3%A3o-de-cores)
 
 9. [Operações morfológicas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-morfológicas)
 
