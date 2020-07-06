@@ -22,32 +22,70 @@
 
 3. [Operações Aritméticas e Lógicas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-Aritm%C3%A9ticas-e-L%C3%B3gicas)
 
-     3.1. [Adição](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#adição)
+     3.1. [Operações Aritméticas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-Aritm%C3%A9ticas-e-L%C3%B3gicas#opera%C3%A7%C3%B5es-aritm%C3%A9ticas)
 
-     3.2. [Subtração](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#subtração)
+     3.1.1. [Adição](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#adição)
 
-     3.3. [Multiplicação](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#multiplicação)
+     3.1.2. [Subtração](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#subtração)
 
-     3.4. [Divisão](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#divisão)
+     3.1.3. [Multiplicação](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#multiplicação)
 
-     3.5. [Adição ponderada](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#adição-ponderada)
+     3.1.4. [Divisão](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#divisão)
 
-     3.6. [AND](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#and)
+     3.1.5. [Adição ponderada](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#adição-ponderada)
 
-     3.7. [OR](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#or-união)
+3.2. [Operações Lógicas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-Aritm%C3%A9ticas-e-L%C3%B3gicas#opera%C3%A7%C3%B5es-l%C3%B3gicas)
 
-     3.8. [XOR](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#xor)
+     3.2.1. [AND](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#and)
 
-     3.9. [NOT](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#not)
+     3.2.2. [OR](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#or-união)
+
+     3.2.3. [XOR](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#xor)
+
+     3.2.4. [NOT](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Operações-Aritméticas-e-Lógicas#not)
 
 4. [Transformações de intensidade](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transforma%C3%A7%C3%B5es-de-intensidade)
 
+     4.1. [Limiarização (Thresholding)](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transforma%C3%A7%C3%B5es-de-intensidade#limiariza%C3%A7%C3%A3o-thresholding)
+
+     4.2. [Limiarização Adaptativa (Adaptative Thresholding)](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transforma%C3%A7%C3%B5es-de-intensidade#limiariza%C3%A7%C3%A3o-adaptativa-adaptative-thresholding)
+
+     4.3. [Transformação Logarítmica](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transforma%C3%A7%C3%B5es-de-intensidade#transforma%C3%A7%C3%A3o-logar%C3%ADtmica)
+
+     4.4. [Transformação Exponencial](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transforma%C3%A7%C3%B5es-de-intensidade#transforma%C3%A7%C3%A3o-exponencial)
+
+     4.5. [Transformação Gama](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transforma%C3%A7%C3%B5es-de-intensidade#transforma%C3%A7%C3%A3o-gama)
+
 5. [Histogramas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Histogramas)
+
+     5.1. [Histogramas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Histogramas#histogramas)
+
+     5.2. [Equalização de Histogramas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Histogramas#equaliza%C3%A7%C3%A3o-de-histogramas)
 
 6. [Filtragem espacial](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-espacial)
 
+     6.1 [Filtro de média](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-espacial#filtro-de-m%C3%A9dia-blur)
+
+     6.2 [Filtro de mediana](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-espacial#filtro-de-mediana-medianblur)
+
+     6.3 [Filtragem Gaussiana](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-espacial#filtragem-gaussiana-blur)
+
+     6.4 [BilateralFilter](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-Espacial#bilateralfilter)
+
+     6.5 [Sobel](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-Espacial#sobel)
+
+     6.6 [Operado Canny de detecção de bordas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-Espacial#operado-canny-de-detec%C3%A7%C3%A3o-de-bordas-filtro-de-canny)
+
+     6.7 [Laplacian](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-Espacial#laplacian)
+
+     6.8 [Filtro 2D](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-Espacial#filtro2d)
+
 7. [Transformada de Fourier e filtragem no domínio da frequência
 ](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-domínio-da-frequência)
+
+     7.1 [Transformada de Fourier](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia#transformada-de-fourier
+
+     7.2 [Filtragem de domínio da frequência](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia#filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia)
 
 8. [Imagens coloridas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Imagens-coloridas)
 
