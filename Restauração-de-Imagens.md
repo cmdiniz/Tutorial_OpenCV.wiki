@@ -22,6 +22,8 @@ O primeiro algoritmo é baseado no artigo ****"Uma técnica de pintura de imagen
 
 Considere uma região na imagem a ser pintada. O algoritmo começa a partir do limite desta região e entra no interior da região, preenchendo gradualmente tudo primeiro. É necessário pintar uma pequena vizinhança ao redor do pixel na vizinhança. Esse pixel é substituído pela soma ponderada, normalizada, de todos os pixels conhecidos na vizinhança. 
 
-A seleção dos pesos é uma questão importante. É dada maior ponderação aos pixels próximos ao ponto, próximos ao normal do limite e aos que estão nos contornos do limite. Depois que um pixel é pintado, ele passa para o próximo pixel mais próximo usando o "Método de Marcha Rápida", também conhecido como __Fast March Method - FMM__ . Este método garante que os pixels próximos aos pixels conhecidos sejam pintados primeiro, para que funcione como uma operação heurística manual. Esse algoritmo é ativado usando o sinalizador cv.INPAINT_TELEA .
+A seleção dos pesos é uma questão importante. É dada maior ponderação aos pixels próximos ao ponto, próximos ao normal do limite e aos que estão nos contornos do limite. Depois que um pixel é pintado, ele passa para o próximo pixel mais próximo usando o "Método de Marcha Rápida", também conhecido como __Fast March Method - FMM__ . 
+
+Este método garante que os pixels próximos aos pixels conhecidos sejam pintados primeiro, para que funcione como uma operação heurística manual. Esse algoritmo é ativado usando o sinalizador cv.INPAINT_TELEA .
 
 #### 2. Algoritmo cv.INPAINT_NS ####
