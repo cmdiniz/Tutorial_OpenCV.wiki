@@ -8,13 +8,23 @@ Conforme já comentado, imagens são representadas em seu domínio espacial atra
 O exemplo abaixo exemplifica a obtenção do espectro de frequência de uma imagem através do OpenCV no Python. 
 
 ```python3
-dft = cv2.dft(np.float32(imagem_1), flags=cv2.DFT_COMPLEX_OUTPUT)
-dft_shift = np.fft.fftshift(dft)
+import cv2
+import numpy as np
+from matplotlib import pyplot as plt
 
-imagem_2 = 20 * np.log(cv2.magnitude(dft_shift[:, :, 0], dft_shift[:, :, 1]))
+img = cv2.imread('messi5.jpg',0)
+f = np.fft.fft2(img)
+fshift = np.fft.fftshift(f)
+magnitude_spectrum = 20*np.log(np.abs(fshift))
+
+plt.subplot(121),plt.imshow(img, cmap = 'gray')
+plt.title('Input Image'), plt.xticks([]), plt.yticks([])
+plt.subplot(122),plt.imshow(magnitude_spectrum, cmap = 'gray')
+plt.title('Magnitude Spectrum'), plt.xticks([]), plt.yticks([])
+plt.show()
 ```
 
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/fourier.gif)
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/espectro_de_imagem.png)
 
 ## Filtragem no domínio da frequência
 Para demonstrar um exemplo de filtragem no domínio da frequência, observaremos um exemplo em que é implementada um filtro de passa baixa ideal. Um filtro de passa baixa ideal tem como objetivo deixar passar as baixas frequências de um sinal, sendo que estas frequências estão dentro de um círculo com 30cm de diâmetro, e "corta fora" todas as frequências fora deste círculo. 
