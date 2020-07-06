@@ -122,7 +122,7 @@ cv.destroyAllWindows()
 #### Resultados ####
 Através da utilização de ambos os algoritmos foi possível a restauração das duas imagens satisfatoriamente.
 
-![bigben_final](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/bigben.png)
+![bigben_final](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/bigben.png) ![rosto_final](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/rosto.png)
 
 ### Artigos citados ###
 1. Bertalmio, Marcelo, Andrea L. Bertozzi e Guillermo Sapiro. ****"Navier-stokes, dinâmica de fluidos e pintura de imagem e vídeo"****. In Computer Vision and Pattern Recognition, 2001. CVPR 2001. Anais da Conferência da IEEE Computer Society de 2001, vol. 1, pp. I-355. IEEE, 2001.
