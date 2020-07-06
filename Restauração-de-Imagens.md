@@ -36,7 +36,10 @@ Para isso, são utilizados alguns métodos da dinâmica de fluidos. Uma vez obti
 ### Código e Exemplos ###
 Primeiramente, deve-se criar uma máscara do mesmo tamanho da imagem de entrada, em que pixels diferentes de zero correspondem à área a ser pintada. Todo o resto é simples. A imagem está degradada com alguns traços pretos (adicionados manualmente). Os traços correspondentes foram criados com a ferramenta ****Paint****.
 
-Na imagem abaixo,a foto 1 mostra entrada degradada enquanto a foto 2 é a máscara. A terceira imagem é o resultado do primeiro algoritmo e a última imagem é o resultado do segundo algoritmo.
+Na imagem abaixo, a foto 1 mostra a entrada degradada enquanto a foto 2 é a máscara. A terceira imagem é o resultado do primeiro algoritmo e a última imagem é o resultado do segundo algoritmo.
+
+O código de implementação, como pode-se ver, também é apresentado na mesma imagem.
+
 ![Exemplo de aplicação](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/exemplo_opencv.png)
 
 ### Artigos citados ###
