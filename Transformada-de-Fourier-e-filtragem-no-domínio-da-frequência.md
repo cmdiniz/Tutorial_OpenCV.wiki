@@ -1,7 +1,11 @@
 Nessa seção você aprenderá como utilizar a Transformada de Fourier e a filtragem no domínio da frequência juntamente a biblioteca OpenCV.
 
 ## **Transformada de Fourier**
-De acordo com a teoria de Fourier, as imagens podem ser expressadas como uma soma de uma série de senoides. No caso das imagens, são variações senoidais na relação de brilho na imagem. Para isto demonstraremos a seguir um exemplo extremamente didático da aplicação da transformada de Fourier em uma imagem. Onde a aplicação da transformada de Fourier, resulta em um espectro da imagem de entrada.  
+De acordo com a teoria de Fourier, qualquer função periódica f(x) pode ser expressa como a soma de funções senoidais de diferentes frequências com coeficientes adequados. A mesma ideia se aplica a funções bidimensionais f(u,v) as quais podem ser obtidas através da superposição ponderada de funções harmônicas 2D. 
+
+Conforme já comentado, imagens são representadas em seu domínio espacial através de uma função bidimensional f(u,v) que expressa a intensidade da imagem no ponto (u,v). A transformada de Fourier de uma imagem por sua vez produz uma representação da taxa de variação na intensidade da imagem em ambas as direções u e v a qual também é denominada de espectro de frequência da imagem. 
+
+O exemplo abaixo exemplifica a obtenção do espectro de frequência de uma imagem através do OpenCV no Python. 
 
 ```python3
 dft = cv2.dft(np.float32(imagem_1), flags=cv2.DFT_COMPLEX_OUTPUT)
