@@ -121,6 +121,7 @@ cv.destroyAllWindows()
 ```
 #### Resultados ####
 Através da utilização de ambos os algoritmos foi possível a restauração das duas imagens satisfatoriamente.
+
 ![bigben_final](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/bigben.png)
 
 ### Artigos citados ###
