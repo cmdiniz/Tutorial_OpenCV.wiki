@@ -98,6 +98,8 @@ No caso do espaço HSV, a componente de Matiz (Hue), define qual será a cor den
 
 ### Identificação de cores em HSV
 
+Abaixo seguem o código utilizado, bem como a imagem original e a máscara resultante do procedimento.
+
 ```python3
 #importando bibliotecas#
 import cv2
@@ -121,7 +123,7 @@ cv2.waitKey(0)
 cv2.destroyAllWindows()
 
 ```
-imagem original<img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Imagem%20colorida/img.png" alt="Imagem original" width="300">
+<img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Imagem%20colorida/img.png" alt="Imagem original" width="300">
 <img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Imagem%20colorida/mask.png" alt="Imagem original" width="300">
 
 ***
