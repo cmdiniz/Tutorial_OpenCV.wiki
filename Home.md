@@ -116,7 +116,7 @@
 
      9.3.3. [Gradiente Morfológico](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-morfol%C3%B3gicas#gradiente-morfol%C3%B3gico)
 
-     9.3.4. [Gradiente Morfológico](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-morfol%C3%B3gicas#hit-miss)
+     9.3.4. [Acertar ou Perder](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-morfol%C3%B3gicas#acertar-ou-perder)
 
 
 
