@@ -11,29 +11,19 @@ direita, a mesma fotografia após ser submetida ao procedimento de binarização
 Submetendo essa imagem a um tratamento com operações morfológicas, é possível corrigir as falhas nos caracteres. Compare visualmente ambas e observe que, após o tratamento, os caracteres estão corretamente preenchidos, podendo ser considerados como
 regiões isoladas de pixels brancos.
 
-## Elemento Estruturante
+### Elemento Estruturante
+
+Esse elemento pode ser visualizado como sendo uma imagem binária, menor que a imagem original, armazenado de forma geral em uma
+matriz quadrada. Desta forma, ele é utilizado como base para que qualquer operação morfológica seja executada.
+
+Da mesma forma que os filtros espaciais, a matriz que representa o elemento estruturante percorrerá toda a imagem. No processo em questão, uma determinada operação morfológica será realizada pixel a pixel na imagem, alterando o valor de cada um deles para seguir o padrão definido por esse elemento.
+
+Na figura seguinte, são ilustrados três desses padrões, ou seja, matrizes de elementos estruturante que são mais utilizadas, retangular, elipse e cruz.
+
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/operacoes_morfologicas/padroes_elemento_estruturante.jpg)
 
 
-Esse	 elemento	 pode	 ser	 visto	 como	 uma	 imagem	 binária,
-menor	 que	 a	 imagem	 original,	 armazenado	 geralmente	 em	 uma
-matriz	 quadrada.	 Ele	 é	 a	 base	 para	 que	 qualquer	 operação
-morfológica	seja	executada.
-
-Assim	 como	 os	 filtros	 espaciais,	 estudados	 nos	 capítulos
-anteriores,	 a	 matriz	 que	 representa	 o	 elemento	 estruturante
-percorrerá	 toda	 a	 imagem	 a	 ser	 tratada.	 Nesse	 processo,	 uma
-determinada	operação	morfológica	será	realizada	pixel	 a	pixel	na
-imagem,	alterando	o	valor	de	cada	um	deles	para	seguir	o	padrão
-definido	por	esse	elemento.
-
-A	figura	seguinte	ilustra	três	desses	padrões,	ou	seja,	matrizes
-de	 elementos	 estruturantes	 comumente	 utilizados.	 São	 eles,
-respectivamente,	retangular,	elipse	e	cruz.
-
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/operacoes_morfologicas/elementro_estruturante.png)
-
-A	biblioteca	OpenCV	possui	esses	três	elementos	estruturantes
-predefinidos,	 prontos	 para	 serem	 usados.	 O	 código	 exemplifica como	é	possível	obter	a	matriz	de	cada	um:
+O OpenCV possui	esses três elementos estruturantes predefinidos, prontos para serem usados. O código abaixo mostra como é possível obter a matriz de cada um:
 
 ```python
 #	Retangular
