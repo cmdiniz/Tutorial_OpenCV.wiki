@@ -29,8 +29,6 @@ A desvantagem da técnica é que normalmente precisa-se conhecer os pontos onde 
 
 Um exemplo de como utilizar a *Transformação de Distância* junto com o algoritmo Watershed para segmentar objetos que se tocam mutuamente, é visto na imagem das moedas abaixo, que estão se "tocando". Mesmo se você limiar, ela estará se tocando.
 
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Segmenta%C3%A7%C3%A3o/watershed1.jpg)
-
 Primeiro, encontramos uma estimativa aproximada das moedas. Para isso, podemos usar a *binarização do Otsu's*, código abaixo.
 
 ```python3
@@ -97,7 +95,7 @@ Para algumas moedas, a região em que se tocam é segmentada corretamente e, par
 
 Abaixo, um gif exibindo o resultado do código.
 
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Segmenta%C3%A7%C3%A3o/SegWatershed.gif.gif)
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Segmenta%C3%A7%C3%A3o/SegWatershed.gif)
 
 
 ***
