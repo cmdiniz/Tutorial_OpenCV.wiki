@@ -121,7 +121,7 @@ cv2.waitKey(0)
 cv2.destroyAllWindows()
 
 ```
-<img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Imagem%20colorida/img.png" alt="Imagem original" width="300">
+imagem original<img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Imagem%20colorida/img.png" alt="Imagem original" width="300">
 <img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Imagem%20colorida/mask.png" alt="Imagem original" width="300">
 
 ***
