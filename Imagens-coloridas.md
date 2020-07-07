@@ -150,6 +150,14 @@ cv2.imwrite("img_resulante.png", img_green)
 ```
 <img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Imagem%20colorida/green.png" alt="Imagem original" width="300">
 
+É possível que esses limites sejam ajustados para que consigam abranger uma variedade maior de cores. Por exemplo, apenas alterando os valores da linha de código abaixo, podemos definir um limite inferior diferente, direcionando a região de interesse para tons de amarelo também.
+
+```python3
+#Altera o limite para ajustar uma nova região de interesse.
+mask = cv2.inRange(hsv, (10, 10, 10), (70, 255,255))
+```
+<img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Imagem%20colorida/yellow_green.png" alt="Imagem original" width="300">
+
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia) | 
 [Próxima](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-morfol%C3%B3gicas)
