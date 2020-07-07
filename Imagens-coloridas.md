@@ -164,7 +164,8 @@ O mesmo pode ser feito trabalhando no limite superior das tonalidades "toleradas
 #Altera o limite para ajustar uma nova região de interesse.
 mask = cv2.inRange(hsv, (10, 10, 10), (140, 255,255))
 ```
-<img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Imagem%20colorida/img_resultante.png" alt="Imagem original" width="300">
+<img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Imagem%20colorida/img_resulante.png" alt="Imagem original" width="300">
+
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia) | 
 [Próxima](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-morfol%C3%B3gicas)
