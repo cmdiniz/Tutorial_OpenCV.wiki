@@ -24,7 +24,9 @@ plt.title('Espectro de Frequência'), plt.xticks([]), plt.yticks([])
 plt.show()
 ```
 
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/espectro_de_imagem_recortada.png)
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/espectro_de_imagem.png)
+
+Devido a listra vertical na origem (u = 0) do espectro é possível detectar uma predominância das baixas frequências na imagem de entrada, por outro lado a listra horizontal na origem (v = 0) possui uma amplitude menor e representa a existência de componentes em todas as frequências porém com intensidade reduzida. A existência de componentes em todas as frequências se dá em função da variação abrupta de intensidade na imagem que ocorre nas bordas dos quadrados, este efeito é semelhante ao ocorrido na transformada de Fourrier da função degrau unitário.    
 
 ## Filtragem no domínio da frequência
 Para demonstrar um exemplo de filtragem no domínio da frequência, observaremos um exemplo em que é implementada um filtro de passa baixa ideal. Um filtro de passa baixa ideal tem como objetivo deixar passar as baixas frequências de um sinal, sendo que estas frequências estão dentro de um círculo com 30cm de diâmetro, e "corta fora" todas as frequências fora deste círculo. 
