@@ -126,6 +126,30 @@ cv2.destroyAllWindows()
 <img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Imagem%20colorida/img.png" alt="Imagem original" width="300">
 <img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Imagem%20colorida/mask.png" alt="Imagem original" width="300">
 
+Outra maneira de realizar a limiarização de imagens coloridas e exibir o objeto de interesse com a cor original é utilizando a função cv2.inRange(imagem, lower_range, lower_range). Conforme ilustrado dentro dos parâmetros, o primeiro argumento é a imagem de entrada, enquanto os dois parâmetros seguintes referem-se aos limites inferior e superior para a cor desejada. 
+Para esse exemplo, iremos usar a cor verde. Abaixo podemos observar um exemplo de código, bem como a imagem resultante considerando a mesma imagem de entrada do exemplo anterior.
+
+```python3
+#importando bibliotecas#
+import cv2
+import numpy as np
+
+#Faz a leitura da imagem
+img = cv2.imread("img.png")
+#Converte a imagem das coordenadas BGR para HSV
+hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
+#Cria a máscara com base na função cv2.inRange para os limites estabelecidos
+mask = cv2.inRange(hsv, (36, 25, 25), (70, 255,255))
+#Remove o segmento verde da imagem usando a máscara como referência
+imask = mask>0
+img_green = np.zeros_like(img, np.uint8)
+img_green[imask] = img[imask]
+#Salva a imagem resultante em um arquivo separado
+cv2.imwrite("img_resulante.png", img_green)
+
+```
+<img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Imagem%20colorida/green.png" alt="Imagem original" width="300">
+
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transformada-de-Fourier-e-filtragem-no-dom%C3%ADnio-da-frequ%C3%AAncia) | 
 [Próxima](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Opera%C3%A7%C3%B5es-morfol%C3%B3gicas)
