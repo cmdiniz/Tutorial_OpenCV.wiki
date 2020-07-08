@@ -70,6 +70,8 @@ O exemplo abaixo ilustra uma função para obtenção de um filtro passa-baixas 
 ### **Filtro Butterworth**
 Os filtros ideais possuem uma descontinuidade em sua função de transferência. Esta descontinuidade também é denominada de frequência de corte e representa uma separação nítida entre as frequências filtradas e não filtradas. Os filtros Butterworth, por outro lado, promovem uma suavização em torno da frequência de corte de tal forma que passa a existir uma faixa de transição entre as frequências filtradas e não filtradas. Esta transição diminui a contribuição das componentes de frequência de forma proporcional a sua proximidade em relação a frequência de corte. A função de transferência do filtro é ilustrada abaixo.
 
+//imagem
+
 Um fator n determina o grau de suavização desejado. A equação que define o filtro Butterworth passa-altas no domínio em frequência é demonstrada abaixo.
 
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_altas_butterworth.png?raw=true)
