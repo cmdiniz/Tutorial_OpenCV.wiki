@@ -39,7 +39,7 @@ A elaboração de um filtro se dá primeiramente pela obtenção do espectro da 
   <img width="836" height="143" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/fourier_processamento_de_imagem.png?raw=true">
 </p>
 
-Abaixo segue a definição de uma função de utilização recorrente na filtragem no domínio da frequência, onde P = 2M e Q = 2N e MxN representa as dimensões da imagem de entrada.
+Abaixo segue a definição de uma função de utilização recorrente na filtragem no domínio da frequência. Esta função calcula a distância entre um ponto e a origem do espectro em que P = 2M e Q = 2N e MxN representa as dimensões da imagem de entrada.
 
 <p align="center">
   <img width="452" height="60" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/funcao_d.png?raw=true">
@@ -133,11 +133,36 @@ A equação que define o filtro Butterworth passa-baixas no domínio em frequên
   <img width="451" height="108" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_baixas_butterworth.png?raw=true">
 </p>
 
-O exemplo abaixo ilustra as funções para a obtenção dos filtros passa-baixas e passa-altas Butterworth assim como suas aplicações na filtragem de uma imagens com o OpenCV no Python. 
+O exemplo abaixo ilustra as funções para a obtenção dos filtros passa-altas e passa-baixas Butterworth assim como suas aplicações na filtragem de uma imagens com o OpenCV no Python. 
 
 ```python3
+def passaAltasbutterworth(D0,img,n):
+    filtro = np.zeros(img[:2])
+    linhas, colunas = img[:2]
+    centro = (linhas/2,colunas/2)
+    for x in range(linhas):
+        for y in range(colunas):
+            filtro[x,y] = 1 - 1/(1+pow((calculaDistancia((x,y),centro)/D0),2*n))
+    return filtro
+
+def passaBaixasbutterworth(D0,img,n):
+    filtro = np.zeros(img[:2])
+    linhas, colunas = img[:2]
+    centro = (linhas/2,colunas/2)
+    for x in range(linhas):
+        for y in range(colunas):
+            filtro[x,y] = 1/(1+pow((calculaDistancia((x,y),centro)/D0),2*n))
+    return filtro
 
 ```
+<p align="center">
+  <img width="1024" height="264" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/n_passa_altas_butterworth.png">
+</p>
+
+<p align="center">
+  <img width="1022" height="259" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/n_passa_baixas_butterworth.png">
+</p>
+
 
 ### **Filtro Gaussiano**
 Os filtros gaussianos possibilitam uma suavização ainda mais severa em torno da frequência de corte, como consequência possibilitam a produção de imagens com um efeito de embaçamento mais severo. A função de transferência deste filtro é ilustrada abaixo.
