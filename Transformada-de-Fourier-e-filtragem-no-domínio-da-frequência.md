@@ -34,9 +34,9 @@ A maior contribuição da transformada de Fourier para o processamento de imagen
 A elaboração de um filtro se dá primeiramente pela obtenção do espectro da imagem T(u,v) = F{f(x,y)}, posteriormente através da análise do espectro é possível verificar quais são as frequências dominantes na imagem, assim como um eventual ruído que precisa ser removido. Após a determinação do filtro H(u,v) o mesmo é multiplicado no domínio da frequência pelo espectro da imagem H(u,v)*T(u,v), por fim é calculada a transformada inversa de Fourrier g(x,y) = F<sup>-1</sup>{H(u,v)*T(u,v)} que representa a imagem filtrada, porém novamente em seu domínio espacial. 
 
 ### Filtro passa-altas
-Um filtro passa-altas tem como finalidade a remoção das baixas frequências, a consequência da aplicação de um filtro passa-altas é o realce das mudanças abruptas de intensidade nos pixels da imagem. Os filtros passa-altas são comumente utilizados também como detectores de borda.
+Um filtro passa-altas tem como finalidade a remoção das baixas frequências. A consequência da aplicação de um filtro passa-altas é o realce das mudanças abruptas de intensidade nos pixels da imagem. Os filtros passa-altas são comumente utilizados também como detectores de borda.
 
-O exemplo abaixo exemplifica a obtenção do espectro de frequência de uma imagem através do OpenCV no Python. 
+O exemplo abaixo ilustra a aplicação de um filtro passa altas de raio 100 pixels com o OpenCV no Python. 
 
 ```python3
 import cv2
