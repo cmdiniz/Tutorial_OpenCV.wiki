@@ -104,13 +104,14 @@ Os filtros gaussianos possibilitam uma suavização ainda mais severa em torno d
  A equação que define o filtro passa-altas gaussiano no domínio em frequência é demonstrada abaixo.
 
 <p align="center">
-  <img width="343" height="70" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_altas_gaussiano.png?raw=true">
+  <img width="379" height="57" 
+  src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_altas_gaussiano.png?raw=true">
 </p>
 
 A equação que define o filtro passa-baixas gaussiano no domínio em frequência é demonstrada abaixo.
 
 <p align="center">
-  <img width="379" height="57"  src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_baixas_gaussiano.png?raw=true">
+  <img width="343" height="70"  src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_baixas_gaussiano.png?raw=true">
 </p>
 
 O exemplo abaixo ilustra as funções para a obtenção dos filtros passa-baixas e passa-altas gaussianos assim como suas aplicações na filtragem de uma imagens com o OpenCV no Python. 
