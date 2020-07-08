@@ -15,7 +15,7 @@ from matplotlib import pyplot as plt
 img = cv2.imread('fig_1.tif',0)
 f = np.fft.fft2(img) # calcula a FFT
 fshift = np.fft.fftshift(f) # efetua um deslocamento para centralizar a imagem
-magnitude_spectrum = 20*np.log(np.abs(fshift)) # Obtém a magnitude do espectro -> amplitude para cada uma das frequência
+magnitude_spectrum = 20*np.log(np.abs(fshift)) # Obtém a magnitude do espectro -> amplitude para cada uma das frequências
 
 plt.subplot(121),plt.imshow(img, cmap = 'gray')
 plt.title('Imagem de Entrada'), plt.xticks([]), plt.yticks([])
