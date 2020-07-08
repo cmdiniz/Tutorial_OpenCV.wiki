@@ -33,7 +33,7 @@ A maior contribuição da transformada de Fourier para o processamento de imagen
 
 A elaboração de um filtro se dá primeiramente pela obtenção do espectro da imagem T(u,v) = F{f(x,y)}, posteriormente através da análise do espectro é possível verificar quais são as frequências dominantes na imagem, assim como um eventual ruído que precisa ser removido. Após a determinação do filtro H(u,v) o mesmo é multiplicado no domínio da frequência (operação equivalente a convolução no domínio espacial) pelo espectro da imagem H(u,v)*T(u,v), por fim é calculada a transformada inversa de Fourrier g(x,y) = F<sup>-1</sup>{H(u,v)*T(u,v)} que representa a imagem filtrada, porém novamente em seu domínio espacial. 
 
-### Filtro passa-altas Ideal
+### **Filtro passa-altas Ideal**
 Um filtro passa-altas tem como finalidade a remoção das baixas frequências e proporcionar um realce das mudanças abruptas de intensidade nos pixels da imagem. Os filtros passa-altas são comumente utilizados para detecção de bordas. A equação que define o filtro é demonstrada abaixo.
 
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_altas_ideal.png?raw=true)
@@ -46,7 +46,7 @@ O exemplo abaixo ilustra uma função para obtenção de um filtro passa-altas i
 
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_altas.png)
 
-### Filtro passa-baixas Ideal
+### **Filtro passa-baixas Ideal**
 Um filtro passa-baixas tem como finalidade a remoção de ruídos de alta frequência e assim como proporcionar um efeito de embaçamento na imagem. A equação que define o filtro é demonstrada abaixo.
 
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_baixas_ideal.png?raw=true)
@@ -56,6 +56,24 @@ O exemplo abaixo ilustra uma função para obtenção de um filtro passa-baixas 
 ```python3
 
 ```
+
+### **Filtro Butterworth**
+Os filtros ideais possuem uma descontinuidade em sua função de transferência. Esta descontinuidade também é denominada de frequência de corte e representa uma separação nítida entre as frequências filtradas e não filtradas. Os filtros Butterworth, por outro lado, promovem uma suavização em torno da frequência de corte de tal forma que passa a existir uma faixa de transição entre as frequências filtradas e não filtradas. Esta transição diminui a contribuição das componentes de frequência de forma proporcional a sua proximidade em relação a frequência de corte.
+
+Um fator n determina o grau de suavização desejado. A equação que define o filtro Butterworth passa-altas é demonstrada abaixo.
+
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_altas_butterworth.png?raw=true)
+
+A equação que define o filtro Butterworth passa-baixas é demonstrada abaixo.
+
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_baixas_butterworth.png?raw=true)
+
+O exemplo abaixo ilustra as funções para a obtenção dos filtros passa-baixas e passa-altas Butterworth assim como suas aplicações na filtragem de uma imagens com o OpenCV no Python. 
+
+```python3
+
+```
+
 
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-espacial) | 
