@@ -1,7 +1,6 @@
 Um histograma é uma representação gráfica da distribuição de intensidade de pixels de uma imagem. Ele mostra a quantificação do número de pixels para cada valor de intensidade considerado (0-255, para uma imagem em escala de cinza, por exemplo). O valor da intensidade normalmente é representado no eixo x e a quantidade de pixels no eixo y, conforme o exemplo abaixo:
 
-
-<img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Histogramas/histogram_example.png" width="400" class="center">
+<img src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Histogramas/histogram_example.png" width="450" class="center">
 
 
 Ao observar um histograma é possível inferir sobre o contraste, brilho, distribuição de intensidade, etc, de uma imagem. A região mais à esquerda do histograma representa os pixels mais escuros e a região da direita, os mais claros.
