@@ -39,6 +39,12 @@ A elaboração de um filtro se dá primeiramente pela obtenção do espectro da 
   <img width="836" height="143" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/fourier_processamento_de_imagem.png?raw=true">
 </p>
 
+Abaixo segue a definição de uma função de utilização recorrente na filtragem no domínio da frequência, onde P = 2M e Q = 2N e MxN representa as dimensões da imagem.
+
+<p align="center">
+  <img width="678" height="90" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/funcao_d.png?raw=true">
+</p>
+
 ### **Filtro passa-altas Ideal**
 Um filtro passa-altas tem como finalidade a remoção das baixas frequências e proporcionar um realce das mudanças abruptas de intensidade nos pixels da imagem. Os filtros passa-altas são comumente utilizados para detecção de bordas. A função de transferência do filtro é ilustrada abaixo.
 
