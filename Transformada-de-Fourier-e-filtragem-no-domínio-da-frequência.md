@@ -42,7 +42,9 @@ A elaboração de um filtro se dá primeiramente pela obtenção do espectro da 
 ### **Filtro passa-altas Ideal**
 Um filtro passa-altas tem como finalidade a remoção das baixas frequências e proporcionar um realce das mudanças abruptas de intensidade nos pixels da imagem. Os filtros passa-altas são comumente utilizados para detecção de bordas. A função de transferência do filtro é ilustrada abaixo.
 
-//imagem
+<p align="center">
+  <img width="1498" height="465" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_altas_ft2.png?raw=true">
+</p>
 
 A equação que define o filtro no domínio em frequência é demonstrada abaixo.
 
@@ -61,7 +63,9 @@ O exemplo abaixo ilustra uma função para obtenção de um filtro passa-altas i
 ### **Filtro passa-baixas Ideal**
 Um filtro passa-baixas tem como finalidade a remoção de ruídos de alta frequência e assim como proporcionar um efeito de embaçamento na imagem. A função de transferência do filtro é ilustrada abaixo.
 
-//imagem
+<p align="center">
+  <img width="1312" height="369"  src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_baixas_ft2.png?raw=true">
+</p>
 
 A equação que define o filtro no domínio em frequência é demonstrada abaixo.
 
@@ -77,7 +81,7 @@ O exemplo abaixo ilustra uma função para obtenção de um filtro passa-baixas 
 ```
 
 ### **Filtro Butterworth**
-Os filtros ideais possuem uma descontinuidade em sua função de transferência. Esta descontinuidade também é denominada de frequência de corte e representa uma separação nítida entre as frequências filtradas e não filtradas. Os filtros Butterworth, por outro lado, promovem uma suavização em torno da frequência de corte de tal forma que passa a existir uma faixa de transição entre as frequências filtradas e não filtradas. Esta transição diminui a contribuição das componentes de frequência de forma proporcional a sua proximidade em relação a frequência de corte. A função de transferência do filtro é ilustrada abaixo.
+Os filtros ideais possuem uma descontinuidade em sua função de transferência. Esta descontinuidade também é denominada de frequência de corte (fc) e representa uma separação nítida entre as frequências filtradas e não filtradas. Os filtros Butterworth, por outro lado, promovem uma suavização em torno da frequência de corte de tal forma que passa a existir uma faixa de transição entre as frequências filtradas e não filtradas. Esta transição diminui a contribuição das componentes de frequência de forma proporcional a sua proximidade em relação a frequência de corte. A função de transferência do filtro é ilustrada abaixo.
 
 //imagem
 
