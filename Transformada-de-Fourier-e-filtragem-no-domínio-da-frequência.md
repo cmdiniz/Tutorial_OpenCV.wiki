@@ -72,7 +72,7 @@ Os filtros ideais possuem uma descontinuidade em sua função de transferência.
 
 //imagem
 
-Um fator n determina o grau de suavização desejado. A equação que define o filtro Butterworth passa-altas no domínio em frequência é demonstrada abaixo.
+Um fator n denominado de ordem do filtro determina o seu grau de suavização. A equação que define o filtro Butterworth passa-altas no domínio em frequência é demonstrada abaixo.
 
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_altas_butterworth.png?raw=true)
 
