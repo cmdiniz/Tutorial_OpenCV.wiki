@@ -235,9 +235,9 @@ cv2.imshow('Imagem original', img1)
 cv2.waitKey(0)
 cv2.destroyAllWindows()
 
-#Testaremos 4 valores de gama
+#Testaremos 5 valores de gama
 for gamma in [0.1, 0.5, 1.2, 2.2, 3.0]:
-    #Transforação Gama
+    #Transformação Gama
     img_gamma = np.array(255 * (img1 / 255) ** gamma, dtype='uint8')
 
     #Mostra imagem processada
