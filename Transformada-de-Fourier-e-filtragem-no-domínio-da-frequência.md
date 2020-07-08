@@ -61,7 +61,10 @@ Um filtro passa-baixas tem como finalidade a remoção de ruídos de alta frequ�
 
 A equação que define o filtro no domínio em frequência é demonstrada abaixo.
 
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_baixas_ideal.png?raw=true)
+<p align="center">
+  <img width="468" height="111" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_baixas_ideal.png?raw=true">
+</p>
+
 
 O exemplo abaixo ilustra uma função para obtenção de um filtro passa-baixas ideal assim como sua aplicação na filtragem de uma imagem com o OpenCV no Python. 
 
@@ -76,11 +79,16 @@ Os filtros ideais possuem uma descontinuidade em sua função de transferência.
 
 Um fator n denominado de ordem do filtro determina o seu grau de suavização. A equação que define o filtro Butterworth passa-altas no domínio em frequência é demonstrada abaixo.
 
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_altas_butterworth.png?raw=true)
+<p align="center">
+  <img width="450" height="92" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_altas_butterworth.png?raw=true">
+</p>
+
 
 A equação que define o filtro Butterworth passa-baixas no domínio em frequência é demonstrada abaixo.
 
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_baixas_butterworth.png?raw=true)
+<p align="center">
+  <img width="451" height="108" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_baixas_butterworth.png?raw=true">
+</p>
 
 O exemplo abaixo ilustra as funções para a obtenção dos filtros passa-baixas e passa-altas Butterworth assim como suas aplicações na filtragem de uma imagens com o OpenCV no Python. 
 
@@ -95,11 +103,15 @@ Os filtros gaussianos possibilitam uma suavização ainda mais severa em torno d
 
  A equação que define o filtro passa-altas gaussiano no domínio em frequência é demonstrada abaixo.
 
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_altas_gaussiano.png?raw=true)
+<p align="center">
+  <img width="343" height="70" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_altas_gaussiano.png?raw=true">
+</p>
 
 A equação que define o filtro passa-baixas gaussiano no domínio em frequência é demonstrada abaixo.
 
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_baixas_gaussiano.png?raw=true)
+<p align="center">
+  <img width="379" height="57"  src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_baixas_gaussiano.png?raw=true">
+</p>
 
 O exemplo abaixo ilustra as funções para a obtenção dos filtros passa-baixas e passa-altas gaussianos assim como suas aplicações na filtragem de uma imagens com o OpenCV no Python. 
 
