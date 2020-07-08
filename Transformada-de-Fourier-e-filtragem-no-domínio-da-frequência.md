@@ -43,7 +43,7 @@ A elaboração de um filtro se dá primeiramente pela obtenção do espectro da 
 Um filtro passa-altas tem como finalidade a remoção das baixas frequências e proporcionar um realce das mudanças abruptas de intensidade nos pixels da imagem. Os filtros passa-altas são comumente utilizados para detecção de bordas. A função de transferência do filtro é ilustrada abaixo.
 
 <p align="center">
-  <img width="1498" height="465" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_altas_ft2.png?raw=true">
+  <img width="999" height="310" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_altas_ft2.png?raw=true">
 </p>
 
 A equação que define o filtro no domínio em frequência é demonstrada abaixo.
@@ -64,7 +64,7 @@ O exemplo abaixo ilustra uma função para obtenção de um filtro passa-altas i
 Um filtro passa-baixas tem como finalidade a remoção de ruídos de alta frequência e assim como proporcionar um efeito de embaçamento na imagem. A função de transferência do filtro é ilustrada abaixo.
 
 <p align="center">
-  <img width="1312" height="369"  src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_baixas_ft2.png?raw=true">
+  <img width="875" height="246"  src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_baixas_ft2.png?raw=true">
 </p>
 
 A equação que define o filtro no domínio em frequência é demonstrada abaixo.
