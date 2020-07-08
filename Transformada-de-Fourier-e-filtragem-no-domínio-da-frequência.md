@@ -70,10 +70,10 @@ def passaAltasIdeal(D0, img):
     filtro = np.ones(img[:2])
     linhas, colunas = img[:2]
     centro = (linhas/2, colunas/2)
-    for x in range(colunas):
-        for y in range(linhas):
-            if calculaDistancia( (y,x), centro) < D0:
-                filtro[y,x] = 0
+    for x in range(linhas):
+        for y in range(colunas):
+            if calculaDistancia( (x,y), centro) < D0:
+                filtro[x,y] = 0
     return filtro
 ```
 <p align="center">
@@ -101,10 +101,10 @@ def passaBaixasIdeal(D0, img):
     filtro = np.zeros(img[:2])
     linhas, colunas = img[:2]
     centro = (linhas/2, colunas/2)
-    for x in range(colunas):
-        for y in range(linhas):
-            if calculaDistancia( (y,x), centro) < D0:
-                filtro[y,x] = 1
+    for x in range(linhas):
+        for y in range(colunas):
+            if calculaDistancia( (x,y), centro) < D0:
+                filtro[x,y] = 1
     return filtro
 ```
 
