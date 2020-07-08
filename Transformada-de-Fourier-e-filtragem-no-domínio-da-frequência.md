@@ -45,6 +45,11 @@ Abaixo segue a definição de uma função de utilização recorrente na filtrag
   <img width="452" height="60" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/funcao_d.png?raw=true">
 </p>
 
+```python3
+def calculaDistancia(p,centro):
+    return pow(pow( p[0]-centro[0] , 2) + pow( p[1]-centro[1] , 2),1/2)
+```
+
 ### **Filtro passa-altas Ideal**
 Um filtro passa-altas tem como finalidade a remoção das baixas frequências e proporcionar um realce das mudanças abruptas de intensidade nos pixels da imagem. Os filtros passa-altas são comumente utilizados para detecção de bordas. A função de transferência do filtro é ilustrada abaixo.
 
@@ -61,10 +66,19 @@ A equação que define o filtro no domínio em frequência é demonstrada abaixo
 O exemplo abaixo ilustra uma função para obtenção de um filtro passa-altas ideal assim como sua aplicação na filtragem de uma imagem com o OpenCV no Python. 
 
 ```python3
-
+def passaAltasIdeal(D0, img):
+    filtro = np.ones(img[:2])
+    linhas, colunas = img[:2]
+    centro = (linhas/2, colunas/2)
+    for x in range(colunas):
+        for y in range(linhas):
+            if calculaDistancia( (y,x), centro) < D0:
+                filtro[y,x] = 0
+    return filtro
 ```
-
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_altas.png)
+<p align="center">
+  <img width="1020" height="253" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/n_passa_altas_ideal.png">
+</p>
 
 ### **Filtro passa-baixas Ideal**
 Um filtro passa-baixas tem como finalidade a remoção de ruídos de alta frequência e assim como proporcionar um efeito de embaçamento na imagem. A função de transferência do filtro é ilustrada abaixo.
@@ -83,8 +97,21 @@ A equação que define o filtro no domínio em frequência é demonstrada abaixo
 O exemplo abaixo ilustra uma função para obtenção de um filtro passa-baixas ideal assim como sua aplicação na filtragem de uma imagem com o OpenCV no Python. 
 
 ```python3
-
+def passaBaixasIdeal(D0, img):
+    filtro = np.zeros(img[:2])
+    linhas, colunas = img[:2]
+    centro = (linhas/2, colunas/2)
+    for x in range(colunas):
+        for y in range(linhas):
+            if calculaDistancia( (y,x), centro) < D0:
+                filtro[y,x] = 1
+    return filtro
 ```
+
+<p align="center">
+  <img width="1022" height="259" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/n_passa_baixas_ideal.png">
+</p>
+
 
 ### **Filtro Butterworth**
 Os filtros ideais possuem uma descontinuidade em sua função de transferência. Esta descontinuidade também é denominada de frequência de corte (fc) e representa uma separação nítida entre as frequências filtradas e não filtradas. Os filtros Butterworth, por outro lado, promovem uma suavização em torno da frequência de corte de tal forma que passa a existir uma faixa de transição entre as frequências filtradas e não filtradas. Esta transição diminui a contribuição das componentes de frequência de forma proporcional a sua proximidade em relação a frequência de corte. A função de transferência de um filtro butterworth passa-altas é ilustrada abaixo.
