@@ -42,7 +42,9 @@ Um filtro passa-altas tem como finalidade a remoção das baixas frequências e 
 
 A equação que define o filtro no domínio em frequência é demonstrada abaixo.
 
-![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_altas_ideal.png?raw=true)
+<p align="center">
+  <img width="538" height="118" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_altas_ideal.png?raw=true">
+</p>
 
 O exemplo abaixo ilustra uma função para obtenção de um filtro passa-altas ideal assim como sua aplicação na filtragem de uma imagem com o OpenCV no Python. 
 
