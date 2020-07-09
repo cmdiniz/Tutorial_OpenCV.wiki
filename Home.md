@@ -58,9 +58,11 @@
 
 5. [Histogramas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Histogramas)
 
-     5.1. [Histogramas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Histogramas#histogramas)
+     5.1. [Calcular e Plotar Histogramas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Histogramas#calcular-e-plotar-histogramas)
 
      5.2. [Equalização de Histogramas](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Histogramas#equaliza%C3%A7%C3%A3o-de-histogramas)
+
+     5.3. [CLAHE (Contrast Limited Adaptive Histogram Equalization)](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Histogramas#clahe-contrast-limited-adaptive-histogram-equalization)
 
 6. [Filtragem espacial](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-espacial)
 
