@@ -211,6 +211,112 @@ def passaBaixasGaussiano(D0,img):
 <p align="center">
   <img width="1026" height="260" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/n_passa_baixas_gaussiano.png">
 </p>
+
+Por fim, abaixo seguem todas as implementações realizada:
+
+```python3
+import cv2
+import numpy as np # inclusão do pacote que implementa a FFT
+from matplotlib import pyplot as plt
+import math
+
+def calculaDistancia(p,centro):
+    return pow(pow( p[0]-centro[0] , 2) + pow( p[1]-centro[1] , 2),1/2)
+
+def passaAltasIdeal(D0, img):
+    filtro = np.ones(img[:2])
+    linhas, colunas = img[:2]
+    centro = (linhas/2, colunas/2)
+    for x in range(linhas):
+        for y in range(colunas):
+            if calculaDistancia( (x,y), centro) < D0:
+                filtro[x,y] = 0
+    return filtro
+
+def passaAltasbutterworth(D0,img,n):
+    filtro = np.zeros(img[:2])
+    linhas, colunas = img[:2]
+    centro = (linhas/2,colunas/2)
+    for x in range(linhas):
+        for y in range(colunas):
+            filtro[x,y] = 1 - 1/(1+pow((calculaDistancia((x,y),centro)/D0),2*n))
+    return filtro
+
+def passaAltasGaussiano(D0,img):
+    filtro = np.zeros(img[:2])
+    linhas, colunas = img[:2]
+    centro = (linhas/2,colunas/2)
+    for x in range(linhas):
+        for y in range(colunas):
+            filtro[x,y] = 1 - math.exp(((-calculaDistancia((x,y),centro)**2)/(2*(D0**2))))
+    return filtro
+
+def passaBaixasIdeal(D0, img):
+    filtro = np.zeros(img[:2])
+    linhas, colunas = img[:2]
+    centro = (linhas/2, colunas/2)
+    for x in range(linhas):
+        for y in range(colunas):
+            if calculaDistancia( (x,y), centro) < D0:
+                filtro[x,y] = 1
+    return filtro
+
+def passaBaixasbutterworth(D0,img,n):
+    filtro = np.zeros(img[:2])
+    linhas, colunas = img[:2]
+    centro = (linhas/2,colunas/2)
+    for x in range(linhas):
+        for y in range(colunas):
+            filtro[x,y] = 1/(1+pow((calculaDistancia((x,y),centro)/D0),2*n))
+    return filtro
+
+def passaBaixasGaussiano(D0,img):
+    filtro = np.zeros(img[:2])
+    linhas, colunas = img[:2]
+    centro = (linhas/2,colunas/2)
+    for x in range(linhas):
+        for y in range(colunas):
+            filtro[x,y] = math.exp(((-calculaDistancia((x,y),centro)**2)/(2*(D0**2))))
+    return filtro
+
+
+fc = 5 # frequência de corte
+n = 10 # ordem do filtro -> suavização
+
+img = cv2.imread('fig_3.tif',0) 
+f = np.fft.fft2(img) # calcula a FFT
+fshift = np.fft.fftshift(f) # efetua um deslocamento para centralizar a imagem
+magnitude_spectrum = 20*np.log(np.abs(fshift)) # Obtém a magnitude do espectro -> amplitude para cada uma das frequência
+
+# f_filtered = fshift * passaBaixasIdeal(fc, img.shape)
+# f_filtered = fshift * passaBaixasbutterworth(fc, img.shape, n)
+f_filtered = fshift * passaBaixasGaussiano(fc, img.shape)
+
+# f_filtered = fshift * passaAltasGaussiano(fc, img.shape)
+# f_filtered = fshift * passaAltasbutterworth(fc, img.shape, n)
+# f_filtered = fshift * passaAltasIdeal(fc, img.shape)
+
+magnitude_spectrum_filtered = 20*np.log(np.abs(f_filtered)) # Obtém a magnitude do espectro filtrado
+
+f_ishift = np.fft.ifftshift(f_filtered) # Cálcula FFT inversa
+img_back = np.fft.ifft2(f_ishift) # desfaz o deslocamento
+img_back = np.abs(img_back)
+
+plt.subplot(141),plt.imshow(img, cmap = 'gray')
+plt.title('F(x,y)'), plt.xticks([]), plt.yticks([])
+
+plt.subplot(142),plt.imshow(magnitude_spectrum, cmap = 'gray')
+plt.title('T(u,v)'), plt.xticks([]), plt.yticks([])
+
+plt.subplot(143),plt.imshow(magnitude_spectrum_filtered, cmap = 'gray')
+plt.title('H(u,v)*T(u,v)'), plt.xticks([]), plt.yticks([])
+
+plt.subplot(144),plt.imshow(img_back, cmap = 'gray')
+plt.title('G(x,y)'), plt.xticks([]), plt.yticks([])
+
+plt.show()
+
+```
  
 
 ***
