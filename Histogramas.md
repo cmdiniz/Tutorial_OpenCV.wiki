@@ -5,7 +5,7 @@ Um histograma é uma representação gráfica da distribuição de intensidade d
 
 Ao observar um histograma é possível inferir sobre o contraste, brilho, distribuição de intensidade, etc, de uma imagem. A região mais à esquerda do histograma representa os pixels mais escuros e a região da direita, os mais claros.
 
-Além de obter informações é possível também, modificar imagens, através de alterações nos seus histogramas. O OpenCV fornece várias funções prontas para estes tipos de tratamento, conforme veremos a seguir.
+Além de obter informações é possível também modificar imagens através de alterações nos seus histogramas. O OpenCV fornece várias funções prontas para estes tipos de tratamento, conforme veremos a seguir.
 
 
 ## Calcular e Plotar Histogramas
