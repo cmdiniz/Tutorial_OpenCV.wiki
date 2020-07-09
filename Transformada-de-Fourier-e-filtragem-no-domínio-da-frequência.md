@@ -212,7 +212,7 @@ def passaBaixasGaussiano(D0,img):
   <img width="1026" height="260" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/n_passa_baixas_gaussiano.png">
 </p>
 
-Por fim, abaixo seguem todas as implementações realizada:
+Por fim, segue abaixo todas as implementações realizadas:
 
 ```python3
 import cv2
