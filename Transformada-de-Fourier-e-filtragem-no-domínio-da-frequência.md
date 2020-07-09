@@ -286,39 +286,45 @@ def passaBaixasGaussiano(D0,img):
             filtro[x,y] = math.exp(((-calculaDistancia((x,y),centro)**2)/(2*(D0**2))))
     return filtro
 
-
-fc = 5 # frequência de corte
-n = 10 # ordem do filtro -> suavização
-
 img = cv2.imread('fig_3.tif',0) 
 f = np.fft.fft2(img) # calcula a FFT
 fshift = np.fft.fftshift(f) # efetua um deslocamento para centralizar a imagem
 magnitude_spectrum = 20*np.log(np.abs(fshift)) # Obtém a magnitude do espectro -> amplitude para cada uma das frequência
 
-# f_filtered = fshift * passaBaixasIdeal(fc, img.shape)
-# f_filtered = fshift * passaBaixasbutterworth(fc, img.shape, n)
-f_filtered = fshift * passaBaixasGaussiano(fc, img.shape)
 
-# f_filtered = fshift * passaAltasGaussiano(fc, img.shape)
-# f_filtered = fshift * passaAltasbutterworth(fc, img.shape, n)
-# f_filtered = fshift * passaAltasIdeal(fc, img.shape)
+fc = 25 # frequência de corte
+n = 10 # ordem do filtro -> suavização
 
-magnitude_spectrum_filtered = 20*np.log(np.abs(f_filtered)) # Obtém a magnitude do espectro filtrado
+filtro = passaBaixasIdeal(fc, img.shape)
+# filtro =  passaBaixasbutterworth(fc, img.shape, n)
+# filtro = passaBaixasGaussiano(fc, img.shape)
 
-f_ishift = np.fft.ifftshift(f_filtered) # Cálcula FFT inversa
+# filtro = passaAltasbutterworth(fc, img.shape, n)
+# filtro = passaAltasIdeal(fc, img.shape)
+# filtro = passaAltasGaussiano(fc, img.shape)
+
+f_filtrada = fshift * filtro
+magnitude_spectrum_filtered = 20*np.log(np.abs(f_filtrada)) # Obtém a magnitude do espectro filtrado
+
+f_ishift = np.fft.ifftshift(f_filtrada) # Cálcula FFT inversa
 img_back = np.fft.ifft2(f_ishift) # desfaz o deslocamento
 img_back = np.abs(img_back)
 
-plt.subplot(141),plt.imshow(img, cmap = 'gray')
+
+plt.suptitle('Filtro x')
+plt.subplot(151),plt.imshow(img, cmap = 'gray')
 plt.title('F(x,y)'), plt.xticks([]), plt.yticks([])
 
-plt.subplot(142),plt.imshow(magnitude_spectrum, cmap = 'gray')
+plt.subplot(152),plt.imshow(magnitude_spectrum, cmap = 'gray')
 plt.title('T(u,v)'), plt.xticks([]), plt.yticks([])
 
-plt.subplot(143),plt.imshow(magnitude_spectrum_filtered, cmap = 'gray')
+plt.subplot(153),plt.imshow(filtro, cmap = 'gray')
+plt.title('H(u,v)'), plt.xticks([]), plt.xlabel('fc:' + str(fc)), plt.yticks([])
+
+plt.subplot(154),plt.imshow(magnitude_spectrum_filtered, cmap = 'gray')
 plt.title('H(u,v)*T(u,v)'), plt.xticks([]), plt.yticks([])
 
-plt.subplot(144),plt.imshow(img_back, cmap = 'gray')
+plt.subplot(155),plt.imshow(img_back, cmap = 'gray')
 plt.title('G(x,y)'), plt.xticks([]), plt.yticks([])
 
 plt.show()
