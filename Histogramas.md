@@ -121,7 +121,7 @@ plt.show()
 
 ## CLAHE (Contrast Limited Adaptive Histogram Equalization)
 
-O método de equalização de histograma mostrado anteriormente leva em consideração considera o contraste global da imagem. Em casos onde há uma região específica onde a intensidade dos pixels difere bastante do restante da imagem, a equalização global do histograma pode piorar a visualização desta região.
+O método de equalização de histograma mostrado anteriormente considera para os cálculos o contraste global da imagem. Em casos onde há uma região específica onde a intensidade dos pixels difere bastante do restante da imagem, a equalização global do histograma pode piorar a visualização desta região.
 
 Este caso pode ser evidenciado no exemplo abaixo, onde percebe-se que a equalização tirou os detalhes da estátua no plano frontal da imagem:
 
