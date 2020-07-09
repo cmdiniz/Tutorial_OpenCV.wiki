@@ -62,8 +62,6 @@ Se considerarmos uma imagem cujos valores de intensidade dos pixels estejam limi
 
 ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Histogramas/histeq.jpg)
 
-Como funciona a equalização? <mostrar cálculos>
-
 O OpenCV fornece uma função de equalização de imagens em escala de cinza:
 
 ```python3
@@ -71,6 +69,17 @@ dst=cv.equalizeHist(src[, dst])
 ```
 * **src**: Imagem em escala de cinza  (8-bits/1 canal)
 * **dst**: Imagem resultante de mesmo tamanho e tipo que a imagem original (src)
+
+A função **_cv.equalizeHist()_** equaliza o histograma de uma dada imagem, seguindo o seguinte algoritmo:
+1. Calcula o histograma **_H_** da imagem “src”;
+2. Nomaliza o histograma de maneira que a soma de seus ‘BINs’ seja igual a 255;
+3. Calcula a integral do histograma:
+
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Histogramas/equation1.png)
+
+4. Por fim, trasforma a imagem usando **_H’_** como uma Look-up table (LUT):
+
+![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Histogramas/equation2.png)
 
 Abaixo segue um exemplo de código de aplicação da equalização mostrando as diferenças das imagens e de seus respectivos histogramas:
 
