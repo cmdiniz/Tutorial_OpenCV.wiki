@@ -110,6 +110,45 @@ plt.show()
 | ------ | ------ |
 | ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Histogramas/img_equalizada.png)| ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Histogramas/histograma_equalizado.png)|
 
+## CLAHE (Contrast Limited Adaptive Histogram Equalization)
+
+O método de equalização de histograma mostrado anteriormente leva em consideração considera o contraste global da imagem. Em casos onde há uma região específica onde a intensidade dos pixels difere bastante do restante da imagem, a equalização global do histograma pode piorar a visualização desta região.
+
+Este caso pode ser evidenciado no exemplo abaixo, onde percebe-se que a equalização tirou os detalhes da estátua no plano frontal da imagem:
+
+|Imagem original| Histograma original |
+| ------ | ------ |
+| ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Histogramas/room.png)| ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Histogramas/room_hist.png)|
+
+|Imagem equalizada| Histograma equalizado |
+| ------ | ------ |
+| ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Histogramas/room_eq.png)| ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Histogramas/room_hist_eq.png)|
+
+Para esses casos pode-se utilizar o algoritmo de equalização de histograma adaptativo (CLAHE). Nele, a imagem é dividida em pequenos blocos chamados "tiles" que, no OpenCV possuem o tamanho padrão de 8x8. Então é feita a equalização de histograma em cada um desses pequenos blocos da imagem. Um dos problemas que poderia surgir disso é a amplificação de ruído então, para evitar essa amplificação é aplicada uma limitação de contraste em cada bloco logo após a geração do histograma (pré-equalização).
+Se qualquer ‘BIN’ (ver definição acima) do histograma estiver acima do limite de contraste especificado (por padrão 40 no OpenCV), esses pixels são cortados e distribuídos uniformemente para outros BINs antes da equalização do histograma. Após a equalização, para remover artefatos nas bordas do bloco, é aplicada a interpolação bilinear.
+
+<inserir funcção>
+
+O trecho de código abaixo mostra como aplicar o CLAHE no OpenCV:
+
+```python3
+import cv2
+import numpy as np
+
+img = cv2.imread('room.tif',0)
+
+# Cria um objeto CLAHE e aplica-o à imagem
+clahe = cv2.createCLAHE(clipLimit=2.0, tileGridSize=(8,8))
+cl1 = clahe.apply(img)
+
+cv2.imshow('Imagem pós-CLAHE', cl1)
+cv2.waitKey(0)
+```
+O resultado final mostra uma melhora na equalização, especialmente na região da estátua:
+
+|Imagem pós-CLAHE| Histograma pós-CLAHE|
+| ------ | ------ |
+| ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Histogramas/room_clahe.png)| ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Histogramas/room_hist_clahe.png)|
 
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Transforma%C3%A7%C3%B5es-de-intensidade) | 
