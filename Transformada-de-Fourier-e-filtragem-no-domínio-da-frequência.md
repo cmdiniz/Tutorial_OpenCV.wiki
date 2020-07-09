@@ -156,11 +156,11 @@ def passaBaixasbutterworth(D0,img,n):
 
 ```
 <p align="center">
-  <img width="1024" height="264" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/n_passa_altas_butterworth.png">
+  <img width="1024" height="264" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/nn_passa_altas_butterworth.png">
 </p>
 
 <p align="center">
-  <img width="1022" height="259" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/n_passa_baixas_butterworth.png">
+  <img width="1022" height="259" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/nn_passa_baixas_butterworth.png">
 </p>
 
 
@@ -182,7 +182,36 @@ A equação que define o filtro passa-baixas gaussiano no domínio em frequênci
   <img width="343" height="70"  src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_baixas_gaussiano.png?raw=true">
 </p>
 
-O exemplo abaixo ilustra as funções para a obtenção dos filtros passa-baixas e passa-altas gaussianos assim como suas aplicações na filtragem de uma imagens com o OpenCV no Python. 
+O exemplo abaixo ilustra as funções para a obtenção dos filtros passa-baixas e passa-altas gaussianos assim como suas aplicações na filtragem de uma imagens com o OpenCV no Python.
+
+```python3
+def passaAltasGaussiano(D0,img):
+    filtro = np.zeros(img[:2])
+    linhas, colunas = img[:2]
+    centro = (linhas/2,colunas/2)
+    for x in range(linhas):
+        for y in range(colunas):
+            filtro[x,y] = 1 - math.exp(((-calculaDistancia((x,y),centro)**2)/(2*(D0**2))))
+    return filtro
+
+def passaBaixasGaussiano(D0,img):
+    filtro = np.zeros(img[:2])
+    linhas, colunas = img[:2]
+    centro = (linhas/2,colunas/2)
+    for x in range(linhas):
+        for y in range(colunas):
+            filtro[x,y] = math.exp(((-calculaDistancia((x,y),centro)**2)/(2*(D0**2))))
+    return filtro
+
+```
+<p align="center">
+  <img width="1020" height="261" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/n_passa_altas_gaussiano.png">
+</p>
+
+<p align="center">
+  <img width="1026" height="260" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/n_passa_baixas_gaussiano.png">
+</p>
+ 
 
 ***
 [Anterior](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Filtragem-espacial) | 
