@@ -27,13 +27,14 @@ Abaixo segue um exemplo de código para o cálculo de histograma de uma imagem e
 import cv2
 from matplotlib import pyplot as plt
 
-img = cv2.imread('lena_gray_256.tif',0)
-plt.hist(img.ravel(),256,[0,256])
+img = cv2.imread('lena_gray_256.tif')
+hist = cv2.calcHist([img], [0], None, [256], [0, 256])
+plt.plot(hist)
 plt.show()
 ```
 |Imagem em escala de cinza | Histograma  |
 | ------ | ------ |
-| ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Histogramas/lena_gray_256.png)| ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Histogramas/histogram_gray.png)|
+| ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Histogramas/lena_gray_256.png)| ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Histogramas/histogram_gray_2.png)|
 
 Este outro exemplo demonstra como se calcula um histograma de uma imagem colorida, onde é gerado uma linha para cada cor RGB:
 
