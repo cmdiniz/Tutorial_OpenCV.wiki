@@ -127,7 +127,13 @@ Este caso pode ser evidenciado no exemplo abaixo, onde percebe-se que a equaliza
 Para esses casos pode-se utilizar o algoritmo de equalização de histograma adaptativo (CLAHE). Nele, a imagem é dividida em pequenos blocos chamados "tiles" que, no OpenCV possuem o tamanho padrão de 8x8. Então é feita a equalização de histograma em cada um desses pequenos blocos da imagem. Um dos problemas que poderia surgir disso é a amplificação de ruído então, para evitar essa amplificação é aplicada uma limitação de contraste em cada bloco logo após a geração do histograma (pré-equalização).
 Se qualquer ‘BIN’ (ver definição acima) do histograma estiver acima do limite de contraste especificado (por padrão 40 no OpenCV), esses pixels são cortados e distribuídos uniformemente para outros BINs antes da equalização do histograma. Após a equalização, para remover artefatos nas bordas do bloco, é aplicada a interpolação bilinear.
 
-<inserir funcção>
+No OpenCV, a função **_cv.createCLAHE()_** pode ser utilizada para gerar um objeto CLAHE, que será aplicado a uma imagem.
+
+```python3
+retval = cv.createCLAHE([, clipLimit[, tileGridSize]])
+```
+* **clipLimit**: Valor limite de contraste (padrão = 40.0)
+* **tileGridSize**: Tamanho dos 'tiles' que serão equalizados individualmente (padrão = Size(8,8))
 
 O trecho de código abaixo mostra como aplicar o CLAHE no OpenCV:
 
