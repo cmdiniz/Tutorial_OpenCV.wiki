@@ -26,7 +26,6 @@ Abaixo segue um exemplo de código para o cálculo de histograma de uma imagem e
 ```python3
 import cv2
 from matplotlib import pyplot as plt
-#import numpy as np
 
 img = cv2.imread('lena_gray_256.tif',0)
 plt.hist(img.ravel(),256,[0,256])
@@ -34,18 +33,15 @@ plt.show()
 ```
 |Imagem em escala de cinza | Histograma  |
 | ------ | ------ |
-| ![]()| ![]()|
+| ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Histogramas/lena_gray_256.png)| ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Histogramas/histogram_gray.png)|
 
 Este outro exemplo demonstra como se calcula um histograma de uma imagem colorida, onde é gerado uma linha para cada cor RGB:
 
 ```python3
 import cv2
 from matplotlib import pyplot as plt
-import numpy as np
 
 img = cv2.imread("lena_color_256.tif")
-cv2.imshow('Lena color', img)
-cv2.waitKey(0)
 color = ('b', 'g', 'r')
 
 for i, col in enumerate(color):
@@ -56,7 +52,7 @@ plt.show()
 ```
 |Imagem colorida | Histograma  |
 | ------ | ------ |
-| ![]()| ![]()|
+| ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Histogramas/lena_color_256.png)| ![](https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Histogramas/histogram_color.png)|
 
 --------------
 Os histogramas são ferramentas de extrema importância na análise de uma determinada imagem, visto que a partir do gráfico conseguimos adquirir muitas informações, como o nível de contraste, intensidade e etc.
