@@ -15,7 +15,7 @@ Para calcular e plotar o histograma de uma imagem, o OpenCv fornece a função *
 ```python3
 hist = cv.calcHist(images, channels, mask, histSize, ranges[, hist[, accumulate]])
 ```
-* **images**: Tipo do array da imagem fonte uint8(CV_8U), uint16(CV_U16) ou float32(CV_32F). Deve ser colocado entre colchetes “[]”;
+* **images**: Tipo do array da imagem original: uint8(CV_8U), uint16(CV_U16) ou float32(CV_32F). Deve ser colocado entre colchetes “[]”;
 * **channels**: É o índice do canal para o qual calculamos o histograma. Por exemplo, se a entrada for uma imagem em escala de cinza, seu valor será [0]. Para imagem colorida, você pode passar [0], [1] ou [2] para calcular o histograma dos canais azul, verde ou vermelho, respectivamente. O valor também deve ser passado entre colchetes.
 * **mask**: parâmetro para aplicar uma máscara à imagem. Para calcular o histograma da imagem completa, basta passar o valor "None". Mas se você deseja encontrar o histograma de uma região específica da imagem, é necessário criar uma imagem de máscara (tipo InputArray) e passá-la neste parâmetro;
 * **histSize**: Tamanho do “BIN” (número de intervalos, ou sub-partes, de intensidade dos pixels). O valor deve ser enviado entre colchetes. Para escala completa, considera-se [256].
