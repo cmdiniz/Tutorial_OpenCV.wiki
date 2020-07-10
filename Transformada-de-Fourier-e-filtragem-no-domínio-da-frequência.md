@@ -172,15 +172,14 @@ def passaBaixasbutterworth(D0,img,n):
 Os filtros gaussianos possibilitam uma suavização ainda mais severa em torno da frequência de corte, como consequência possibilitam a produção de imagens com um efeito de embaçamento mais severo. As funções de transferência dos filtros passa-altas e passa-baixas gaussianos são ilustradas abaixo.
 
 <p align="center">
-  <img width="794" height="236"  src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_alta_gaussiano_ft.png?raw=true">
+  <img width="794" height="236"  src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_altas_gaussiano_ft.png?raw=true">
 </p>
 
 <p align="center">
   <img width="1106" height="283"  src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/passa_baixa_gaussiano_ft.png?raw=true">
 </p>
 
-
- A equação que define o filtro passa-altas gaussiano no domínio em frequência é demonstrada abaixo.
+A equação que define o filtro passa-altas gaussiano no domínio em frequência é demonstrada abaixo.
 
 <p align="center">
   <img width="379" height="57" 
