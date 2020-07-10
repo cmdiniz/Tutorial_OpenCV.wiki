@@ -77,7 +77,7 @@ def passaAltasIdeal(D0, img):
     return filtro
 ```
 <p align="center">
-  <img width="1020" height="253" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/n_passa_altas_ideal.png">
+  <img width="999" height="619" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/t_passa_altas_ideal.png">
 </p>
 
 ### **Filtro passa-baixas Ideal**
@@ -109,7 +109,7 @@ def passaBaixasIdeal(D0, img):
 ```
 
 <p align="center">
-  <img width="1022" height="259" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/n_passa_baixas_ideal.png">
+  <img width="1001" height="615" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/t_passa_baixas_ideal.png">
 </p>
 
 
@@ -160,11 +160,11 @@ def passaBaixasbutterworth(D0,img,n):
 
 ```
 <p align="center">
-  <img width="1024" height="264" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/nn_passa_altas_butterworth.png">
+  <img width="1000" height="617" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/t_passa_altas_butterworth.png">
 </p>
 
 <p align="center">
-  <img width="1022" height="259" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/nn_passa_baixas_butterworth.png">
+  <img width="1002" height="616" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/t_passa_baixas_butterworth.png">
 </p>
 
 
@@ -212,11 +212,11 @@ def passaBaixasGaussiano(D0,img):
 
 ```
 <p align="center">
-  <img width="1020" height="261" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/n_passa_altas_gaussiano.png">
+  <img width="999" height="614" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/t_passa_altas_gaussiano.png">
 </p>
 
 <p align="center">
-  <img width="1026" height="260" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/n_passa_baixas_gaussiano.png">
+  <img width="1002" height="617" src="https://github.com/cmdiniz/Tutorial_OpenCV/blob/master/Transformada%20de%20Fourier%20e%20filtragem%20no%20dom%C3%ADnio%20da%20frequ%C3%AAncia/t_passa_baixas_gaussiano.png">
 </p>
 
 Por fim, segue abaixo todas as implementações realizadas:
