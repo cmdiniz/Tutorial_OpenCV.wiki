@@ -8,10 +8,12 @@ Giovane Gomes Silva (MEEC)<br>
 [Karen Rediess Müller Soria (EC)](https://github.com/KarencomK)<br>
 [Lucas Pereira Ferreira (EC)](https://github.com/lucaspeferreira)<br>
 [Maigui Farias Souza (MEEC)](https://github.com/maigui)<br>
+[Mateus Parker Porto (MEEC)](https://github.com/MateusParker)<br>
 [Matheus Kern Protzen (EC)](https://github.com/MatheusKProt)<br>
 Morgana Macedo Azevedo da Rosa (MEEC)<br>
 [Patrick Jean Barboza Fernandes (MEEC)](https://github.com/patrickfernandes)<br>
 Patrícia Ucker (MEEC)<br>
+[Pedro Abrantes Tavares (MEEC)](https://github.com/engpedrotav)<br>
 [Raphael Teixeira Villarins (MEEC)](https://github.com/rvillarins)<br>
 [Victor Hugo da Silveira Lima (EC)](https://github.com/victorhslima98)<br>
 [Thayná Almeida da Rosa de Oliveira (EC)](https://github.com/euthayna)<br>
