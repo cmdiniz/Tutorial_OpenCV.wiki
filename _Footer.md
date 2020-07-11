@@ -3,7 +3,7 @@
 [Cláudio Machado Diniz (MEEC/EC)](https://github.com/cmdiniz) (Professor responsável)<br>
 [Cleber da Silva Peter (MEEC)](https://github.com/CleberPeter)<br>
 Daiane Fonseca Freitas (MEEC)<br>
-Giovane Gomes Silva (MEEC)<br>
+[Giovane Gomes Silva (MEEC)](https://github.com/GSilva9)<br>
 [Juliano Marin Londero (MEEC)](https://github.com/julianolondero)<br>
 [Karen Rediess Müller Soria (EC)](https://github.com/KarencomK)<br>
 [Lucas Pereira Ferreira (EC)](https://github.com/lucaspeferreira)<br>
