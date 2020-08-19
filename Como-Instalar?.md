@@ -23,11 +23,11 @@ Ubuntu:
 
 - Assim que o sistema atualizar, execute o seguinte comando para fazer a instalação do Python: 
 
-`sudo apt install python3.8`. 
+`sudo apt install python3`. 
 
 Se tudo correr como planejado, o terminal não apresentará nenhum erro. Para verificar se a instalação teve êxito, execute o seguinte comando: 
 
-`python3.8 --version`. Se tudo correu bem, o terminal deve exibir a versão instalada da linguagem de programação como mostra a figura abaixo.<br>
+`python3 --version`. Se tudo correu bem, o terminal deve exibir a versão instalada da linguagem de programação como mostra a figura abaixo.<br>
 
 ![](https://i.imgur.com/Nl9oQwb.png)
 
