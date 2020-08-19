@@ -31,11 +31,11 @@ ou
 
 - Se seu sistema operacional não tiver o Python 3 instalado, após que o sistema atualizar, execute o seguinte comando para fazer a instalação do Python 3: 
 
-`sudo apt install python3`. 
+`sudo apt install python3`
 
 Se tudo correr como planejado, o terminal não apresentará nenhum erro. Para verificar se a instalação teve êxito, execute o seguinte comando: 
 
-`python3 --version`. 
+`python3 --version`
 
 Se tudo correu bem, o terminal deve exibir a versão instalada do Python 3.<br>
 
