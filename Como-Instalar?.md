@@ -66,14 +66,14 @@ Se tudo der certo, a partir de agora você poderá desenvolver aplicações util
 
 Para fazer a instalação dos seguintes pacotes, basta executar os comandos a seguir no prompt de comando do Windows ou nos terminais do macOS ou Linux.
 
-### OpenCV
-- `pip3 install opencv-python`
+### NumPy
+`pip3 install numpy`
 
 ### Matplotlib 
-- `pip3 install matplotlib`
+`pip3 install matplotlib`
 
-### NumPy
-- `pip3 install numpy`
+### OpenCV
+`pip3 install opencv-python`
 
 ***
 [Próxima](https://github.com/cmdiniz/Tutorial_OpenCV/wiki/Iniciando-no-OpenCV)
