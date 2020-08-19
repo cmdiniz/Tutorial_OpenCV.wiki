@@ -35,7 +35,19 @@ ou
 
 Se tudo correr como planejado, o terminal não apresentará nenhum erro. Para verificar se a instalação teve êxito, execute o seguinte comando: 
 
-`python3 --version`. Se tudo correu bem, o terminal deve exibir a versão instalada do Python 3.<br>
+`python3 --version`. 
+
+Se tudo correu bem, o terminal deve exibir a versão instalada do Python 3.<br>
+
+É necessário também realizar a instalação, ou fazer a atualização, do sistema de gerenciamento de pacotes do Python, o pip.
+
+Para realizar a instalação do pip, digite o seguinte comando no modo usuário:
+
+`sudo apt install python3-pip`
+
+Para realizar a atualização do pip, digite o seguinte comando no modo usuário:
+
+`pip3 install --upgrade pip`
 
 </details>
 
