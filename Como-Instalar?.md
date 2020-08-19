@@ -21,15 +21,21 @@ Ubuntu:
 
 `sudo apt update`.
 
-- Assim que o sistema atualizar, execute o seguinte comando para fazer a instalação do Python: 
+- Algumas distribuições, como Ubuntu, já vem com o Python 3 instalado por padrão. Para descobrir, basta executar o seguinte comando no modo usuário:
+
+`which python`
+
+ou
+
+`python3 --version`
+
+- Se seu sistema operacional não tiver o Python 3 instalado, após que o sistema atualizar, execute o seguinte comando para fazer a instalação do Python 3: 
 
 `sudo apt install python3`. 
 
 Se tudo correr como planejado, o terminal não apresentará nenhum erro. Para verificar se a instalação teve êxito, execute o seguinte comando: 
 
-`python3 --version`. Se tudo correu bem, o terminal deve exibir a versão instalada da linguagem de programação como mostra a figura abaixo.<br>
-
-![](https://i.imgur.com/Nl9oQwb.png)
+`python3 --version`. Se tudo correu bem, o terminal deve exibir a versão instalada do Python 3.<br>
 
 </details>
 
