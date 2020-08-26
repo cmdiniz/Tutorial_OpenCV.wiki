@@ -97,7 +97,7 @@ plt.show()
 img_eq = cv2.equalizeHist(img)
 
 #Calcula histograma da imagem equalizada
-hist_eq = cv2.calcHist([img], [0], None, [256], [0, 256])
+hist_eq = cv2.calcHist([img_eq], [0], None, [256], [0, 256])
 plt.plot(hist_eq)
 plt.show()
 
