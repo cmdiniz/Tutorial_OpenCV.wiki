@@ -24,6 +24,13 @@ cv2.IMREAD_GRAYSCALE : Lê uma imagem em escala de cinza. Usar quando a imagem e
 cv2.IMREAD_UNCHANGED : Lê uma imagem incluindo o canal alpha.
 ```
 
+Exemplo de leitura de imagem em escala de cinza:
+
+```python
+imagem = cv2.imread('lena_gray_512.tif', cv2.IMREAD_GRAYSCALE)
+```
+
+
 ### Escrita
 A escrita de uma imagem utilizando o OpenCV é feita da seguinte forma: 
 ```python
