@@ -9,11 +9,18 @@ import cv2
 Abaixo serão demostradas funções básicas para manipulação das imagens, bem como um código ao final demonstrando todas elas.
 
 ### Leitura
-A leitura de uma imagem utilizando o OpenCV é feita da seguinte forma: 
+A leitura de uma imagem utilizando o OpenCV é feita utilizando a função cv2.imread(caminho, flag). A função retorna uma imagem que é atribuída a uma variável, a seguinte forma:
+
 ```python
-imagem = cv2.imread('nome da imagem')
+imagem = cv2.imread('nome do arquivo da imagem',flag)
 ```
-Se a imagem estiver em um diretório diferente do diretório do arquivo .py, você deverá passar junto com o nome da imagem o path com a localização da imagem.
+Se a imagem estiver em um diretório diferente do diretório do arquivo .py, você deverá passar junto com o nome da imagem o caminho completo da localização do arquivo de imagem. 
+
+O segundo argumento da função cv2.imread() é uma flag que possui três opções:
+
+cv2.IMREAD_COLOR : Lê uma imagem colorida. Qualquer transparência será eliminada. Esta é a flag padrão da função imread.
+cv2.IMREAD_GRAYSCALE : Lê uma imagem em escala de cinza. Usar quando a imagem está em escala de cinza.
+cv2.IMREAD_UNCHANGED : Lê uma imagem incluindo o canal alpha.
 
 ### Escrita
 A escrita de uma imagem utilizando o OpenCV é feita da seguinte forma: 
