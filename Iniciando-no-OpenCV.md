@@ -19,7 +19,7 @@ Se a imagem estiver em um diretório diferente do diretório do arquivo .py, voc
 O segundo argumento da função cv2.imread() é uma flag que possui três opções:
 
 ```
-cv2.IMREAD_COLOR : Lê uma imagem colorida. Qualquer transparência será eliminada. Esta é a flag selecionada por padrão.
+cv2.IMREAD_COLOR : Lê uma imagem colorida. Qualquer transparência será eliminada. Esta é a flag padrão.
 cv2.IMREAD_GRAYSCALE : Lê uma imagem em escala de cinza. Usar quando a imagem está em escala de cinza.
 cv2.IMREAD_UNCHANGED : Lê uma imagem incluindo o canal alpha.
 ```
