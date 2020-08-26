@@ -88,29 +88,23 @@ Abaixo segue um exemplo de código de aplicação da equalização mostrando as 
 import cv2
 from matplotlib import pyplot as plt
 
-#Mostra imagem original
-imagem_orig = cv2.imread('lena_gray_512.tif')
-cv2.imshow('Imagem original', imagem_orig)
-cv2.waitKey(0)
-cv2.destroyAllWindows()
-
-#Mostra histograma original
-plt.hist(imagem_orig.ravel(),256,[0,256])
+img = cv2.imread('lena_gray_256.tif', cv2.IMREAD_GRAYSCALE)
+hist = cv2.calcHist([img], [0], None, [256], [0, 256])
+plt.plot(hist)
 plt.show()
 
-#Equalização
-imagem = cv2.cvtColor(imagem_orig, cv2.COLOR_BGR2YUV)
-imagem[:, :, 0] = cv2.equalizeHist(imagem[:, :, 0])
-imagem_eq = cv2.cvtColor(imagem, cv2.COLOR_YUV2BGR)
+#Equalização do histograma
+img_eq = cv2.equalizeHist(img)
 
-#Mostra imagem equalizada
-cv2.imshow('Imagem equalizada', imagem_eq)
+#Calcula histograma da imagem equalizada
+hist_eq = cv2.calcHist([img], [0], None, [256], [0, 256])
+plt.plot(hist_eq)
+plt.show()
+
+#Visualização da imagem equalizada
+cv2.imshow('Imagem equalizada', img_eq)
 cv2.waitKey(0)
 cv2.destroyAllWindows()
-
-#Mostra histograma equalizado
-plt.hist(imagem_eq.ravel(),256,[0,256])
-plt.show()
 ```
 |Imagem original| Histograma original |
 | ------ | ------ |
