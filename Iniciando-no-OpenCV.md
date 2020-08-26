@@ -51,14 +51,12 @@ A visualização de uma imagem utilizando o OpenCV é feita da seguinte forma:
 cv2.imshow('nome que aparece na janela', imagem)
 ```
 
-### Fechamento ao executar
-Para evitar o fechamento de uma imagem ao executar o código, utiliza-se o seguinte código: 
+Para evitar o fechamento de uma imagem ao executar o comando de visualização, utiliza-se o seguinte código: 
 ```python
 cv2.waitKey(0)
 ```
 
-### Destruir janela(s)
-Esses métodos servem para fechar janelas e desalocar qualquer uso de memória associado a elas.
+A função a seguir serve para fechar janelas e desalocar qualquer uso de memória associado a elas.
 
 #### destroyWindow()
 Esse método destrói apenas uma janela. Como argumento passamos o nome da janela que queremos destruir.
