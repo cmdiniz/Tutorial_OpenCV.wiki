@@ -12,7 +12,7 @@ Abaixo serão demostradas funções básicas para manipulação das imagens, bem
 A leitura de uma imagem utilizando o OpenCV é feita utilizando a função cv2.imread(caminho, flag). A função retorna uma imagem que é atribuída a uma variável, a seguinte forma:
 
 ```python
-imagem = cv2.imread('nome do arquivo da imagem',flag)
+imagem = cv2.imread('nome do arquivo da imagem', flag)
 ```
 Se a imagem estiver em um diretório diferente do diretório do arquivo .py, você deverá passar junto com o nome da imagem o caminho completo da localização do arquivo de imagem. 
 
@@ -34,8 +34,16 @@ imagem = cv2.imread('lena_gray_512.tif', cv2.IMREAD_GRAYSCALE)
 ### Escrita
 A escrita de uma imagem utilizando o OpenCV é feita da seguinte forma: 
 ```python
-cv2.imwrite('nome da imagem', imagem)
+cv2.imwrite('nome do arquivo da imagem', variável da imagem)
 ```
+O primeiro argumento é o nome do arquivo da imagem e o segundo argumento é a variável onde está a imagem no programa, que você deseja salvar.
+
+Exemplo de escrita de imagem:
+
+```python
+imagem = cv2.imwrite('lena.png', imagem)
+```
+Assumindo que a imagem foi lida e atribuída na variável imagem, ela será salva no arquivo lena.png.
 
 ### Visualização
 A visualização de uma imagem utilizando o OpenCV é feita da seguinte forma: 
