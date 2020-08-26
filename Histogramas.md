@@ -27,7 +27,7 @@ Abaixo segue um exemplo de código para o cálculo de histograma de uma imagem e
 import cv2
 from matplotlib import pyplot as plt
 
-img = cv2.imread('lena_gray_256.tif')
+img = cv2.imread('lena_gray_256.tif', cv2.IMREAD_GRAYSCALE)
 hist = cv2.calcHist([img], [0], None, [256], [0, 256])
 plt.plot(hist)
 plt.show()
