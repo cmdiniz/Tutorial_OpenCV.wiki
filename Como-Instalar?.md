@@ -5,7 +5,7 @@ Em alguns sistemas operacionais, como o Windows, o interpretador da linguagem n�
 
 <details><summary><strong>Windows</strong></summary>
 
-- Faça o download da versão mais recente do instalador para o sistema operacional clicando [aqui](http://www.python.org/downloads). A versão mais recente da linguagem disponibilizada até a última edição deste documento é a 3.8.
+- Faça o download da versão mais recente do instalador para o sistema operacional clicando [aqui](http://www.python.org/downloads). A versão mais recente da linguagem disponibilizada até a última edição deste documento é a 3.8.5.
 - Execute o arquivo de instalação e marque a opção “Add Python 3.x to PATH”, como mostra a figura abaixo.
 ![](https://i.imgur.com/E7bRnRe.png)
 - Se tudo der certo, você deverá ver a tela conforme a figura abaixo.
