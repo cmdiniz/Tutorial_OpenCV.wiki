@@ -1,11 +1,15 @@
 ### Contribuidores: 
 
 [Cláudio Machado Diniz (MEEC/EC)](https://github.com/cmdiniz) (Professor responsável)<br>
+[Bruno Lopes Soares (EC)]<br>
 [Cleber da Silva Peter (MEEC)](https://github.com/CleberPeter)<br>
 Daiane Fonseca Freitas (MEEC)<br>
 [Giovane Gomes Silva (MEEC)](https://github.com/GSilva9)<br>
+[Gustavo Ribeiro Iribarrem (EC)]
 [Juliano Marin Londero (MEEC)](https://github.com/julianolondero)<br>
+[Kaller Moraes Gonçalves (EC)]
 [Karen Rediess Müller Soria (EC)](https://github.com/KarencomK)<br>
+[Lucas Kerstner Penning (EC)]
 [Lucas Pereira Ferreira (EC)](https://github.com/lucaspeferreira)<br>
 [Maigui Farias Souza (MEEC)](https://github.com/maigui)<br>
 [Mateus Parker Porto (MEEC)](https://github.com/MateusParker)<br>
@@ -15,8 +19,9 @@ Morgana Macedo Azevedo da Rosa (MEEC)<br>
 Patrícia Ucker (MEEC)<br>
 [Pedro Abrantes Tavares (MEEC)](https://github.com/engpedrotav)<br>
 [Raphael Teixeira Villarins (MEEC)](https://github.com/rvillarins)<br>
-[Victor Hugo da Silveira Lima (EC)](https://github.com/victorhslima98)<br>
 [Thayná Almeida da Rosa de Oliveira (EC)](https://github.com/euthayna)<br>
+[Victor Hugo da Silveira Lima (EC)](https://github.com/victorhslima98)<br>
+[Wellington Weikamp Porto (EC)]
 
 MEEC: Mestrado em Engenharia Eletrônica e Computação<br>
 EC: Curso de Engenharia de Computação<br>
